@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-11-29T00:55:33+00:00",
-  "last_success_at": "2026-11-29T00:55:33+00:00",
+  "checked_at": "2026-11-29T01:01:10+00:00",
+  "last_success_at": "2026-11-29T01:01:10+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,22 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Flak Simulator Early Access",
+      "url": "https://www.skidrowreloaded.com/flak-simulator-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Flak-Simulator.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-11-29T01:01:10+00:00"
+    },
+    {
+      "title": "Hitman 3 Deluxe Edition v3.300-P2P",
+      "url": "https://www.skidrowreloaded.com/hitman-3-deluxe-edition-v3-300-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2021/05/HITMAN-3-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-11-29T01:01:10+00:00"
+    },
     {
       "title": "Valheim v1.0.31-P2P",
       "url": "https://www.skidrowreloaded.com/valheim-v1-0-31-p2p/",
@@ -1435,22 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Engagement.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-20T12:45:47+00:00"
-    },
-    {
-      "title": "Three Kingdoms Cao Caos Chastity Defense-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/three-kingdoms-cao-caos-chastity-defense-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Three-Kingdoms-Cao-Caos-Chastity-Defense.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-20T12:45:47+00:00"
-    },
-    {
-      "title": "Defender Bros-TENOKE",
-      "url": "https://www.skidrowreloaded.com/defender-bros-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Defender-Bros.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-20T08:10:41+00:00"
     }
   ]
 }

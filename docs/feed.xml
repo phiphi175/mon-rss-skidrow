@@ -5,9 +5,23 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Sun, 29 Nov 2026 00:55:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 01:01:10 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Flak Simulator Early Access</title>
+      <link>https://www.skidrowreloaded.com/flak-simulator-early-access/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/flak-simulator-early-access/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Flak-Simulator.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Flak-Simulator.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Hitman 3 Deluxe Edition v3.300-P2P</title>
+      <link>https://www.skidrowreloaded.com/hitman-3-deluxe-edition-v3-300-p2p/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/hitman-3-deluxe-edition-v3-300-p2p/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2021/05/HITMAN-3-pc-free-download.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2021/05/HITMAN-3-pc-free-download.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Valheim v1.0.31-P2P</title>
       <link>https://www.skidrowreloaded.com/valheim-v1-0-31-p2p/</link>
@@ -1253,20 +1267,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/engagement-goldberg/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Engagement.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Engagement.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Three Kingdoms Cao Caos Chastity Defense-GoldBerg</title>
-      <link>https://www.skidrowreloaded.com/three-kingdoms-cao-caos-chastity-defense-goldberg/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/three-kingdoms-cao-caos-chastity-defense-goldberg/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Three-Kingdoms-Cao-Caos-Chastity-Defense.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Three-Kingdoms-Cao-Caos-Chastity-Defense.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Defender Bros-TENOKE</title>
-      <link>https://www.skidrowreloaded.com/defender-bros-tenoke/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/defender-bros-tenoke/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Defender-Bros.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Defender-Bros.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
