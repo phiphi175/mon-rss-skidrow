@@ -1,18 +1,57 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-11-29T16:15:48+00:00",
-  "last_success_at": "2026-11-29T16:10:40+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-11-29T16:19:57+00:00",
+  "last_success_at": "2026-11-29T16:19:57+00:00",
+  "status": "ok",
+  "source_type": "Page d'accueil HTML",
+  "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: HTTPSConnectionPool(host='www.skidrowreloaded.com', port=443): Read timed out. (read timeout=16)",
-    "HTML : 520 Server Error: <none> for url: https://www.skidrowreloaded.com/"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: HTTPSConnectionPool(host='www.skidrowreloaded.com', port=443): Read timed out. (read timeout=16)"
   ],
   "items": [
+    {
+      "title": "Lifeguard Simulator Early Access",
+      "url": "https://www.skidrowreloaded.com/lifeguard-simulator-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Lifeguard-Simulator.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-11-29T16:19:57+00:00"
+    },
+    {
+      "title": "Zombie Apocalypse Together Early Access",
+      "url": "https://www.skidrowreloaded.com/zombie-apocalypse-together-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Zombie-Apocalypse-Together.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-11-29T16:19:57+00:00"
+    },
+    {
+      "title": "Steal and Sell Simulator-GoldBerg",
+      "url": "https://www.skidrowreloaded.com/steal-and-sell-simulator-goldberg/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Steal-and-Sell-Simulator.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-11-29T16:19:57+00:00"
+    },
+    {
+      "title": "Carry On Together-GoldBerg",
+      "url": "https://www.skidrowreloaded.com/carry-on-together-goldberg/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Carry-On-Together.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-11-29T16:19:57+00:00"
+    },
+    {
+      "title": "Grand Theft Auto VI v1.0.2.1 Recomp-P2P",
+      "url": "https://www.skidrowreloaded.com/grand-theft-auto-vi-v1-0-2-1-recomp-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Grand-Theft-Auto-VI.png",
+      "image_checked_at": "",
+      "first_seen": "2026-11-29T16:19:57+00:00"
+    },
     {
       "title": "Flak Simulator Early Access",
       "url": "https://www.skidrowreloaded.com/flak-simulator-early-access/",
@@ -1412,46 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Lord-of-Undead.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-20T13:10:43+00:00"
-    },
-    {
-      "title": "KORRIDOR-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/korridor-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/KORRIDOR.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-20T12:55:35+00:00"
-    },
-    {
-      "title": "Burning Sword Death Sun Early Access",
-      "url": "https://www.skidrowreloaded.com/burning-sword-death-sun-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Burning-Sword-Death-Sun.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-20T12:45:47+00:00"
-    },
-    {
-      "title": "13 Sentinels Aegis Rim-P2P",
-      "url": "https://www.skidrowreloaded.com/13-sentinels-aegis-rim-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/13-Sentinels-Aegis-Rim.png",
-      "image_checked_at": "",
-      "first_seen": "2026-11-20T12:45:47+00:00"
-    },
-    {
-      "title": "Trust Your Gut-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/trust-your-gut-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Trust-Your-Gut.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-20T12:45:47+00:00"
-    },
-    {
-      "title": "Engagement-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/engagement-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Engagement.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-20T12:45:47+00:00"
     }
   ]
 }
