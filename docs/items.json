@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-11-30T18:15:45+00:00",
-  "last_success_at": "2026-11-30T18:15:45+00:00",
+  "checked_at": "2026-11-30T18:20:44+00:00",
+  "last_success_at": "2026-11-30T18:20:44+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Warhammer 40000 Dawn of War IV-P2P",
+      "url": "https://www.skidrowreloaded.com/warhammer-40000-dawn-of-war-iv-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Warhammer-40000-Dawn-of-War-IV.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-11-30T18:20:44+00:00"
+    },
     {
       "title": "Winx Club Moonlight Quest-RUNE",
       "url": "https://www.skidrowreloaded.com/winx-club-moonlight-quest-rune/",
@@ -1443,14 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/09/Slime-Rancher-2-pc-free-download.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-21T02:50:46+00:00"
-    },
-    {
-      "title": "Rivage v1.3.5-P2P",
-      "url": "https://www.skidrowreloaded.com/rivage-v1-3-5-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Rivage.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-21T02:05:35+00:00"
     }
   ]
 }
