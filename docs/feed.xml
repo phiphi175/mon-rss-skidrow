@@ -5,9 +5,23 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Mon, 30 Nov 2026 04:40:41 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 04:45:41 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>NBA 2K27 v3.0-P2P</title>
+      <link>https://www.skidrowreloaded.com/nba-2k27-v3-0-p2p/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/nba-2k27-v3-0-p2p/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/08/NBA-2K27.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/08/NBA-2K27.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Firefighting Simulator Ignite v1.0072-P2P</title>
+      <link>https://www.skidrowreloaded.com/firefighting-simulator-ignite-v1-0072-p2p/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/firefighting-simulator-ignite-v1-0072-p2p/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2025/09/Firefighting-Simulator-Ignite-pc-free-download.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2025/09/Firefighting-Simulator-Ignite-pc-free-download.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>SUPER ROBOT WARS Y v1.4.1-P2P</title>
       <link>https://www.skidrowreloaded.com/super-robot-wars-y-v1-4-1-p2p/</link>
@@ -1253,20 +1267,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/blazblue-entropy-effect-v1-1-2-147452-p2p/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/02/BlazBlue-Entropy-Effect-X.png" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/02/BlazBlue-Entropy-Effect-X.png" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>September 7th v1.4-P2P</title>
-      <link>https://www.skidrowreloaded.com/september-7th-v1-4-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/september-7th-v1-4-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2023/01/September-7th-pc-free-download.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2023/01/September-7th-pc-free-download.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Field of Glory Kingdoms v1.08.3-P2P</title>
-      <link>https://www.skidrowreloaded.com/field-of-glory-kingdoms-v1-08-3-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/field-of-glory-kingdoms-v1-08-3-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2024/06/Field-of-Glory-Kingdoms-pc-free-download.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2024/06/Field-of-Glory-Kingdoms-pc-free-download.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

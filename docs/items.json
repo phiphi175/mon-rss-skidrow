@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-11-30T04:40:41+00:00",
-  "last_success_at": "2026-11-30T04:40:41+00:00",
+  "checked_at": "2026-11-30T04:45:41+00:00",
+  "last_success_at": "2026-11-30T04:45:41+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,22 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "NBA 2K27 v3.0-P2P",
+      "url": "https://www.skidrowreloaded.com/nba-2k27-v3-0-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/08/NBA-2K27.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-11-30T04:45:41+00:00"
+    },
+    {
+      "title": "Firefighting Simulator Ignite v1.0072-P2P",
+      "url": "https://www.skidrowreloaded.com/firefighting-simulator-ignite-v1-0072-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/09/Firefighting-Simulator-Ignite-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-11-30T04:45:41+00:00"
+    },
     {
       "title": "SUPER ROBOT WARS Y v1.4.1-P2P",
       "url": "https://www.skidrowreloaded.com/super-robot-wars-y-v1-4-1-p2p/",
@@ -1433,22 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/blazblue-entropy-effect-v1-1-2-147452-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/02/BlazBlue-Entropy-Effect-X.png",
-      "image_checked_at": "",
-      "first_seen": "2026-11-21T02:05:35+00:00"
-    },
-    {
-      "title": "September 7th v1.4-P2P",
-      "url": "https://www.skidrowreloaded.com/september-7th-v1-4-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/01/September-7th-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-21T02:05:35+00:00"
-    },
-    {
-      "title": "Field of Glory Kingdoms v1.08.3-P2P",
-      "url": "https://www.skidrowreloaded.com/field-of-glory-kingdoms-v1-08-3-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/06/Field-of-Glory-Kingdoms-pc-free-download.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-21T02:05:35+00:00"
     }
