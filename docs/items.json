@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-11-30T06:20:43+00:00",
-  "last_success_at": "2026-11-30T06:20:43+00:00",
+  "checked_at": "2026-11-30T06:25:34+00:00",
+  "last_success_at": "2026-11-30T06:25:34+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,22 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Winx Club Moonlight Quest-RUNE",
+      "url": "https://www.skidrowreloaded.com/winx-club-moonlight-quest-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Winx-Club-Moonlight-Quest.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-11-30T06:25:34+00:00"
+    },
+    {
+      "title": "The Talos Principle 2 Beyond The Beam-RUNE",
+      "url": "https://www.skidrowreloaded.com/the-talos-principle-2-beyond-the-beam-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/The-Talos-Principle-2.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-11-30T06:25:34+00:00"
+    },
     {
       "title": "NBA 2K27 v3.0-P2P",
       "url": "https://www.skidrowreloaded.com/nba-2k27-v3-0-p2p/",
@@ -1433,22 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/rivage-v1-3-5-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Rivage.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-21T02:05:35+00:00"
-    },
-    {
-      "title": "Escape Simulator 2 Apocalypse v22866r-P2P",
-      "url": "https://www.skidrowreloaded.com/escape-simulator-2-apocalypse-v22866r-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Escape-Simulator-2-Apocalypse-dlc.png",
-      "image_checked_at": "",
-      "first_seen": "2026-11-21T02:05:35+00:00"
-    },
-    {
-      "title": "BlazBlue Entropy Effect v1.1.2.147452-P2P",
-      "url": "https://www.skidrowreloaded.com/blazblue-entropy-effect-v1-1-2-147452-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/02/BlazBlue-Entropy-Effect-X.png",
       "image_checked_at": "",
       "first_seen": "2026-11-21T02:05:35+00:00"
     }
