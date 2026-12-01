@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-01T14:55:36+00:00",
-  "last_success_at": "2026-12-01T14:55:36+00:00",
+  "checked_at": "2026-12-01T15:01:09+00:00",
+  "last_success_at": "2026-12-01T15:01:09+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "John Carpenters Toxic Commando-RUNE",
+      "url": "https://www.skidrowreloaded.com/john-carpenters-toxic-commando-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/John-Carpenters-Toxic-Commando.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-01T15:01:09+00:00"
+    },
     {
       "title": "Hela of Mice and Magic-RUNE",
       "url": "https://www.skidrowreloaded.com/hela-of-mice-and-magic-rune/",
@@ -1443,14 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/12/House-Flipper-2-pc-free-download.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-22T02:10:39+00:00"
-    },
-    {
-      "title": "Grand Theft Timeline Early Access",
-      "url": "https://www.skidrowreloaded.com/grand-theft-timeline-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Grand-Theft-Timeline.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-21T19:01:03+00:00"
     }
   ]
 }
