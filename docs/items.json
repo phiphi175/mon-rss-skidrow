@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-01T02:10:42+00:00",
-  "last_success_at": "2026-12-01T02:10:42+00:00",
+  "checked_at": "2026-12-01T02:15:42+00:00",
+  "last_success_at": "2026-12-01T02:15:42+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Grim Dawn v1.3.1.2-P2P",
+      "url": "https://www.skidrowreloaded.com/grim-dawn-v1-3-1-2-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Grim-Dawn.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-01T02:15:42+00:00"
+    },
     {
       "title": "Aeterna Noctis Ultimate Edition-RUNE",
       "url": "https://www.skidrowreloaded.com/aeterna-noctis-ultimate-edition-rune/",
@@ -1443,14 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Victoria-3.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-21T09:35:31+00:00"
-    },
-    {
-      "title": "Eastern Era Skyward Hearth-RUNE",
-      "url": "https://www.skidrowreloaded.com/eastern-era-skyward-hearth-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Eastern-Era.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-21T03:55:37+00:00"
     }
   ]
 }
