@@ -5,9 +5,23 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Tue, 01 Dec 2026 14:10:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:15:41 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hakoniwa Electric-GoldBerg</title>
+      <link>https://www.skidrowreloaded.com/hakoniwa-electric-goldberg/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/hakoniwa-electric-goldberg/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Hakoniwa-Electric.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Hakoniwa-Electric.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Near Mint Early Access</title>
+      <link>https://www.skidrowreloaded.com/near-mint-early-access/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/near-mint-early-access/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Near-Mint.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Near-Mint.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Factorio v2.1.25-TENOKE</title>
       <link>https://www.skidrowreloaded.com/factorio-v2-1-25-tenoke/</link>
@@ -1253,20 +1267,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/keepsake-county-goldberg/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Keepsake-County.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Keepsake-County.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Warlords IV Heroes of Etheria-GoldBerg</title>
-      <link>https://www.skidrowreloaded.com/warlords-iv-heroes-of-etheria-goldberg/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/warlords-iv-heroes-of-etheria-goldberg/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Warlords-IV-Heroes-of-Etheria.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Warlords-IV-Heroes-of-Etheria.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Volvys Adventure Reslimed-GoldBerg</title>
-      <link>https://www.skidrowreloaded.com/volvys-adventure-reslimed-goldberg/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/volvys-adventure-reslimed-goldberg/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Volvys-Adventure-Reslimed.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Volvys-Adventure-Reslimed.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

@@ -1,17 +1,33 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-01T14:10:43+00:00",
-  "last_success_at": "2026-12-01T14:10:43+00:00",
+  "checked_at": "2026-12-01T14:15:41+00:00",
+  "last_success_at": "2026-12-01T14:15:41+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: HTTPSConnectionPool(host='www.skidrowreloaded.com', port=443): Read timed out. (read timeout=16)"
   ],
   "items": [
+    {
+      "title": "Hakoniwa Electric-GoldBerg",
+      "url": "https://www.skidrowreloaded.com/hakoniwa-electric-goldberg/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Hakoniwa-Electric.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-01T14:15:41+00:00"
+    },
+    {
+      "title": "Near Mint Early Access",
+      "url": "https://www.skidrowreloaded.com/near-mint-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Near-Mint.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-01T14:15:41+00:00"
+    },
     {
       "title": "Factorio v2.1.25-TENOKE",
       "url": "https://www.skidrowreloaded.com/factorio-v2-1-25-tenoke/",
@@ -1433,22 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/keepsake-county-goldberg/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Keepsake-County.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-21T13:01:09+00:00"
-    },
-    {
-      "title": "Warlords IV Heroes of Etheria-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/warlords-iv-heroes-of-etheria-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Warlords-IV-Heroes-of-Etheria.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-21T13:01:09+00:00"
-    },
-    {
-      "title": "Volvys Adventure Reslimed-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/volvys-adventure-reslimed-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Volvys-Adventure-Reslimed.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-21T13:01:09+00:00"
     }
