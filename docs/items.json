@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-01T02:25:38+00:00",
-  "last_success_at": "2026-12-01T02:25:38+00:00",
+  "checked_at": "2026-12-01T02:30:57+00:00",
+  "last_success_at": "2026-12-01T02:30:57+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,46 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "GrimKeep-TENOKE",
+      "url": "https://www.skidrowreloaded.com/grimkeep-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/GrimKeep.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-01T02:30:57+00:00"
+    },
+    {
+      "title": "Wizdom Academy-TENOKE",
+      "url": "https://www.skidrowreloaded.com/wizdom-academy-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/04/Wizdom-Academy-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-01T02:30:57+00:00"
+    },
+    {
+      "title": "Cinema Simulator 2027-TENOKE",
+      "url": "https://www.skidrowreloaded.com/cinema-simulator-2027-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Cinema-Simulator-2027.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-01T02:30:57+00:00"
+    },
+    {
+      "title": "Metal Garden v2.9.2-TENOKE",
+      "url": "https://www.skidrowreloaded.com/metal-garden-v2-9-2-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/03/Metal-Garden-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-01T02:30:57+00:00"
+    },
+    {
+      "title": "Chill with You Lo-Fi Story The Dream Ahead of Us-TENOKE",
+      "url": "https://www.skidrowreloaded.com/chill-with-you-lo-fi-story-the-dream-ahead-of-us-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/11/Chill-with-You-Lo-Fi-Story.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-01T02:30:57+00:00"
+    },
     {
       "title": "Grim Dawn v1.3.1.2-P2P",
       "url": "https://www.skidrowreloaded.com/grim-dawn-v1-3-1-2-p2p/",
@@ -1411,46 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Rock-Band-Simulator.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-21T13:01:09+00:00"
-    },
-    {
-      "title": "Warpack-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/warpack-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Warpack.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-21T13:01:09+00:00"
-    },
-    {
-      "title": "Rocket Scrapyard-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/rocket-scrapyard-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Rocket-Scrapyard.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-21T13:01:09+00:00"
-    },
-    {
-      "title": "Theocracy-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/theocracy-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Theocracy.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-21T13:01:09+00:00"
-    },
-    {
-      "title": "Soldiers at War-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/soldiers-at-war-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Soldiers-at-War.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-21T13:01:09+00:00"
-    },
-    {
-      "title": "Victoria 3 Grand Edition v1.15.2-P2P",
-      "url": "https://www.skidrowreloaded.com/victoria-3-grand-edition-v1-15-2-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Victoria-3.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-21T09:35:31+00:00"
     }
   ]
 }
