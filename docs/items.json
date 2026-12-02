@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-02T12:25:34+00:00",
-  "last_success_at": "2026-12-02T12:25:34+00:00",
+  "checked_at": "2026-12-02T12:31:03+00:00",
+  "last_success_at": "2026-12-02T12:31:03+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Diablo III Eternal Collection v1.46-P2P",
+      "url": "https://www.skidrowreloaded.com/diablo-iii-eternal-collection-v1-46-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Diablo-III-Eternal-Collection.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-02T12:31:03+00:00"
+    },
     {
       "title": "Forza Horizon 6 v498.592-P2P",
       "url": "https://www.skidrowreloaded.com/forza-horizon-6-v498-592-p2p/",
@@ -1441,14 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/no-visitors-allowed-goldberg/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/No-Visitors-Allowed.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-23T14:50:43+00:00"
-    },
-    {
-      "title": "Last Bake-P2P",
-      "url": "https://www.skidrowreloaded.com/last-bake-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Last-Bake.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-23T14:50:43+00:00"
     }
