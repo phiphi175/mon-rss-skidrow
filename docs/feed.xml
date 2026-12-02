@@ -5,7 +5,7 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 02 Dec 2026 21:35:37 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 21:40:55 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -16,18 +16,18 @@
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Barotrauma-Home-and-Harbor.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
     <item>
-      <title>TerraTech Legion Susan Ventura-RUNE</title>
-      <link>https://www.skidrowreloaded.com/terratech-legion-susan-ventura-rune/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/terratech-legion-susan-ventura-rune/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/04/TerraTech-Legion.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/04/TerraTech-Legion.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Steel Umbrella Early Access</title>
       <link>https://www.skidrowreloaded.com/steel-umbrella-early-access/</link>
       <guid isPermaLink="true">https://www.skidrowreloaded.com/steel-umbrella-early-access/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Steel-Umbrella.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Steel-Umbrella.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>TerraTech Legion Susan Ventura-RUNE</title>
+      <link>https://www.skidrowreloaded.com/terratech-legion-susan-ventura-rune/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/terratech-legion-susan-ventura-rune/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/04/TerraTech-Legion.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/04/TerraTech-Legion.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
     <item>
       <title>T.S.K Commander-GoldBerg</title>
