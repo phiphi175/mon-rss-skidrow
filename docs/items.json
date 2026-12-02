@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-02T12:20:45+00:00",
-  "last_success_at": "2026-12-02T12:20:45+00:00",
+  "checked_at": "2026-12-02T12:25:34+00:00",
+  "last_success_at": "2026-12-02T12:25:34+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,46 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Forza Horizon 6 v498.592-P2P",
+      "url": "https://www.skidrowreloaded.com/forza-horizon-6-v498-592-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/05/Forza-Horizon-6.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-02T12:25:34+00:00"
+    },
+    {
+      "title": "Gears of War E-Day v4985303-P2P",
+      "url": "https://www.skidrowreloaded.com/gears-of-war-e-day-v4985303-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Gears-of-War-E-Day.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-02T12:25:34+00:00"
+    },
+    {
+      "title": "ICARUS v3.0.38.160489-P2P",
+      "url": "https://www.skidrowreloaded.com/icarus-v3-0-38-160489-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/08/ICARUS-pc-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-02T12:25:34+00:00"
+    },
+    {
+      "title": "GROUND BRANCH v1.1.0.22753-P2P",
+      "url": "https://www.skidrowreloaded.com/ground-branch-v1-1-0-22753-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/GROUND-BRANCH.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-02T12:25:34+00:00"
+    },
+    {
+      "title": "Valor Mortis v20261126-P2P",
+      "url": "https://www.skidrowreloaded.com/valor-mortis-v20261126-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Valor-Mortis.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-02T12:25:34+00:00"
+    },
     {
       "title": "Subnautica 2 v0.2.0.0 Early Access",
       "url": "https://www.skidrowreloaded.com/subnautica-2-v0-2-0-0-early-access/",
@@ -1411,46 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Last-Bake.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-23T14:50:43+00:00"
-    },
-    {
-      "title": "Dispatch Simulator-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/dispatch-simulator-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Dispatch-Simulator.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-23T14:50:43+00:00"
-    },
-    {
-      "title": "Hello Doctor Early Access",
-      "url": "https://www.skidrowreloaded.com/hello-doctor-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Hello-Doctor.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-23T14:50:43+00:00"
-    },
-    {
-      "title": "Phantom Blade Zero-VOICES38",
-      "url": "https://www.skidrowreloaded.com/phantom-blade-zero-voices38/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Phantom-Blade-Zero-pc.png",
-      "image_checked_at": "",
-      "first_seen": "2026-11-23T00:10:42+00:00"
-    },
-    {
-      "title": "ICARUS v3.0.37.160033-P2P",
-      "url": "https://www.skidrowreloaded.com/icarus-v3-0-37-160033-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2022/09/ICARUS-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-23T01:05:37+00:00"
-    },
-    {
-      "title": "ZERO PARADES Directors Cut v1.1.40910-P2P",
-      "url": "https://www.skidrowreloaded.com/zero-parades-directors-cut-v1-1-40910-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/ZERO-PARADES-Directors-Cut.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-23T01:05:37+00:00"
     }
   ]
 }
