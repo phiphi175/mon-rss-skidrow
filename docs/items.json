@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-02T13:35:39+00:00",
-  "last_success_at": "2026-12-02T13:35:39+00:00",
+  "checked_at": "2026-12-02T13:40:51+00:00",
+  "last_success_at": "2026-12-02T13:40:51+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,22 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "The Roast Coffee Shop Simulator-TENOKE",
+      "url": "https://www.skidrowreloaded.com/the-roast-coffee-shop-simulator-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/The-Roast-Coffee-Shop-Simulator.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-02T13:40:51+00:00"
+    },
+    {
+      "title": "Magic Kingdom-TENOKE",
+      "url": "https://www.skidrowreloaded.com/magic-kingdom-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Magic-Kingdom.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-02T13:40:51+00:00"
+    },
     {
       "title": "Escape from Tarkov v16.9.5.40743-P2P",
       "url": "https://www.skidrowreloaded.com/escape-from-tarkov-v16-9-5-40743-p2p/",
@@ -1435,22 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/WE-ARE-FOOTBALL-2027.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-24T01:31:05+00:00"
-    },
-    {
-      "title": "The Legend of Zelda Links Awakening v1.1.0-P2P",
-      "url": "https://www.skidrowreloaded.com/the-legend-of-zelda-links-awakening-v1-1-0-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/The-Legend-of-Zelda-Links-Awakening.png",
-      "image_checked_at": "",
-      "first_seen": "2026-11-24T01:31:05+00:00"
-    },
-    {
-      "title": "Stellaris Willpower-RUNE",
-      "url": "https://www.skidrowreloaded.com/stellaris-willpower-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Stellaris-Willpower.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-23T14:50:43+00:00"
     }
   ]
 }
