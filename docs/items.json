@@ -1,18 +1,65 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-02T15:35:35+00:00",
-  "last_success_at": "2026-12-02T15:30:59+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-02T15:40:43+00:00",
+  "last_success_at": "2026-12-02T15:40:43+00:00",
+  "status": "ok",
+  "source_type": "Page d'accueil HTML",
+  "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "HTML : HTTPSConnectionPool(host='www.skidrowreloaded.com', port=443): Read timed out."
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: HTTPSConnectionPool(host='www.skidrowreloaded.com', port=443): Read timed out. (read timeout=16)"
   ],
   "items": [
+    {
+      "title": "TerraTech Legion Susan Ventura-RUNE",
+      "url": "https://www.skidrowreloaded.com/terratech-legion-susan-ventura-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/04/TerraTech-Legion.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-02T15:40:43+00:00"
+    },
+    {
+      "title": "Steel Umbrella Early Access",
+      "url": "https://www.skidrowreloaded.com/steel-umbrella-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Steel-Umbrella.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-02T15:40:43+00:00"
+    },
+    {
+      "title": "T.S.K Commander-GoldBerg",
+      "url": "https://www.skidrowreloaded.com/t-s-k-commander-goldberg/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/T.S.K-Commander.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-02T15:40:43+00:00"
+    },
+    {
+      "title": "MYTHHUNT Early Access",
+      "url": "https://www.skidrowreloaded.com/mythhunt-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/MYTHHUNT.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-02T15:40:43+00:00"
+    },
+    {
+      "title": "SCRAPSCRAP-GoldBerg",
+      "url": "https://www.skidrowreloaded.com/scrapscrap-goldberg/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/SCRAPSCRAP.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-02T15:40:43+00:00"
+    },
+    {
+      "title": "Mayday Airways-GoldBerg",
+      "url": "https://www.skidrowreloaded.com/mayday-airways-goldberg/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Mayday-Airways.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-02T15:40:43+00:00"
+    },
     {
       "title": "Monastery-TENOKE",
       "url": "https://www.skidrowreloaded.com/monastery-tenoke/",
@@ -1404,54 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Bee-Shrimp-Aquarium.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-24T15:25:37+00:00"
-    },
-    {
-      "title": "Serious Sam Fusion-RUNE",
-      "url": "https://www.skidrowreloaded.com/serious-sam-fusion-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Serious-Sam-Fusion.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-24T02:25:31+00:00"
-    },
-    {
-      "title": "Valor Mortis v20261123-P2P",
-      "url": "https://www.skidrowreloaded.com/valor-mortis-v20261123-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Valor-Mortis.png",
-      "image_checked_at": "",
-      "first_seen": "2026-11-24T02:01:09+00:00"
-    },
-    {
-      "title": "Factorio v2.1.25-P2P",
-      "url": "https://www.skidrowreloaded.com/factorio-v2-1-25-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/10/Factorio-pc-free-download.png",
-      "image_checked_at": "",
-      "first_seen": "2026-11-24T02:01:09+00:00"
-    },
-    {
-      "title": "Corsair Cove v1.8.0.250682-P2P",
-      "url": "https://www.skidrowreloaded.com/corsair-cove-v1-8-0-250682-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Corsair-Cove.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-24T01:35:34+00:00"
-    },
-    {
-      "title": "Workers and Resources SR Space Program-RUNE",
-      "url": "https://www.skidrowreloaded.com/workers-and-resources-soviet-republic-space-program-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/12/Workers-And-Resources-Soviet-Republic.png",
-      "image_checked_at": "",
-      "first_seen": "2026-11-24T01:35:34+00:00"
-    },
-    {
-      "title": "AI War 2 Forge Of Titans-RUNE",
-      "url": "https://www.skidrowreloaded.com/ai-war-2-forge-of-titans-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2019/03/AI-War-2.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-24T01:31:05+00:00"
     }
   ]
 }
