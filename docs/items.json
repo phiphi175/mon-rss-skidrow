@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-02T12:31:03+00:00",
-  "last_success_at": "2026-12-02T12:31:03+00:00",
+  "checked_at": "2026-12-02T12:35:37+00:00",
+  "last_success_at": "2026-12-02T12:35:37+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Escape from Tarkov v16.9.5.40743-P2P",
+      "url": "https://www.skidrowreloaded.com/escape-from-tarkov-v16-9-5-40743-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2021/07/Escape-from-Tarkov-free-download-pc.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-02T12:35:37+00:00"
+    },
     {
       "title": "Diablo III Eternal Collection v1.46-P2P",
       "url": "https://www.skidrowreloaded.com/diablo-iii-eternal-collection-v1-46-p2p/",
@@ -1441,14 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/stellaris-willpower-rune/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Stellaris-Willpower.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-23T14:50:43+00:00"
-    },
-    {
-      "title": "No Visitors Allowed-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/no-visitors-allowed-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/No-Visitors-Allowed.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-23T14:50:43+00:00"
     }
