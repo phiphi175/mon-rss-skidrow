@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-02T00:55:36+00:00",
-  "last_success_at": "2026-12-02T00:55:36+00:00",
+  "checked_at": "2026-12-02T01:01:11+00:00",
+  "last_success_at": "2026-12-02T01:01:11+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,70 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Dying Light 2 Stay Human v1.30.3-P2P",
+      "url": "https://www.skidrowreloaded.com/dying-light-2-stay-human-v1-30-3-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/11/Dying-Light-2-Stay-Human.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-02T01:01:11+00:00"
+    },
+    {
+      "title": "Quarantine Zone The Last Check v2.1.6.2804-P2P",
+      "url": "https://www.skidrowreloaded.com/quarantine-zone-the-last-check-v2-1-6-2804-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Quarantine-Zone-The-Last-Check.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-02T01:01:11+00:00"
+    },
+    {
+      "title": "Song of Kings-GoldBerg",
+      "url": "https://www.skidrowreloaded.com/song-of-kings-goldberg/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Song-of-Kings.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-02T01:01:11+00:00"
+    },
+    {
+      "title": "Corsair Cove v1.8.1.251393-P2P",
+      "url": "https://www.skidrowreloaded.com/corsair-cove-v1-8-1-251393-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Corsair-Cove.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-02T01:01:11+00:00"
+    },
+    {
+      "title": "Lucky me-GoldBerg",
+      "url": "https://www.skidrowreloaded.com/lucky-me-goldberg/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/lucky-me.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-02T01:01:11+00:00"
+    },
+    {
+      "title": "Sacred 2 Remaster v22266-P2P",
+      "url": "https://www.skidrowreloaded.com/sacred-2-remaster-v22266-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/11/Sacred-2-Remaster.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-02T01:01:11+00:00"
+    },
+    {
+      "title": "Frosthaven v1.0.34625-P2P",
+      "url": "https://www.skidrowreloaded.com/frosthaven-v1-0-34625-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Frosthaven.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-02T01:01:11+00:00"
+    },
+    {
+      "title": "Banquet for Fools v1.109-P2P",
+      "url": "https://www.skidrowreloaded.com/banquet-for-fools-v1-109-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Banquet-for-Fools.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-02T01:01:11+00:00"
+    },
     {
       "title": "Halloween The Game v1.3.0.81270-P2P",
       "url": "https://www.skidrowreloaded.com/halloween-the-game-v1-3-0-81270-p2p/",
@@ -1387,70 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/11/Sacred-2-Remaster.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-23T01:05:37+00:00"
-    },
-    {
-      "title": "Frosthaven v1.0.34595-P2P",
-      "url": "https://www.skidrowreloaded.com/frosthaven-v1-0-34595-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Frosthaven.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-23T01:05:37+00:00"
-    },
-    {
-      "title": "Dolls Nest v1.3.2-P2P",
-      "url": "https://www.skidrowreloaded.com/dolls-nest-v1-3-2-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/04/Dolls-Nest-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-23T01:05:37+00:00"
-    },
-    {
-      "title": "Crusader Kings III v1.21.0.3-P2P",
-      "url": "https://www.skidrowreloaded.com/crusader-kings-iii-v1-21-0-3-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2022/09/Crusader-Kings-III-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-23T01:05:37+00:00"
-    },
-    {
-      "title": "Crimson Moon v1.1.1.175390-P2P",
-      "url": "https://www.skidrowreloaded.com/crimson-moon-v1-1-1-175390-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Crimson-Moon.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-23T01:05:37+00:00"
-    },
-    {
-      "title": "Cairn v1.1.630s-P2P",
-      "url": "https://www.skidrowreloaded.com/cairn-v1-1-630s-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/01/Cairn-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-23T01:05:37+00:00"
-    },
-    {
-      "title": "BeamNG Drive v0.40.6.0.312033 Early Access",
-      "url": "https://www.skidrowreloaded.com/beamng-drive-v0-40-6-0-312033-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2022/06/BeamNG-Drive-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-23T01:05:37+00:00"
-    },
-    {
-      "title": "Hold the Dawn-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/hold-the-dawn-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Hold-the-Dawn.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-22T13:15:40+00:00"
-    },
-    {
-      "title": "Olympius-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/olympius-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Olympius.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-22T13:15:40+00:00"
     }
   ]
 }
