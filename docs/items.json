@@ -1,18 +1,25 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-02T18:01:11+00:00",
-  "last_success_at": "2026-12-02T17:45:43+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-02T18:05:32+00:00",
+  "last_success_at": "2026-12-02T18:05:32+00:00",
+  "status": "ok",
+  "source_type": "Page d'accueil HTML",
+  "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/?feed=rss2",
-    "HTML non interrogé (robots.txt : HTTP 403)"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: HTTPSConnectionPool(host='www.skidrowreloaded.com', port=443): Read timed out. (read timeout=16)"
   ],
   "items": [
+    {
+      "title": "Barotrauma Home and Harbor-RUNE",
+      "url": "https://www.skidrowreloaded.com/barotrauma-home-and-harbor-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Barotrauma-Home-and-Harbor.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-02T18:05:32+00:00"
+    },
     {
       "title": "Steel Umbrella Early Access",
       "url": "https://www.skidrowreloaded.com/steel-umbrella-early-access/",
@@ -1442,14 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/netherwake-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Netherwake.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-24T15:25:37+00:00"
-    },
-    {
-      "title": "Bee Shrimp Aquarium-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/bee-shrimp-aquarium-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Bee-Shrimp-Aquarium.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-24T15:25:37+00:00"
     }
