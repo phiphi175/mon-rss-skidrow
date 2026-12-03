@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-03T13:45:56+00:00",
-  "last_success_at": "2026-12-03T13:45:56+00:00",
+  "checked_at": "2026-12-03T13:50:45+00:00",
+  "last_success_at": "2026-12-03T13:50:45+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Waltz and Jam-RUNE",
+      "url": "https://www.skidrowreloaded.com/waltz-and-jam-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Waltz-and-Jam.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-03T13:50:45+00:00"
+    },
     {
       "title": "Dinghai The Ocean Pillar-RUNE",
       "url": "https://www.skidrowreloaded.com/dinghai-the-ocean-pillar-rune/",
@@ -1441,14 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/node-protocol-early-access/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/NODE-PROTOCOL.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-25T13:25:32+00:00"
-    },
-    {
-      "title": "No Asteroids-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/no-asteroids-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/No-Asteroids.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-25T13:25:32+00:00"
     }
