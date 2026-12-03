@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-03T04:45:44+00:00",
-  "last_success_at": "2026-12-03T04:45:44+00:00",
+  "checked_at": "2026-12-03T04:50:46+00:00",
+  "last_success_at": "2026-12-03T04:50:46+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Minecraft Dungeons II The Humblers Awaken-RUNE",
+      "url": "https://www.skidrowreloaded.com/minecraft-dungeons-ii-the-humblers-awaken-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Minecraft-Dungeons-II.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-03T04:50:46+00:00"
+    },
     {
       "title": "Book Nook-TENOKE",
       "url": "https://www.skidrowreloaded.com/book-nook-tenoke/",
@@ -1441,14 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/brave-new-wonders-v20261124-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Brave-New-Wonders.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-25T05:20:41+00:00"
-    },
-    {
-      "title": "Dead or Alive 6 Last Round v1.19-P2P",
-      "url": "https://www.skidrowreloaded.com/dead-or-alive-6-last-round-v1-19-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/06/DEAD-OR-ALIVE-6-Last-Round.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-25T05:20:41+00:00"
     }
