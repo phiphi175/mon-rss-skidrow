@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-03T03:30:56+00:00",
-  "last_success_at": "2026-12-03T03:30:56+00:00",
+  "checked_at": "2026-12-03T03:35:38+00:00",
+  "last_success_at": "2026-12-03T03:35:38+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Sengoku Dynasty v1.2.3.1-P2P",
+      "url": "https://www.skidrowreloaded.com/sengoku-dynasty-v1-2-3-1-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/11/Sengoku-Dynasty-pc-free-download.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-03T03:35:38+00:00"
+    },
     {
       "title": "Warhammer 40000 Dawn of War IV v1.0.3-P2P",
       "url": "https://www.skidrowreloaded.com/warhammer-40000-dawn-of-war-iv-v1-0-3-p2p/",
@@ -1443,14 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Ascend-to-ZERO.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-25T01:35:33+00:00"
-    },
-    {
-      "title": "DOOM The Dark Ages v20261123-P2P",
-      "url": "https://www.skidrowreloaded.com/doom-the-dark-ages-v20261123-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/DOOM-The-Dark-Ages.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-25T01:30:54+00:00"
     }
   ]
 }
