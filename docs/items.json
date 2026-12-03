@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-03T17:30:58+00:00",
-  "last_success_at": "2026-12-03T17:30:58+00:00",
+  "checked_at": "2026-12-03T17:35:43+00:00",
+  "last_success_at": "2026-12-03T17:35:43+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,22 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Blind Descent Early Access",
+      "url": "https://www.skidrowreloaded.com/blind-descent-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Blind-Descent.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-03T17:35:43+00:00"
+    },
+    {
+      "title": "Cronos The New Dawn Lazarus-RUNE",
+      "url": "https://www.skidrowreloaded.com/cronos-the-new-dawn-lazarus-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Cronos-Lazarus.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-03T17:35:43+00:00"
+    },
     {
       "title": "Waltz and Jam-RUNE",
       "url": "https://www.skidrowreloaded.com/waltz-and-jam-rune/",
@@ -1433,22 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/rent-out-together-goldberg/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Rent-Out-Together.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-25T13:25:32+00:00"
-    },
-    {
-      "title": "PC Store Together-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/pc-store-together-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/PC-Store-Together.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-25T13:25:32+00:00"
-    },
-    {
-      "title": "NODE PROTOCOL Early Access",
-      "url": "https://www.skidrowreloaded.com/node-protocol-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/NODE-PROTOCOL.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-25T13:25:32+00:00"
     }
