@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-03T03:45:50+00:00",
-  "last_success_at": "2026-12-03T03:45:50+00:00",
+  "checked_at": "2026-12-03T03:50:41+00:00",
+  "last_success_at": "2026-12-03T03:50:41+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,22 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "The Outer Worlds 2 Side Effects Guaranteed-RUNE",
+      "url": "https://www.skidrowreloaded.com/the-outer-worlds-2-side-effects-guaranteed-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/The-Outer-Worlds-2-Side-Effects-Guaranteed.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-03T03:50:41+00:00"
+    },
+    {
+      "title": "Cities Skylines II Park Adventures-RUNE",
+      "url": "https://www.skidrowreloaded.com/cities-skylines-ii-park-adventures-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Cities-Skylines-II-Park-Adventures.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-03T03:50:41+00:00"
+    },
     {
       "title": "Sengoku Dynasty v1.2.3.1-P2P",
       "url": "https://www.skidrowreloaded.com/sengoku-dynasty-v1-2-3-1-p2p/",
@@ -1435,22 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/08/Aliens-Fireteam-Elite-2.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-25T02:50:39+00:00"
-    },
-    {
-      "title": "Dinoblade v20261106-P2P",
-      "url": "https://www.skidrowreloaded.com/dinoblade-v20261106-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Dinoblade.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-25T02:05:32+00:00"
-    },
-    {
-      "title": "Ascend to ZERO v1.3.0-RUNE",
-      "url": "https://www.skidrowreloaded.com/ascend-to-zero-v1-3-0-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Ascend-to-ZERO.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-25T01:35:33+00:00"
     }
   ]
 }
