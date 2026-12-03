@@ -1,18 +1,65 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-03T11:05:42+00:00",
-  "last_success_at": "2026-12-03T11:01:14+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-03T11:10:42+00:00",
+  "last_success_at": "2026-12-03T11:10:42+00:00",
+  "status": "ok",
+  "source_type": "Page d'accueil HTML",
+  "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: HTTPSConnectionPool(host='www.skidrowreloaded.com', port=443): Read timed out. (read timeout=16)",
-    "HTML non interrogé (robots.txt inaccessible : ReadTimeout)"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: HTTPSConnectionPool(host='www.skidrowreloaded.com', port=443): Read timed out. (read timeout=16)"
   ],
   "items": [
+    {
+      "title": "Edge of Memories-RUNE",
+      "url": "https://www.skidrowreloaded.com/edge-of-memories-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Edge-of-Memories.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-03T11:10:42+00:00"
+    },
+    {
+      "title": "Hacker The Dark Shadow-GoldBerg",
+      "url": "https://www.skidrowreloaded.com/hacker-the-dark-shadow-goldberg/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Hacker-The-Dark-Shadow.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-03T11:10:42+00:00"
+    },
+    {
+      "title": "Going my way-P2P",
+      "url": "https://www.skidrowreloaded.com/going-my-way-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Going-my-way.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-03T11:10:42+00:00"
+    },
+    {
+      "title": "Still With Me-P2P",
+      "url": "https://www.skidrowreloaded.com/still-with-me-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Still-With-Me.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-03T11:10:42+00:00"
+    },
+    {
+      "title": "Anvilia-P2P",
+      "url": "https://www.skidrowreloaded.com/anvilia-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Anvilia.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-03T11:10:42+00:00"
+    },
+    {
+      "title": "Across the Obelisk Tales from the Obelisk-TENOKE",
+      "url": "https://www.skidrowreloaded.com/across-the-obelisk-tales-from-the-obelisk-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/08/Across-the-Obelisk-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-03T11:10:42+00:00"
+    },
     {
       "title": "Minecraft Dungeons II The Humblers Awaken-RUNE",
       "url": "https://www.skidrowreloaded.com/minecraft-dungeons-ii-the-humblers-awaken-rune/",
@@ -1404,54 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/C.L.T.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-25T13:25:32+00:00"
-    },
-    {
-      "title": "Jurassic Architect-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/jurassic-architect-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Jurassic-Architect.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-25T13:25:32+00:00"
-    },
-    {
-      "title": "TOUCHLINE CAPITAL Early Access",
-      "url": "https://www.skidrowreloaded.com/touchline-capital-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/TOUCHLINE-CAPITAL.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-25T13:25:32+00:00"
-    },
-    {
-      "title": "Storage Hunter Simulator No Refunds Edition-TENOKE",
-      "url": "https://www.skidrowreloaded.com/storage-hunter-simulator-no-refunds-edition-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Storage-Hunter-Simulator.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-25T12:35:33+00:00"
-    },
-    {
-      "title": "Symphony of War The Nephilim Saga Hold the Line-TENOKE",
-      "url": "https://www.skidrowreloaded.com/symphony-of-war-the-nephilim-saga-hold-the-line-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Symphony-of-War-The-Nephilim-Saga-Hold-the-Line.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-25T05:25:38+00:00"
-    },
-    {
-      "title": "FailRooms-TENOKE",
-      "url": "https://www.skidrowreloaded.com/failrooms-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/FailRooms.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-25T05:20:41+00:00"
-    },
-    {
-      "title": "Brave New Wonders v20261124-P2P",
-      "url": "https://www.skidrowreloaded.com/brave-new-wonders-v20261124-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Brave-New-Wonders.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-25T05:20:41+00:00"
     }
   ]
 }
