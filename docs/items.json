@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-03T17:55:34+00:00",
-  "last_success_at": "2026-12-03T17:55:34+00:00",
+  "checked_at": "2026-12-03T18:01:19+00:00",
+  "last_success_at": "2026-12-03T18:01:19+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Aeterna Lucis-RUNE",
+      "url": "https://www.skidrowreloaded.com/aeterna-lucis-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Aeterna-Lucis.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-03T18:01:19+00:00"
+    },
     {
       "title": "Blind Descent Early Access",
       "url": "https://www.skidrowreloaded.com/blind-descent-early-access/",
@@ -1443,14 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Moonfrost.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-25T14:01:12+00:00"
-    },
-    {
-      "title": "Rent Out Together-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/rent-out-together-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Rent-Out-Together.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-25T13:25:32+00:00"
     }
   ]
 }
