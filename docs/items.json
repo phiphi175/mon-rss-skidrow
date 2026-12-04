@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-04T03:45:43+00:00",
-  "last_success_at": "2026-12-04T03:45:43+00:00",
+  "checked_at": "2026-12-04T03:50:41+00:00",
+  "last_success_at": "2026-12-04T03:50:41+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "PANICORE v1.5.5-P2P",
+      "url": "https://www.skidrowreloaded.com/panicore-v1-5-5-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/PANICORE.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-04T03:50:41+00:00"
+    },
     {
       "title": "MY HERO ACADEMIA Alls Justice v5.00-P2P",
       "url": "https://www.skidrowreloaded.com/my-hero-academia-alls-justice-v5-00-p2p/",
@@ -1443,14 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Diablo-III-Reaper-of-Souls.png",
       "image_checked_at": "",
       "first_seen": "2026-11-26T05:25:33+00:00"
-    },
-    {
-      "title": "Fist of the North Star Lost Paradise-P2P",
-      "url": "https://www.skidrowreloaded.com/fist-of-the-north-star-lost-paradise-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Fist-of-the-North-Star-Lost-Paradise.png",
-      "image_checked_at": "",
-      "first_seen": "2026-11-26T03:55:33+00:00"
     }
   ]
 }
