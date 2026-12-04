@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-04T01:55:33+00:00",
-  "last_success_at": "2026-12-04T01:55:33+00:00",
+  "checked_at": "2026-12-04T02:01:09+00:00",
+  "last_success_at": "2026-12-04T02:01:09+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "MY HERO ACADEMIA Alls Justice v5.00-P2P",
+      "url": "https://www.skidrowreloaded.com/my-hero-academia-alls-justice-v5-00-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/02/MY-HERO-ACADEMIA-Alls-Justice.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-04T02:01:09+00:00"
+    },
     {
       "title": "RIDE 6 v1899043-P2P",
       "url": "https://www.skidrowreloaded.com/ride-6-v1899043-p2p/",
@@ -1443,14 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Fist-of-the-North-Star-Lost-Paradise.png",
       "image_checked_at": "",
       "first_seen": "2026-11-26T03:55:33+00:00"
-    },
-    {
-      "title": "Drakengard 3-P2P",
-      "url": "https://www.skidrowreloaded.com/drakengard-3-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Drakengard-3.png",
-      "image_checked_at": "",
-      "first_seen": "2026-11-26T03:10:52+00:00"
     }
   ]
 }
