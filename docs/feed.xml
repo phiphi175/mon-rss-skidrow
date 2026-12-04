@@ -5,9 +5,23 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 04 Dec 2026 22:55:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 23:01:20 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>REVLINE Early Access</title>
+      <link>https://www.skidrowreloaded.com/revline-early-access/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/revline-early-access/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/REVLINE.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/REVLINE.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cranked Early Access</title>
+      <link>https://www.skidrowreloaded.com/cranked-early-access/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/cranked-early-access/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Cranked.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Cranked.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>The Journey Home-RUNE</title>
       <link>https://www.skidrowreloaded.com/the-journey-home-rune/</link>
@@ -1253,20 +1267,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/lost-and-found-co-v1-2-2b-p2p/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Lost-and-Found-Co.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Lost-and-Found-Co.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Creature Kitchen v1.1.6-P2P</title>
-      <link>https://www.skidrowreloaded.com/creature-kitchen-v1-1-6-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/creature-kitchen-v1-1-6-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/02/Creature-Kitchen-pc-free-download.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/02/Creature-Kitchen-pc-free-download.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Tabletop Tavern v1.11.24.1-P2P</title>
-      <link>https://www.skidrowreloaded.com/tabletop-tavern-v1-11-24-1-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/tabletop-tavern-v1-11-24-1-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/06/Tabletop-Tavern.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/06/Tabletop-Tavern.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

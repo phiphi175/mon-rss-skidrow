@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-04T22:55:38+00:00",
-  "last_success_at": "2026-12-04T22:55:38+00:00",
+  "checked_at": "2026-12-04T23:01:20+00:00",
+  "last_success_at": "2026-12-04T23:01:20+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,22 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "REVLINE Early Access",
+      "url": "https://www.skidrowreloaded.com/revline-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/REVLINE.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-04T23:01:20+00:00"
+    },
+    {
+      "title": "Cranked Early Access",
+      "url": "https://www.skidrowreloaded.com/cranked-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Cranked.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-04T23:01:20+00:00"
+    },
     {
       "title": "The Journey Home-RUNE",
       "url": "https://www.skidrowreloaded.com/the-journey-home-rune/",
@@ -1433,22 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/lost-and-found-co-v1-2-2b-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Lost-and-Found-Co.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-27T00:55:36+00:00"
-    },
-    {
-      "title": "Creature Kitchen v1.1.6-P2P",
-      "url": "https://www.skidrowreloaded.com/creature-kitchen-v1-1-6-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/02/Creature-Kitchen-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-27T00:55:36+00:00"
-    },
-    {
-      "title": "Tabletop Tavern v1.11.24.1-P2P",
-      "url": "https://www.skidrowreloaded.com/tabletop-tavern-v1-11-24-1-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/06/Tabletop-Tavern.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-27T00:55:36+00:00"
     }
