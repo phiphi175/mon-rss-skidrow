@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-04T07:40:45+00:00",
-  "last_success_at": "2026-12-04T07:40:45+00:00",
+  "checked_at": "2026-12-04T07:45:45+00:00",
+  "last_success_at": "2026-12-04T07:45:45+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,30 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "BloodRush Undying Wish-TENOKE",
+      "url": "https://www.skidrowreloaded.com/bloodrush-undying-wish-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/BloodRush-Undying-Wish.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-04T07:45:45+00:00"
+    },
+    {
+      "title": "Suzerain Stories The Neutral Lens-TENOKE",
+      "url": "https://www.skidrowreloaded.com/suzerain-stories-the-neutral-lens-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/03/Suzerain-Kingdom-of-Rizia-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-04T07:45:45+00:00"
+    },
+    {
+      "title": "PowerWash Simulator 2 Barbie Pack-TENOKE",
+      "url": "https://www.skidrowreloaded.com/powerwash-simulator-2-barbie-pack-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/10/PowerWash-Simulator-2-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-04T07:45:45+00:00"
+    },
     {
       "title": "Warhammer 40000 Dawn of War IV v20261203-P2P",
       "url": "https://www.skidrowreloaded.com/warhammer-40000-dawn-of-war-iv-v20261203-p2p/",
@@ -1427,30 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/01/Business-Simulator-2026.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-26T16:50:47+00:00"
-    },
-    {
-      "title": "Double Whammy Early Access",
-      "url": "https://www.skidrowreloaded.com/double-whammy-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Double-Whammy.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-26T15:55:35+00:00"
-    },
-    {
-      "title": "The Cozy Funemployment-P2P",
-      "url": "https://www.skidrowreloaded.com/the-cozy-funemployment-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/The-Cozy-Funemployment-1.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-26T15:55:35+00:00"
-    },
-    {
-      "title": "Eletta-P2P",
-      "url": "https://www.skidrowreloaded.com/eletta-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Eletta.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-26T15:55:35+00:00"
     }
   ]
 }
