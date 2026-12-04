@@ -1,17 +1,41 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-04T15:30:57+00:00",
-  "last_success_at": "2026-12-04T15:30:57+00:00",
+  "checked_at": "2026-12-04T15:35:37+00:00",
+  "last_success_at": "2026-12-04T15:35:37+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: HTTPSConnectionPool(host='www.skidrowreloaded.com', port=443): Read timed out. (read timeout=16)"
   ],
   "items": [
+    {
+      "title": "Dirt Town Early Access",
+      "url": "https://www.skidrowreloaded.com/dirt-town-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Dirt-Town.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-04T15:35:37+00:00"
+    },
+    {
+      "title": "Keyframes Early Access",
+      "url": "https://www.skidrowreloaded.com/keyframes-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Keyframes.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-04T15:35:37+00:00"
+    },
+    {
+      "title": "Apple Crumble-P2P",
+      "url": "https://www.skidrowreloaded.com/apple-crumble-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Apple-Crumble.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-04T15:35:37+00:00"
+    },
     {
       "title": "The Adventures of Elliot The Millennium Tales-RUNE",
       "url": "https://www.skidrowreloaded.com/the-adventures-of-elliot-the-millennium-tales-rune/",
@@ -1427,30 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/03/GRIME-II.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-26T17:50:44+00:00"
-    },
-    {
-      "title": "Company of Heroes 3 Operation Torch-RUNE",
-      "url": "https://www.skidrowreloaded.com/company-of-heroes-3-operation-torch-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Company-of-Heroes-3-Operation-Torch.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-26T16:01:16+00:00"
-    },
-    {
-      "title": "Rekindled Cozy Tavern Life-P2P",
-      "url": "https://www.skidrowreloaded.com/rekindled-cozy-tavern-life-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Rekindled-Cozy-Tavern-Life.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-26T17:30:57+00:00"
-    },
-    {
-      "title": "Geo Political Simulator 2027 Edition-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/geo-political-simulator-2027-edition-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Geo-Political-Simulator-2027-Edition.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-26T17:30:57+00:00"
     }
   ]
 }

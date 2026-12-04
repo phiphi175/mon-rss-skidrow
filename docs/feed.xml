@@ -5,9 +5,30 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 04 Dec 2026 15:30:57 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 15:35:37 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Dirt Town Early Access</title>
+      <link>https://www.skidrowreloaded.com/dirt-town-early-access/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/dirt-town-early-access/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Dirt-Town.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Dirt-Town.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Keyframes Early Access</title>
+      <link>https://www.skidrowreloaded.com/keyframes-early-access/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/keyframes-early-access/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Keyframes.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Keyframes.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Apple Crumble-P2P</title>
+      <link>https://www.skidrowreloaded.com/apple-crumble-p2p/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/apple-crumble-p2p/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Apple-Crumble.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Apple-Crumble.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>The Adventures of Elliot The Millennium Tales-RUNE</title>
       <link>https://www.skidrowreloaded.com/the-adventures-of-elliot-the-millennium-tales-rune/</link>
@@ -1246,27 +1267,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/grime-ii-a-final-coda-rune/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/03/GRIME-II.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/03/GRIME-II.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Company of Heroes 3 Operation Torch-RUNE</title>
-      <link>https://www.skidrowreloaded.com/company-of-heroes-3-operation-torch-rune/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/company-of-heroes-3-operation-torch-rune/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Company-of-Heroes-3-Operation-Torch.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Company-of-Heroes-3-Operation-Torch.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Rekindled Cozy Tavern Life-P2P</title>
-      <link>https://www.skidrowreloaded.com/rekindled-cozy-tavern-life-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/rekindled-cozy-tavern-life-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Rekindled-Cozy-Tavern-Life.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Rekindled-Cozy-Tavern-Life.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Geo Political Simulator 2027 Edition-GoldBerg</title>
-      <link>https://www.skidrowreloaded.com/geo-political-simulator-2027-edition-goldberg/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/geo-political-simulator-2027-edition-goldberg/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Geo-Political-Simulator-2027-Edition.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Geo-Political-Simulator-2027-Edition.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
