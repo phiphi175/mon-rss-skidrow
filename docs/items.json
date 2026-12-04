@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-04T01:35:37+00:00",
-  "last_success_at": "2026-12-04T01:35:37+00:00",
+  "checked_at": "2026-12-04T01:40:40+00:00",
+  "last_success_at": "2026-12-04T01:40:40+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,78 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "RIDE 6 v1899043-P2P",
+      "url": "https://www.skidrowreloaded.com/ride-6-v1899043-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/02/RIDE-6.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-04T01:40:40+00:00"
+    },
+    {
+      "title": "Mindseye v9069874-P2P",
+      "url": "https://www.skidrowreloaded.com/mindseye-v9069874-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/06/MindsEye-download-pc-free.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-04T01:40:40+00:00"
+    },
+    {
+      "title": "SCUM v1.3.6.4.182282-P2P",
+      "url": "https://www.skidrowreloaded.com/scum-v1-3-6-4-182282-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/06/SCUM-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-04T01:40:40+00:00"
+    },
+    {
+      "title": "IRON NEST Heavy Turret Simulator v1902-P2P",
+      "url": "https://www.skidrowreloaded.com/iron-nest-heavy-turret-simulator-v1902-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/08/IRON-NEST-Heavy-Turret-Simulator.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-04T01:40:40+00:00"
+    },
+    {
+      "title": "Clear the Snow-P2P",
+      "url": "https://www.skidrowreloaded.com/clear-the-snow-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Clear-the-Snow.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-04T01:40:40+00:00"
+    },
+    {
+      "title": "Dragon Quest Monsters The Withered World HYPERVISOR-P2P",
+      "url": "https://www.skidrowreloaded.com/dragon-quest-monsters-the-withered-world-hypervisor-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Dragon-Quest-Monsters-The-Withered-World.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-04T01:40:40+00:00"
+    },
+    {
+      "title": "Grand Theft Auto VI PC Recompile-P2P",
+      "url": "https://www.skidrowreloaded.com/grand-theft-auto-vi-pc-recompile-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Grand-Theft-Auto-VI.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-04T01:40:40+00:00"
+    },
+    {
+      "title": "Forza Horizon 5 Premium Edition v1.688.317.0-P2P",
+      "url": "https://www.skidrowreloaded.com/forza-horizon-5-premium-edition-v1-688-317-0-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/09/Forza-Horizon-5-pc-free-download.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-04T01:40:40+00:00"
+    },
+    {
+      "title": "Reap and Rush v1.0120102-P2P",
+      "url": "https://www.skidrowreloaded.com/reap-and-rush-v1-0120102-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Reap-and-Rush.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-04T01:40:40+00:00"
+    },
     {
       "title": "Thief The Dark Project Remastered-RUNE",
       "url": "https://www.skidrowreloaded.com/thief-the-dark-project-remastered-rune/",
@@ -1379,78 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Drakengard-3.png",
       "image_checked_at": "",
       "first_seen": "2026-11-26T03:10:52+00:00"
-    },
-    {
-      "title": "Hotel Architect Poolside Paradise-TENOKE",
-      "url": "https://www.skidrowreloaded.com/hotel-architect-poolside-paradise-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/05/Hotel-Architect.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-26T03:10:52+00:00"
-    },
-    {
-      "title": "Clive Barkers Hellraiser Revival v1.3.0.228270-P2P",
-      "url": "https://www.skidrowreloaded.com/clive-barkers-hellraiser-revival-v1-3-0-228270-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Clive-Barkers-Hellraiser-Revival.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-26T03:10:52+00:00"
-    },
-    {
-      "title": "Kernel Hearts v1.0.18-P2P",
-      "url": "https://www.skidrowreloaded.com/kernel-hearts-v1-0-18-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Kernel-Hearts.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-26T00:55:37+00:00"
-    },
-    {
-      "title": "Football Manager 27 v27.1.1 HYPERVISOR-P2P",
-      "url": "https://www.skidrowreloaded.com/football-manager-27-v27-1-1-hypervisor-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Football-Manager-27.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-26T00:50:41+00:00"
-    },
-    {
-      "title": "Spirit City Lofi Sessions v2.6.0-P2P",
-      "url": "https://www.skidrowreloaded.com/spirit-city-lofi-sessions-v2-6-0-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/04/Spirit-City-Lofi-Sessions-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-26T00:50:41+00:00"
-    },
-    {
-      "title": "The Greatest Penguin Heist of All Time v20261122-P2P",
-      "url": "https://www.skidrowreloaded.com/the-greatest-penguin-heist-of-all-time-v20261122-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/06/The-Greatest-Penguin-Heist-of-All-Time.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-26T00:50:41+00:00"
-    },
-    {
-      "title": "Infinitevania v1.0.5-P2P",
-      "url": "https://www.skidrowreloaded.com/infinitevania-v1-0-5-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Infinitevania.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-26T00:50:41+00:00"
-    },
-    {
-      "title": "Heaven Does Not Respond v2173-P2P",
-      "url": "https://www.skidrowreloaded.com/heaven-does-not-respond-v2173-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/02/Heaven-Does-Not-Respond.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-26T00:50:41+00:00"
-    },
-    {
-      "title": "ASPIS v20261124-P2P",
-      "url": "https://www.skidrowreloaded.com/aspis-v20261124-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/ASPIS.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-26T00:50:41+00:00"
     }
   ]
 }
