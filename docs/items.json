@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-04T07:45:45+00:00",
-  "last_success_at": "2026-12-04T07:45:45+00:00",
+  "checked_at": "2026-12-04T07:50:49+00:00",
+  "last_success_at": "2026-12-04T07:50:49+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "STEP THEATER-TENOKE",
+      "url": "https://www.skidrowreloaded.com/step-theater-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/STEP-THEATER.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-04T07:50:49+00:00"
+    },
     {
       "title": "BloodRush Undying Wish-TENOKE",
       "url": "https://www.skidrowreloaded.com/bloodrush-undying-wish-tenoke/",
@@ -1443,14 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Appulse.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-26T15:55:35+00:00"
-    },
-    {
-      "title": "Business Simulator 2026-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/business-simulator-2026-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/01/Business-Simulator-2026.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-26T16:50:47+00:00"
     }
   ]
 }
