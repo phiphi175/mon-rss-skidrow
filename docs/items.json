@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-05T03:40:41+00:00",
-  "last_success_at": "2026-12-05T03:40:41+00:00",
+  "checked_at": "2026-12-05T03:45:43+00:00",
+  "last_success_at": "2026-12-05T03:45:43+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Takeover 2 v1.07-P2P",
+      "url": "https://www.skidrowreloaded.com/takeover-2-v1-07-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Takeover-2.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-05T03:45:43+00:00"
+    },
     {
       "title": "ZEPHON Arsenal of Ruin-RUNE",
       "url": "https://www.skidrowreloaded.com/zephon-arsenal-of-ruin-rune/",
@@ -1443,14 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/05/Tank-Squad-pc-free-download.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-27T05:15:43+00:00"
-    },
-    {
-      "title": "Bus Simulator 27 v1.21-P2P",
-      "url": "https://www.skidrowreloaded.com/bus-simulator-27-v1-21-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Bus-Simulator-27.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-27T04:25:32+00:00"
     }
   ]
 }
