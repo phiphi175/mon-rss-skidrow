@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-05T04:01:04+00:00",
-  "last_success_at": "2026-12-05T04:01:04+00:00",
+  "checked_at": "2026-12-05T04:05:40+00:00",
+  "last_success_at": "2026-12-05T04:05:40+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "REPLACED v1.1.4.0-P2P",
+      "url": "https://www.skidrowreloaded.com/replaced-v1-1-4-0-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/04/REPLACED.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-05T04:05:40+00:00"
+    },
     {
       "title": "Takeover 2 v1.07-P2P",
       "url": "https://www.skidrowreloaded.com/takeover-2-v1-07-p2p/",
@@ -1441,14 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/stolen-realm-bard-pack-tenoke/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/03/Stolen-Realm-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-27T05:15:43+00:00"
-    },
-    {
-      "title": "Tank Squad Ponyri-TENOKE",
-      "url": "https://www.skidrowreloaded.com/tank-squad-ponyri-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/05/Tank-Squad-pc-free-download.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-27T05:15:43+00:00"
     }
