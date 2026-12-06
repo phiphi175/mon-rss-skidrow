@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-06T02:35:42+00:00",
-  "last_success_at": "2026-12-06T02:35:42+00:00",
+  "checked_at": "2026-12-06T02:40:41+00:00",
+  "last_success_at": "2026-12-06T02:40:41+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Lens Island v1.2-RUNE",
+      "url": "https://www.skidrowreloaded.com/lens-island-v1-2-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/06/Lens-Island-pc-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-06T02:40:41+00:00"
+    },
     {
       "title": "Granblue Fantasy Relink v2.1.1-P2P",
       "url": "https://www.skidrowreloaded.com/granblue-fantasy-relink-v2-1-1-p2p/",
@@ -1441,14 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/terrascape-v2-2-1-5-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/07/TerraScape-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-28T01:35:38+00:00"
-    },
-    {
-      "title": "Gold Mining Simulator Definitive Edition v1.0.0.3-P2P",
-      "url": "https://www.skidrowreloaded.com/gold-mining-simulator-definitive-edition-v1-0-0-3-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Gold-Mining-Simulator-Definitive-Edition.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-28T01:35:38+00:00"
     }
