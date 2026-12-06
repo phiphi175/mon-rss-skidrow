@@ -5,9 +5,16 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Sun, 06 Dec 2026 15:35:34 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 15:40:43 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Regreening-RUNE</title>
+      <link>https://www.skidrowreloaded.com/the-regreening-rune/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/the-regreening-rune/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/The-Regreening.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/The-Regreening.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Chief About That File-TENOKE</title>
       <link>https://www.skidrowreloaded.com/chief-about-that-file-tenoke/</link>
@@ -1260,13 +1267,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/the-bell-echoes-v1-0-2026-11-25-0-p2p/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/09/The-Bell-Echoes.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/09/The-Bell-Echoes.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Little Nightmares III v20261127-P2P</title>
-      <link>https://www.skidrowreloaded.com/little-nightmares-iii-v20261127-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/little-nightmares-iii-v20261127-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2025/10/Little-Nightmares-III-pc-free-download.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2025/10/Little-Nightmares-III-pc-free-download.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
