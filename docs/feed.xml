@@ -5,9 +5,23 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Sun, 06 Dec 2026 04:01:02 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 04:05:31 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Chief About That File-TENOKE</title>
+      <link>https://www.skidrowreloaded.com/chief-about-that-file-tenoke/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/chief-about-that-file-tenoke/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Chief-About-That-File.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Chief-About-That-File.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Rogoz Fishing-TENOKE</title>
+      <link>https://www.skidrowreloaded.com/rogoz-fishing-tenoke/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/rogoz-fishing-tenoke/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Rogoz-Fishing.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Rogoz-Fishing.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Lens Island v1.2-RUNE</title>
       <link>https://www.skidrowreloaded.com/lens-island-v1-2-rune/</link>
@@ -1253,20 +1267,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/little-nightmares-iii-v20261127-p2p/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2025/10/Little-Nightmares-III-pc-free-download.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2025/10/Little-Nightmares-III-pc-free-download.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>BioEden v1.4.0.3-P2P</title>
-      <link>https://www.skidrowreloaded.com/bioeden-v1-4-0-3-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/bioeden-v1-4-0-3-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/09/BioEden.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/09/BioEden.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>TerraScape v2.2.1.5-P2P</title>
-      <link>https://www.skidrowreloaded.com/terrascape-v2-2-1-5-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/terrascape-v2-2-1-5-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2024/07/TerraScape-pc-free-download.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2024/07/TerraScape-pc-free-download.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
