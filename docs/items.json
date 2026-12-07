@@ -1,18 +1,89 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-07T02:40:43+00:00",
-  "last_success_at": "2026-12-07T01:15:40+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-07T02:45:37+00:00",
+  "last_success_at": "2026-12-07T02:45:37+00:00",
+  "status": "ok",
+  "source_type": "Page d'accueil HTML",
+  "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/?feed=rss2",
-    "HTML non interrogé (robots.txt : HTTP 403)"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Hadean Tactics v3.1.2-TENOKE",
+      "url": "https://www.skidrowreloaded.com/hadean-tactics-v3-1-2-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/08/Hadean-Tactics-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-07T02:45:37+00:00"
+    },
+    {
+      "title": "Card Cultivation v2.4.0.1-TENOKE",
+      "url": "https://www.skidrowreloaded.com/card-cultivation-v2-4-0-1-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Card-Cultivation.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-07T02:45:37+00:00"
+    },
+    {
+      "title": "Good Pizza Great Pizza Cooking Simulator v5.62.0-TENOKE",
+      "url": "https://www.skidrowreloaded.com/good-pizza-great-pizza-cooking-simulator-game-v5-62-0-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/09/Good-Pizza-Great-Pizza-Cooking-Simulator-Game-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-07T02:45:37+00:00"
+    },
+    {
+      "title": "Dragon Ball Sparking ZERO v20261202-P2P",
+      "url": "https://www.skidrowreloaded.com/dragon-ball-sparking-zero-v20261202-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/06/DRAGON-BALL-Sparking-ZERO.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-07T02:45:37+00:00"
+    },
+    {
+      "title": "Age of Mythology Retold v100.19.18883.0-P2P",
+      "url": "https://www.skidrowreloaded.com/age-of-mythology-retold-v100-19-18883-0-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/08/Age-of-Mythology-Retold-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-07T02:45:37+00:00"
+    },
+    {
+      "title": "The Legend of Zelda Ocarina of Time v20261206-P2P",
+      "url": "https://www.skidrowreloaded.com/the-legend-of-zelda-ocarina-of-time-v20261206-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/The-Legend-of-Zelda-Ocarina-of-Time.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-07T02:45:37+00:00"
+    },
+    {
+      "title": "RetroSpace v6608-P2P",
+      "url": "https://www.skidrowreloaded.com/retrospace-v6608-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/RetroSpace.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-07T02:45:37+00:00"
+    },
+    {
+      "title": "Moss The Forgotten Relic v164047-P2P",
+      "url": "https://www.skidrowreloaded.com/moss-the-forgotten-relic-v164047-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Moss-The-Forgotten-Relic.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-07T02:45:37+00:00"
+    },
+    {
+      "title": "Black Jacket v1.0.9-P2P",
+      "url": "https://www.skidrowreloaded.com/black-jacket-v1-0-9-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/05/Black-Jacket.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-07T02:45:37+00:00"
+    },
     {
       "title": "The Regreening-RUNE",
       "url": "https://www.skidrowreloaded.com/the-regreening-rune/",
@@ -1380,78 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/HOOD.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-28T15:10:46+00:00"
-    },
-    {
-      "title": "Attack of the Astrals-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/attack-of-the-astrals-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Attack-of-the-Astrals.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-28T15:10:46+00:00"
-    },
-    {
-      "title": "The False Alice Retold Tale-TENOKE",
-      "url": "https://www.skidrowreloaded.com/the-false-alice-retold-tale-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/The-False-Alice-Retold-Tale.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-28T04:10:47+00:00"
-    },
-    {
-      "title": "MeowFactory-TENOKE",
-      "url": "https://www.skidrowreloaded.com/meowfactory-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/MeowFactory.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-28T03:55:35+00:00"
-    },
-    {
-      "title": "NARUTO X BORUTO Ultimate NS CONNECTIONS v1.71-P2P",
-      "url": "https://www.skidrowreloaded.com/naruto-x-boruto-ultimate-ninja-storm-connections-v1-71-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/01/NARUTO-X-BORUTO-Ultimate-Ninja-STORM-CONNECTIONS-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-28T02:55:35+00:00"
-    },
-    {
-      "title": "EVERYBODYS GOLF HOT SHOTS v1.0.15-P2P",
-      "url": "https://www.skidrowreloaded.com/everybodys-golf-hot-shots-v1-0-15-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/09/EVERYBODYS-GOLF-HOT-SHOTS-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-28T02:50:45+00:00"
-    },
-    {
-      "title": "Tempest Rising v2.1.0.61180-P2P",
-      "url": "https://www.skidrowreloaded.com/tempest-rising-v2-1-0-61180-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/04/Tempest-Rising-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-28T02:35:37+00:00"
-    },
-    {
-      "title": "The Awakener Battle Tendency v2.0-RUNE",
-      "url": "https://www.skidrowreloaded.com/the-awakener-battle-tendency-v2-0-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/05/The-Awakener-Battle-Tendency.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-28T01:55:35+00:00"
-    },
-    {
-      "title": "Moonlighter 2 The Endless Vault v1.1.0.4-P2P",
-      "url": "https://www.skidrowreloaded.com/moonlighter-2-the-endless-vault-v1-1-0-4-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/11/Moonlighter-2-The-Endless-Vault.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-28T01:40:46+00:00"
-    },
-    {
-      "title": "The Bell Echoes v1.0.2026.11.25.0-P2P",
-      "url": "https://www.skidrowreloaded.com/the-bell-echoes-v1-0-2026-11-25-0-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/The-Bell-Echoes.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-28T01:35:38+00:00"
     }
   ]
 }
