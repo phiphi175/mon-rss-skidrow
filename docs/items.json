@@ -1,18 +1,41 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-07T19:45:41+00:00",
-  "last_success_at": "2026-12-07T09:10:43+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-07T19:50:49+00:00",
+  "last_success_at": "2026-12-07T19:50:49+00:00",
+  "status": "ok",
+  "source_type": "Page d'accueil HTML",
+  "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/?feed=rss2",
-    "HTML non interrogé (robots.txt : HTTP 403)"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: 520 Server Error: <none> for url: https://www.skidrowreloaded.com/?feed=rss2"
   ],
   "items": [
+    {
+      "title": "Sailwind-P2P",
+      "url": "https://www.skidrowreloaded.com/sailwind-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2021/12/Sailwind-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-07T19:50:49+00:00"
+    },
+    {
+      "title": "Oomis Nook-P2P",
+      "url": "https://www.skidrowreloaded.com/oomis-nook-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Oomis-Nook.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-07T19:50:49+00:00"
+    },
+    {
+      "title": "Jibbers-P2P",
+      "url": "https://www.skidrowreloaded.com/jibbers-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Jibbers.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-07T19:50:49+00:00"
+    },
     {
       "title": "Attack on Titan 3-RUNE",
       "url": "https://www.skidrowreloaded.com/attack-on-titan-3-rune/",
@@ -1426,30 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/all-will-fall-v1-5-5f2-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/04/ALL-WILL-FALL.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-29T00:55:33+00:00"
-    },
-    {
-      "title": "Moonsigil Atlas v1.0.105-P2P",
-      "url": "https://www.skidrowreloaded.com/moonsigil-atlas-v1-0-105-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/05/Moonsigil-Atlas.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-29T00:55:33+00:00"
-    },
-    {
-      "title": "Memory of Memorie A Chill Story v2.2.0-P2P",
-      "url": "https://www.skidrowreloaded.com/memory-of-memorie-a-chill-story-v2-2-0-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Memory-of-Memorie-A-Chill-Story.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-29T00:55:33+00:00"
-    },
-    {
-      "title": "Lost in Tandem v1.52-P2P",
-      "url": "https://www.skidrowreloaded.com/lost-in-tandem-v1-52-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Lost-in-Tandem.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-29T00:55:33+00:00"
     }

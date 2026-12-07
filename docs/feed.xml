@@ -5,9 +5,30 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Mon, 07 Dec 2026 19:45:41 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 19:50:49 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Sailwind-P2P</title>
+      <link>https://www.skidrowreloaded.com/sailwind-p2p/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/sailwind-p2p/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2021/12/Sailwind-pc-free-download.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2021/12/Sailwind-pc-free-download.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Oomis Nook-P2P</title>
+      <link>https://www.skidrowreloaded.com/oomis-nook-p2p/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/oomis-nook-p2p/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Oomis-Nook.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Oomis-Nook.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Jibbers-P2P</title>
+      <link>https://www.skidrowreloaded.com/jibbers-p2p/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/jibbers-p2p/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Jibbers.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Jibbers.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Attack on Titan 3-RUNE</title>
       <link>https://www.skidrowreloaded.com/attack-on-titan-3-rune/</link>
@@ -1246,27 +1267,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/all-will-fall-v1-5-5f2-p2p/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/04/ALL-WILL-FALL.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/04/ALL-WILL-FALL.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Moonsigil Atlas v1.0.105-P2P</title>
-      <link>https://www.skidrowreloaded.com/moonsigil-atlas-v1-0-105-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/moonsigil-atlas-v1-0-105-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/05/Moonsigil-Atlas.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/05/Moonsigil-Atlas.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Memory of Memorie A Chill Story v2.2.0-P2P</title>
-      <link>https://www.skidrowreloaded.com/memory-of-memorie-a-chill-story-v2-2-0-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/memory-of-memorie-a-chill-story-v2-2-0-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Memory-of-Memorie-A-Chill-Story.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Memory-of-Memorie-A-Chill-Story.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Lost in Tandem v1.52-P2P</title>
-      <link>https://www.skidrowreloaded.com/lost-in-tandem-v1-52-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/lost-in-tandem-v1-52-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Lost-in-Tandem.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Lost-in-Tandem.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
