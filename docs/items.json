@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-07T03:05:30+00:00",
-  "last_success_at": "2026-12-07T03:05:30+00:00",
+  "checked_at": "2026-12-07T03:10:42+00:00",
+  "last_success_at": "2026-12-07T03:10:42+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,30 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Attack on Titan 3-RUNE",
+      "url": "https://www.skidrowreloaded.com/attack-on-titan-3-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Attack-on-Titan-3.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-07T03:10:42+00:00"
+    },
+    {
+      "title": "Leave Them Outside Early Access",
+      "url": "https://www.skidrowreloaded.com/leave-them-outside-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Leave-Them-Outside.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-07T03:10:42+00:00"
+    },
+    {
+      "title": "Tiny Bookshop Arts and Crafts-TENOKE",
+      "url": "https://www.skidrowreloaded.com/tiny-bookshop-arts-and-crafts-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Tiny-Bookshop-Arts-and-Crafts.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-07T03:10:42+00:00"
+    },
     {
       "title": "Tabletop Tavern v1.12.6-TENOKE",
       "url": "https://www.skidrowreloaded.com/tabletop-tavern-v1-12-6-tenoke/",
@@ -1427,30 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Lost-in-Tandem.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-29T00:55:33+00:00"
-    },
-    {
-      "title": "Dicevaders v1.1-P2P",
-      "url": "https://www.skidrowreloaded.com/dicevaders-v1-1-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Dicevaders.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-29T00:55:33+00:00"
-    },
-    {
-      "title": "Am I Nima-P2P",
-      "url": "https://www.skidrowreloaded.com/am-i-nima-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Am-I-Nima.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-28T15:10:46+00:00"
-    },
-    {
-      "title": "Paid Parking Simulator-P2P",
-      "url": "https://www.skidrowreloaded.com/paid-parking-simulator-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Paid-Parking-Simulator.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-28T15:10:46+00:00"
     }
   ]
 }

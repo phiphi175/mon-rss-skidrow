@@ -5,9 +5,30 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Mon, 07 Dec 2026 03:05:30 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 03:10:42 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Attack on Titan 3-RUNE</title>
+      <link>https://www.skidrowreloaded.com/attack-on-titan-3-rune/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/attack-on-titan-3-rune/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Attack-on-Titan-3.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Attack-on-Titan-3.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Leave Them Outside Early Access</title>
+      <link>https://www.skidrowreloaded.com/leave-them-outside-early-access/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/leave-them-outside-early-access/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Leave-Them-Outside.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Leave-Them-Outside.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Tiny Bookshop Arts and Crafts-TENOKE</title>
+      <link>https://www.skidrowreloaded.com/tiny-bookshop-arts-and-crafts-tenoke/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/tiny-bookshop-arts-and-crafts-tenoke/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Tiny-Bookshop-Arts-and-Crafts.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Tiny-Bookshop-Arts-and-Crafts.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Tabletop Tavern v1.12.6-TENOKE</title>
       <link>https://www.skidrowreloaded.com/tabletop-tavern-v1-12-6-tenoke/</link>
@@ -1246,27 +1267,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/lost-in-tandem-v1-52-p2p/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Lost-in-Tandem.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Lost-in-Tandem.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Dicevaders v1.1-P2P</title>
-      <link>https://www.skidrowreloaded.com/dicevaders-v1-1-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/dicevaders-v1-1-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Dicevaders.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Dicevaders.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Am I Nima-P2P</title>
-      <link>https://www.skidrowreloaded.com/am-i-nima-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/am-i-nima-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Am-I-Nima.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Am-I-Nima.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Paid Parking Simulator-P2P</title>
-      <link>https://www.skidrowreloaded.com/paid-parking-simulator-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/paid-parking-simulator-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Paid-Parking-Simulator.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Paid-Parking-Simulator.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
