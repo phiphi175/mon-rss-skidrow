@@ -1,17 +1,33 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-08T02:05:32+00:00",
-  "last_success_at": "2026-12-08T02:05:32+00:00",
+  "checked_at": "2026-12-08T02:10:42+00:00",
+  "last_success_at": "2026-12-08T02:10:42+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: HTTPSConnectionPool(host='www.skidrowreloaded.com', port=443): Read timed out. (read timeout=16)"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Guns of Eschaton-RUNE",
+      "url": "https://www.skidrowreloaded.com/guns-of-eschaton-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Guns-of-Eschaton.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-08T02:10:42+00:00"
+    },
+    {
+      "title": "Grind Survivors Nether Mire-TENOKE",
+      "url": "https://www.skidrowreloaded.com/grind-survivors-nether-mire-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Grind-Survivors-Nether-Mire.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-08T02:10:42+00:00"
+    },
     {
       "title": "inZOI v0.12.1 Early Access",
       "url": "https://www.skidrowreloaded.com/inzoi-v0-12-1-early-access/",
@@ -1435,22 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/05/Cyber-Knights-Flashpoint-pc-free-download.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-30T01:35:34+00:00"
-    },
-    {
-      "title": "Forensics Crime Scene Detective v1.0.41-P2P",
-      "url": "https://www.skidrowreloaded.com/forensics-crime-scene-detective-v1-0-41-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Forensics-Crime-Scene-Detective.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-30T01:35:34+00:00"
-    },
-    {
-      "title": "Lifeguard Simulator Early Access",
-      "url": "https://www.skidrowreloaded.com/lifeguard-simulator-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Lifeguard-Simulator.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-29T16:19:57+00:00"
     }
   ]
 }

@@ -5,9 +5,23 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Tue, 08 Dec 2026 02:05:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 02:10:42 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Guns of Eschaton-RUNE</title>
+      <link>https://www.skidrowreloaded.com/guns-of-eschaton-rune/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/guns-of-eschaton-rune/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Guns-of-Eschaton.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Guns-of-Eschaton.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Grind Survivors Nether Mire-TENOKE</title>
+      <link>https://www.skidrowreloaded.com/grind-survivors-nether-mire-tenoke/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/grind-survivors-nether-mire-tenoke/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Grind-Survivors-Nether-Mire.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Grind-Survivors-Nether-Mire.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>inZOI v0.12.1 Early Access</title>
       <link>https://www.skidrowreloaded.com/inzoi-v0-12-1-early-access/</link>
@@ -1253,20 +1267,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/cyber-knights-flashpoint-v3-0-15-rune/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2025/05/Cyber-Knights-Flashpoint-pc-free-download.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2025/05/Cyber-Knights-Flashpoint-pc-free-download.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Forensics Crime Scene Detective v1.0.41-P2P</title>
-      <link>https://www.skidrowreloaded.com/forensics-crime-scene-detective-v1-0-41-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/forensics-crime-scene-detective-v1-0-41-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Forensics-Crime-Scene-Detective.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Forensics-Crime-Scene-Detective.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Lifeguard Simulator Early Access</title>
-      <link>https://www.skidrowreloaded.com/lifeguard-simulator-early-access/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/lifeguard-simulator-early-access/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Lifeguard-Simulator.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Lifeguard-Simulator.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
