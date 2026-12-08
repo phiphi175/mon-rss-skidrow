@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-08T01:55:31+00:00",
-  "last_success_at": "2026-12-08T01:55:31+00:00",
+  "checked_at": "2026-12-08T02:01:04+00:00",
+  "last_success_at": "2026-12-08T02:01:04+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "inZOI v0.12.1 Early Access",
+      "url": "https://www.skidrowreloaded.com/inzoi-v0-12-1-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/03/inZOI-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-08T02:01:04+00:00"
+    },
     {
       "title": "Abiotic Factor v1.6.0.33360-P2P",
       "url": "https://www.skidrowreloaded.com/abiotic-factor-v1-6-0-33360-p2p/",
@@ -1441,14 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/lifeguard-simulator-early-access/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Lifeguard-Simulator.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-29T16:19:57+00:00"
-    },
-    {
-      "title": "Zombie Apocalypse Together Early Access",
-      "url": "https://www.skidrowreloaded.com/zombie-apocalypse-together-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Zombie-Apocalypse-Together.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-29T16:19:57+00:00"
     }

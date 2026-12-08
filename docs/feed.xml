@@ -5,9 +5,16 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Tue, 08 Dec 2026 01:55:31 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 02:01:04 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>inZOI v0.12.1 Early Access</title>
+      <link>https://www.skidrowreloaded.com/inzoi-v0-12-1-early-access/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/inzoi-v0-12-1-early-access/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2025/03/inZOI-pc-free-download.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2025/03/inZOI-pc-free-download.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Abiotic Factor v1.6.0.33360-P2P</title>
       <link>https://www.skidrowreloaded.com/abiotic-factor-v1-6-0-33360-p2p/</link>
@@ -1260,13 +1267,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/lifeguard-simulator-early-access/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Lifeguard-Simulator.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Lifeguard-Simulator.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Zombie Apocalypse Together Early Access</title>
-      <link>https://www.skidrowreloaded.com/zombie-apocalypse-together-early-access/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/zombie-apocalypse-together-early-access/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Zombie-Apocalypse-Together.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Zombie-Apocalypse-Together.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
