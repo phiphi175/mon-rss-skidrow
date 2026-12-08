@@ -1,18 +1,25 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-08T16:20:41+00:00",
-  "last_success_at": "2026-12-08T16:15:41+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-08T16:25:44+00:00",
+  "last_success_at": "2026-12-08T16:25:44+00:00",
+  "status": "ok",
+  "source_type": "Page d'accueil HTML",
+  "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "HTML : HTTPSConnectionPool(host='www.skidrowreloaded.com', port=443): Read timed out. (read timeout=16)"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Edenfall Legacy of the First Wardens-RUNE",
+      "url": "https://www.skidrowreloaded.com/edenfall-legacy-of-the-first-wardens-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Edenfall-Legacy-of-the-First-Wardens.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-08T16:25:44+00:00"
+    },
     {
       "title": "The Planet Crafter Magnetaris-RUNE",
       "url": "https://www.skidrowreloaded.com/the-planet-crafter-magnetaris-rune/",
@@ -22,18 +29,18 @@
       "first_seen": "2026-12-08T16:15:41+00:00"
     },
     {
-      "title": "Unharvest-P2P",
-      "url": "https://www.skidrowreloaded.com/unharvest-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Unharvest.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-08T10:05:35+00:00"
-    },
-    {
       "title": "Sushi On Wheels-GoldBerg",
       "url": "https://www.skidrowreloaded.com/sushi-on-wheels-goldberg/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Sushi-On-Wheels.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-08T10:05:35+00:00"
+    },
+    {
+      "title": "Unharvest-P2P",
+      "url": "https://www.skidrowreloaded.com/unharvest-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Unharvest.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-08T10:05:35+00:00"
     },
@@ -1442,14 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/super-robot-wars-y-v1-4-1-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/04/SUPER-ROBOT-WARS-Y.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-30T01:35:34+00:00"
-    },
-    {
-      "title": "MXGP 26 The Official Game v20261104-P2P",
-      "url": "https://www.skidrowreloaded.com/mxgp-26-the-official-game-v20261104-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/MXGP-26-The-Official-Game.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-30T01:35:34+00:00"
     }
