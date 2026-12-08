@@ -5,9 +5,16 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Tue, 08 Dec 2026 16:10:41 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 16:15:41 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Planet Crafter Magnetaris-RUNE</title>
+      <link>https://www.skidrowreloaded.com/the-planet-crafter-magnetaris-rune/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/the-planet-crafter-magnetaris-rune/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/The-Planet-Crafter-Magnetaris.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/The-Planet-Crafter-Magnetaris.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Unharvest-P2P</title>
       <link>https://www.skidrowreloaded.com/unharvest-p2p/</link>
@@ -1260,13 +1267,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/mxgp-26-the-official-game-v20261104-p2p/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/10/MXGP-26-The-Official-Game.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/10/MXGP-26-The-Official-Game.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Samson v282790-P2P</title>
-      <link>https://www.skidrowreloaded.com/samson-v282790-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/samson-v282790-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/04/Samson.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/04/Samson.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

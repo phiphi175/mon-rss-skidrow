@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-08T16:10:41+00:00",
-  "last_success_at": "2026-12-08T16:10:41+00:00",
+  "checked_at": "2026-12-08T16:15:41+00:00",
+  "last_success_at": "2026-12-08T16:15:41+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "The Planet Crafter Magnetaris-RUNE",
+      "url": "https://www.skidrowreloaded.com/the-planet-crafter-magnetaris-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/The-Planet-Crafter-Magnetaris.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-08T16:15:41+00:00"
+    },
     {
       "title": "Unharvest-P2P",
       "url": "https://www.skidrowreloaded.com/unharvest-p2p/",
@@ -1441,14 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/mxgp-26-the-official-game-v20261104-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/MXGP-26-The-Official-Game.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-30T01:35:34+00:00"
-    },
-    {
-      "title": "Samson v282790-P2P",
-      "url": "https://www.skidrowreloaded.com/samson-v282790-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/04/Samson.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-30T01:35:34+00:00"
     }
