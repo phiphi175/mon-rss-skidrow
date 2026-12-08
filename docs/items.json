@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-08T10:01:08+00:00",
-  "last_success_at": "2026-12-08T10:01:08+00:00",
+  "checked_at": "2026-12-08T10:05:35+00:00",
+  "last_success_at": "2026-12-08T10:05:35+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,30 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Unharvest-P2P",
+      "url": "https://www.skidrowreloaded.com/unharvest-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Unharvest.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-08T10:05:35+00:00"
+    },
+    {
+      "title": "Sushi On Wheels-GoldBerg",
+      "url": "https://www.skidrowreloaded.com/sushi-on-wheels-goldberg/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Sushi-On-Wheels.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-08T10:05:35+00:00"
+    },
+    {
+      "title": "3D Printing Store Simulator-GoldBerg",
+      "url": "https://www.skidrowreloaded.com/3d-printing-store-simulator-goldberg/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/3D-Printing-Store-Simulator.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-08T10:05:35+00:00"
+    },
     {
       "title": "Hot Rod Mayhem v1.4.21-RUNE",
       "url": "https://www.skidrowreloaded.com/hot-rod-mayhem-v1-4-21-rune/",
@@ -1425,30 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/samson-v282790-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/04/Samson.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-30T01:35:34+00:00"
-    },
-    {
-      "title": "Company of Heroes 3 v3.0.4.52755-P2P",
-      "url": "https://www.skidrowreloaded.com/company-of-heroes-3-v3-0-4-52755-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/11/Company-of-Heroes-3.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-30T01:35:34+00:00"
-    },
-    {
-      "title": "Warhammer 40000 Dawn of War IV-P2P",
-      "url": "https://www.skidrowreloaded.com/warhammer-40000-dawn-of-war-iv-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Warhammer-40000-Dawn-of-War-IV.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-30T18:20:44+00:00"
-    },
-    {
-      "title": "Second Sun Amberfall-RUNE",
-      "url": "https://www.skidrowreloaded.com/second-sun-amberfall-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/11/Second-Sun-pc-free-download.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-30T01:35:34+00:00"
     }
