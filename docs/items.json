@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-08T20:35:35+00:00",
-  "last_success_at": "2026-12-08T20:35:35+00:00",
+  "checked_at": "2026-12-08T20:40:38+00:00",
+  "last_success_at": "2026-12-08T20:40:38+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Invincible VS Season 3-RUNE",
+      "url": "https://www.skidrowreloaded.com/invincible-vs-season-3-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/04/Invincible-VS.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-08T20:40:38+00:00"
+    },
     {
       "title": "Cyberpunk 2077 v2.51-P2P",
       "url": "https://www.skidrowreloaded.com/cyberpunk-2077-v2-51-p2p/",
@@ -1441,14 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/winx-club-moonlight-quest-rune/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Winx-Club-Moonlight-Quest.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-30T06:25:34+00:00"
-    },
-    {
-      "title": "The Talos Principle 2 Beyond The Beam-RUNE",
-      "url": "https://www.skidrowreloaded.com/the-talos-principle-2-beyond-the-beam-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/The-Talos-Principle-2.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-30T06:25:34+00:00"
     }
