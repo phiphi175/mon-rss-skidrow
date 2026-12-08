@@ -5,9 +5,16 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Tue, 08 Dec 2026 04:48:16 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:50:40 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hot Rod Mayhem v1.4.21-RUNE</title>
+      <link>https://www.skidrowreloaded.com/hot-rod-mayhem-v1-4-21-rune/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/hot-rod-mayhem-v1-4-21-rune/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2025/07/Hot-Rod-Mayhem-pc-free-download.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2025/07/Hot-Rod-Mayhem-pc-free-download.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Gunfire Reborn Lunar Melody-RUNE</title>
       <link>https://www.skidrowreloaded.com/gunfire-reborn-lunar-melody-rune/</link>
@@ -1260,13 +1267,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/second-sun-amberfall-rune/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2025/11/Second-Sun-pc-free-download.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2025/11/Second-Sun-pc-free-download.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>R-Type Dimensions III v1.0.3-RUNE</title>
-      <link>https://www.skidrowreloaded.com/r-type-dimensions-iii-v1-0-3-rune/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/r-type-dimensions-iii-v1-0-3-rune/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/05/R-Type-Dimensions-III.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/05/R-Type-Dimensions-III.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
