@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-08T03:01:07+00:00",
-  "last_success_at": "2026-12-08T03:01:07+00:00",
+  "checked_at": "2026-12-08T03:05:35+00:00",
+  "last_success_at": "2026-12-08T03:05:35+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -19,6 +19,14 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Guns-of-Eschaton.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-08T02:10:42+00:00"
+    },
+    {
+      "title": "Crimson Banner War of Liberation-TENOKE",
+      "url": "https://www.skidrowreloaded.com/crimson-banner-war-of-liberation-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Crimson-Banner-War-of-Liberation.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-08T03:05:35+00:00"
     },
     {
       "title": "Grind Survivors Nether Mire-TENOKE",
@@ -1441,14 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/moonlight-peaks-v1-3-9-rune/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Moonlight-Peaks.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-30T01:35:34+00:00"
-    },
-    {
-      "title": "Cyber Knights Flashpoint v3.0.15-RUNE",
-      "url": "https://www.skidrowreloaded.com/cyber-knights-flashpoint-v3-0-15-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/05/Cyber-Knights-Flashpoint-pc-free-download.jpg",
       "image_checked_at": "",
       "first_seen": "2026-11-30T01:35:34+00:00"
     }

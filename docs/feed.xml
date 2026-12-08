@@ -5,7 +5,7 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Tue, 08 Dec 2026 03:01:07 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 03:05:35 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -14,6 +14,13 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/guns-of-eschaton-rune/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Guns-of-Eschaton.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Guns-of-Eschaton.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Crimson Banner War of Liberation-TENOKE</title>
+      <link>https://www.skidrowreloaded.com/crimson-banner-war-of-liberation-tenoke/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/crimson-banner-war-of-liberation-tenoke/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Crimson-Banner-War-of-Liberation.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Crimson-Banner-War-of-Liberation.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Grind Survivors Nether Mire-TENOKE</title>
@@ -1260,13 +1267,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/moonlight-peaks-v1-3-9-rune/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Moonlight-Peaks.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Moonlight-Peaks.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cyber Knights Flashpoint v3.0.15-RUNE</title>
-      <link>https://www.skidrowreloaded.com/cyber-knights-flashpoint-v3-0-15-rune/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/cyber-knights-flashpoint-v3-0-15-rune/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2025/05/Cyber-Knights-Flashpoint-pc-free-download.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2025/05/Cyber-Knights-Flashpoint-pc-free-download.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
