@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-09T02:35:34+00:00",
-  "last_success_at": "2026-12-09T02:35:34+00:00",
+  "checked_at": "2026-12-09T02:40:50+00:00",
+  "last_success_at": "2026-12-09T02:40:50+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Drunken Goddess Reflux-TENOKE",
+      "url": "https://www.skidrowreloaded.com/drunken-goddess-reflux-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Drunken-Goddess-Reflux.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-09T02:40:50+00:00"
+    },
     {
       "title": "Seoul Zombie City-TENOKE",
       "url": "https://www.skidrowreloaded.com/seoul-zombie-city-tenoke/",
@@ -1443,14 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/John-Carpenters-Toxic-Commando.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-01T15:01:09+00:00"
-    },
-    {
-      "title": "Hela of Mice and Magic-RUNE",
-      "url": "https://www.skidrowreloaded.com/hela-of-mice-and-magic-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Hela-of-Mice-and-Magic.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-01T14:20:45+00:00"
     }
   ]
 }
