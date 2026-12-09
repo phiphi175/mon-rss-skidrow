@@ -5,9 +5,16 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 09 Dec 2026 07:40:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 07:45:41 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Mortal Shell II v102263.3065-P2P</title>
+      <link>https://www.skidrowreloaded.com/mortal-shell-ii-v102263-3065-p2p/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/mortal-shell-ii-v102263-3065-p2p/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/08/Mortal-Shell-II-pc-download.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/08/Mortal-Shell-II-pc-download.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Warhammer 40000 Dawn of War IV v20261208-P2P</title>
       <link>https://www.skidrowreloaded.com/warhammer-40000-dawn-of-war-iv-v20261208-p2p/</link>
@@ -1260,13 +1267,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/half-sword-v0-7-0-4-early-access/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/01/Half-Sword.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/01/Half-Sword.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>City Car Driving 2.0 v2.1.1 Early Access</title>
-      <link>https://www.skidrowreloaded.com/city-car-driving-2-0-v2-1-1-early-access/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/city-car-driving-2-0-v2-1-1-early-access/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/06/City-Car-Driving-2.0.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/06/City-Car-Driving-2.0.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

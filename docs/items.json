@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-09T07:40:44+00:00",
-  "last_success_at": "2026-12-09T07:40:44+00:00",
+  "checked_at": "2026-12-09T07:45:41+00:00",
+  "last_success_at": "2026-12-09T07:45:41+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Mortal Shell II v102263.3065-P2P",
+      "url": "https://www.skidrowreloaded.com/mortal-shell-ii-v102263-3065-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/08/Mortal-Shell-II-pc-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-09T07:45:41+00:00"
+    },
     {
       "title": "Warhammer 40000 Dawn of War IV v20261208-P2P",
       "url": "https://www.skidrowreloaded.com/warhammer-40000-dawn-of-war-iv-v20261208-p2p/",
@@ -1441,14 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/half-sword-v0-7-0-4-early-access/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/01/Half-Sword.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-02T00:55:36+00:00"
-    },
-    {
-      "title": "City Car Driving 2.0 v2.1.1 Early Access",
-      "url": "https://www.skidrowreloaded.com/city-car-driving-2-0-v2-1-1-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/06/City-Car-Driving-2.0.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-02T00:55:36+00:00"
     }
