@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-09T14:55:37+00:00",
-  "last_success_at": "2026-12-09T14:55:37+00:00",
+  "checked_at": "2026-12-09T15:01:14+00:00",
+  "last_success_at": "2026-12-09T15:01:14+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Wartales Knights of Fardensa-RUNE",
+      "url": "https://www.skidrowreloaded.com/wartales-knights-of-fardensa-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Wartales-Knights-of-Fardensa.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-09T15:01:14+00:00"
+    },
     {
       "title": "Something is Wrong with the Library-GoldBerg",
       "url": "https://www.skidrowreloaded.com/something-is-wrong-with-the-library-goldberg/",
@@ -1441,14 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/lucky-me-goldberg/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/lucky-me.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-02T01:01:11+00:00"
-    },
-    {
-      "title": "Sacred 2 Remaster v22266-P2P",
-      "url": "https://www.skidrowreloaded.com/sacred-2-remaster-v22266-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/11/Sacred-2-Remaster.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-02T01:01:11+00:00"
     }
