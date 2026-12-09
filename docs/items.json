@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-09T07:35:45+00:00",
-  "last_success_at": "2026-12-09T07:35:45+00:00",
+  "checked_at": "2026-12-09T07:40:44+00:00",
+  "last_success_at": "2026-12-09T07:40:44+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Warhammer 40000 Dawn of War IV v20261208-P2P",
+      "url": "https://www.skidrowreloaded.com/warhammer-40000-dawn-of-war-iv-v20261208-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Warhammer-40000-Dawn-of-War-IV.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-09T07:40:44+00:00"
+    },
     {
       "title": "Mik-TENOKE",
       "url": "https://www.skidrowreloaded.com/mik-tenoke/",
@@ -1441,14 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/city-car-driving-2-0-v2-1-1-early-access/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/06/City-Car-Driving-2.0.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-02T00:55:36+00:00"
-    },
-    {
-      "title": "Titan Quest II v0.7.2 Early Access",
-      "url": "https://www.skidrowreloaded.com/titan-quest-ii-v0-7-2-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/08/Titan-Quest-II-pc-free-download.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-02T00:55:36+00:00"
     }
