@@ -5,9 +5,23 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 09 Dec 2026 02:05:32 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 02:10:51 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Sims 4 v1.130.60.1030-P2P</title>
+      <link>https://www.skidrowreloaded.com/the-sims-4-v1-130-60-1030-p2p/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/the-sims-4-v1-130-60-1030-p2p/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2024/02/The-Sims-4-pc-free-download.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2024/02/The-Sims-4-pc-free-download.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Castlevania Grimoire of Souls-P2P</title>
+      <link>https://www.skidrowreloaded.com/castlevania-grimoire-of-souls-p2p/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/castlevania-grimoire-of-souls-p2p/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Castlevania-Grimoire-of-Souls.png" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Castlevania-Grimoire-of-Souls.png" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Thomas and Friends Wonders of Sodor Henry-RUNE</title>
       <link>https://www.skidrowreloaded.com/thomas-and-friends-wonders-of-sodor-henry-rune/</link>
@@ -1253,20 +1267,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/near-mint-early-access/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Near-Mint.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Near-Mint.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Factorio v2.1.25-TENOKE</title>
-      <link>https://www.skidrowreloaded.com/factorio-v2-1-25-tenoke/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/factorio-v2-1-25-tenoke/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2023/10/Factorio-pc-free-download.png" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2023/10/Factorio-pc-free-download.png" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>GrimKeep-TENOKE</title>
-      <link>https://www.skidrowreloaded.com/grimkeep-tenoke/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/grimkeep-tenoke/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/GrimKeep.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/GrimKeep.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

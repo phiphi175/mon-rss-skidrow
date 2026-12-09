@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-09T02:05:32+00:00",
-  "last_success_at": "2026-12-09T02:05:32+00:00",
+  "checked_at": "2026-12-09T02:10:51+00:00",
+  "last_success_at": "2026-12-09T02:10:51+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,22 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "The Sims 4 v1.130.60.1030-P2P",
+      "url": "https://www.skidrowreloaded.com/the-sims-4-v1-130-60-1030-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/02/The-Sims-4-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-09T02:10:51+00:00"
+    },
+    {
+      "title": "Castlevania Grimoire of Souls-P2P",
+      "url": "https://www.skidrowreloaded.com/castlevania-grimoire-of-souls-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Castlevania-Grimoire-of-Souls.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-09T02:10:51+00:00"
+    },
     {
       "title": "Thomas and Friends Wonders of Sodor Henry-RUNE",
       "url": "https://www.skidrowreloaded.com/thomas-and-friends-wonders-of-sodor-henry-rune/",
@@ -1435,22 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Near-Mint.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-01T14:15:41+00:00"
-    },
-    {
-      "title": "Factorio v2.1.25-TENOKE",
-      "url": "https://www.skidrowreloaded.com/factorio-v2-1-25-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/10/Factorio-pc-free-download.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-01T04:30:59+00:00"
-    },
-    {
-      "title": "GrimKeep-TENOKE",
-      "url": "https://www.skidrowreloaded.com/grimkeep-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/GrimKeep.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-01T02:30:57+00:00"
     }
   ]
 }
