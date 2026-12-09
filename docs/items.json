@@ -1,18 +1,89 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-09T01:25:33+00:00",
-  "last_success_at": "2026-12-09T01:20:49+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-09T01:30:54+00:00",
+  "last_success_at": "2026-12-09T01:30:54+00:00",
+  "status": "ok",
+  "source_type": "Page d'accueil HTML",
+  "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "HTML : HTTPSConnectionPool(host='www.skidrowreloaded.com', port=443): Read timed out. (read timeout=16)"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "DragonSword Awakening v1.1.2-RUNE",
+      "url": "https://www.skidrowreloaded.com/dragonsword-awakening-v1-1-2-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/DragonSword-Awakening.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-09T01:30:54+00:00"
+    },
+    {
+      "title": "Order of the Sinking Star v68307-P2P",
+      "url": "https://www.skidrowreloaded.com/order-of-the-sinking-star-v68307-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Order-of-the-Sinking-Star.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-09T01:30:54+00:00"
+    },
+    {
+      "title": "The Spirit of the Samurai v1.1.2-P2P",
+      "url": "https://www.skidrowreloaded.com/the-spirit-of-the-samurai-v1-1-2-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/12/The-Spirit-of-the-Samurai-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-09T01:30:54+00:00"
+    },
+    {
+      "title": "Bleeding Nightmare-P2P",
+      "url": "https://www.skidrowreloaded.com/bleeding-nightmare-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Bleeding-Nightmare.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-09T01:30:54+00:00"
+    },
+    {
+      "title": "Shunt and Haul Rail Logistics Early Access",
+      "url": "https://www.skidrowreloaded.com/shunt-and-haul-rail-logistics-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Shunt-and-Haul-Rail-Logistics.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-09T01:30:54+00:00"
+    },
+    {
+      "title": "TROLLHEIM GNOMES Early Access",
+      "url": "https://www.skidrowreloaded.com/trollheim-gnomes-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/TROLLHEIM-GNOMES.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-09T01:30:54+00:00"
+    },
+    {
+      "title": "Denizen v1.0.23-P2P",
+      "url": "https://www.skidrowreloaded.com/denizen-v1-0-23-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/05/Denizen-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-09T01:30:54+00:00"
+    },
+    {
+      "title": "Lunarium v1.0.25-P2P",
+      "url": "https://www.skidrowreloaded.com/lunarium-v1-0-25-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Lunarium.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-09T01:30:54+00:00"
+    },
+    {
+      "title": "Neon Abyss 2 v20261204-P2P",
+      "url": "https://www.skidrowreloaded.com/neon-abyss-2-v20261204-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Neon-Abyss-2.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-09T01:30:54+00:00"
+    },
     {
       "title": "Invincible VS Season 3-RUNE",
       "url": "https://www.skidrowreloaded.com/invincible-vs-season-3-rune/",
@@ -1380,78 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/04/Wizdom-Academy-pc-free-download.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-01T02:30:57+00:00"
-    },
-    {
-      "title": "Cinema Simulator 2027-TENOKE",
-      "url": "https://www.skidrowreloaded.com/cinema-simulator-2027-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Cinema-Simulator-2027.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-01T02:30:57+00:00"
-    },
-    {
-      "title": "Metal Garden v2.9.2-TENOKE",
-      "url": "https://www.skidrowreloaded.com/metal-garden-v2-9-2-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/03/Metal-Garden-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-01T02:30:57+00:00"
-    },
-    {
-      "title": "Chill with You Lo-Fi Story The Dream Ahead of Us-TENOKE",
-      "url": "https://www.skidrowreloaded.com/chill-with-you-lo-fi-story-the-dream-ahead-of-us-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/11/Chill-with-You-Lo-Fi-Story.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-01T02:30:57+00:00"
-    },
-    {
-      "title": "Grim Dawn v1.3.1.2-P2P",
-      "url": "https://www.skidrowreloaded.com/grim-dawn-v1-3-1-2-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Grim-Dawn.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-01T02:15:42+00:00"
-    },
-    {
-      "title": "Aeterna Noctis Ultimate Edition-RUNE",
-      "url": "https://www.skidrowreloaded.com/aeterna-noctis-ultimate-edition-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Aeterna-Noctis-Ultimate-Edition.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-01T02:10:42+00:00"
-    },
-    {
-      "title": "MX vs ATV Legends v5.18-P2P",
-      "url": "https://www.skidrowreloaded.com/mx-vs-atv-legends-v5-18-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2022/06/MX-vs-ATV-Legends-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-01T02:10:42+00:00"
-    },
-    {
-      "title": "The Legend of Zelda Breath of the Wild v1.9.0-P2P",
-      "url": "https://www.skidrowreloaded.com/the-legend-of-zelda-breath-of-the-wild-v1-9-0-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/The-Legend-of-Zelda-Breath-of-the-Wild.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-01T02:10:42+00:00"
-    },
-    {
-      "title": "Warhammer 40000 Dawn of War IV-RUNE",
-      "url": "https://www.skidrowreloaded.com/warhammer-40000-dawn-of-war-iv-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Warhammer-40000-Dawn-of-War-IV.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-30T18:25:36+00:00"
-    },
-    {
-      "title": "Winx Club Moonlight Quest-RUNE",
-      "url": "https://www.skidrowreloaded.com/winx-club-moonlight-quest-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Winx-Club-Moonlight-Quest.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-11-30T06:25:34+00:00"
     }
   ]
 }
