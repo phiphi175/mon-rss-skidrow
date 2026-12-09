@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-09T02:15:43+00:00",
-  "last_success_at": "2026-12-09T02:15:43+00:00",
+  "checked_at": "2026-12-09T02:20:41+00:00",
+  "last_success_at": "2026-12-09T02:20:41+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,22 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Seoul Zombie City-TENOKE",
+      "url": "https://www.skidrowreloaded.com/seoul-zombie-city-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Seoul-Zombie-City.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-09T02:20:41+00:00"
+    },
+    {
+      "title": "Sushi On Wheels-TENOKE",
+      "url": "https://www.skidrowreloaded.com/sushi-on-wheels-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Sushi-On-Wheels.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-09T02:20:41+00:00"
+    },
     {
       "title": "The Sims 4 v1.130.60.1030-P2P",
       "url": "https://www.skidrowreloaded.com/the-sims-4-v1-130-60-1030-p2p/",
@@ -1435,22 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Hela-of-Mice-and-Magic.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-01T14:20:45+00:00"
-    },
-    {
-      "title": "Hakoniwa Electric-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/hakoniwa-electric-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Hakoniwa-Electric.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-01T14:15:41+00:00"
-    },
-    {
-      "title": "Near Mint Early Access",
-      "url": "https://www.skidrowreloaded.com/near-mint-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Near-Mint.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-01T14:15:41+00:00"
     }
   ]
 }
