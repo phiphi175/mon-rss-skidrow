@@ -5,9 +5,30 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 09 Dec 2026 04:35:33 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 04:40:41 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Mik-TENOKE</title>
+      <link>https://www.skidrowreloaded.com/mik-tenoke/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/mik-tenoke/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Mik.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Mik.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>SAGWI-TENOKE</title>
+      <link>https://www.skidrowreloaded.com/sagwi-tenoke/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/sagwi-tenoke/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/SAGWI.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/SAGWI.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The Isolated-P2P</title>
+      <link>https://www.skidrowreloaded.com/the-isolated-p2p/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/the-isolated-p2p/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/The-Isolated.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/The-Isolated.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Drunken Goddess Reflux-TENOKE</title>
       <link>https://www.skidrowreloaded.com/drunken-goddess-reflux-tenoke/</link>
@@ -1246,27 +1267,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/titan-quest-ii-v0-7-2-early-access/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2025/08/Titan-Quest-II-pc-free-download.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2025/08/Titan-Quest-II-pc-free-download.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Emery Hearts-Razor1911</title>
-      <link>https://www.skidrowreloaded.com/emery-hearts-razor1911/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/emery-hearts-razor1911/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Emery-Hearts.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Emery-Hearts.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CRYMELIGHT-RUNE</title>
-      <link>https://www.skidrowreloaded.com/crymelight-rune/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/crymelight-rune/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/CRYMELIGHT.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/CRYMELIGHT.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>John Carpenters Toxic Commando-RUNE</title>
-      <link>https://www.skidrowreloaded.com/john-carpenters-toxic-commando-rune/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/john-carpenters-toxic-commando-rune/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/09/John-Carpenters-Toxic-Commando.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/09/John-Carpenters-Toxic-Commando.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
