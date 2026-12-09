@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-09T11:30:57+00:00",
-  "last_success_at": "2026-12-09T11:30:57+00:00",
+  "checked_at": "2026-12-09T11:35:37+00:00",
+  "last_success_at": "2026-12-09T11:35:37+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,14 +12,6 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
-    {
-      "title": "Drunken Goddess Reflux-P2P",
-      "url": "https://www.skidrowreloaded.com/drunken-goddess-reflux-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Drunken-Goddess-Reflux.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-09T11:30:57+00:00"
-    },
     {
       "title": "Something is Wrong with the Library-GoldBerg",
       "url": "https://www.skidrowreloaded.com/something-is-wrong-with-the-library-goldberg/",
@@ -91,6 +83,14 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/08/Mortal-Shell-II-pc-download.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-09T07:45:41+00:00"
+    },
+    {
+      "title": "Drunken Goddess Reflux-P2P",
+      "url": "https://www.skidrowreloaded.com/drunken-goddess-reflux-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Drunken-Goddess-Reflux.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-09T11:30:57+00:00"
     },
     {
       "title": "Warhammer 40000 Dawn of War IV v20261208-P2P",
