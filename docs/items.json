@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-09T10:30:58+00:00",
-  "last_success_at": "2026-12-09T10:30:58+00:00",
+  "checked_at": "2026-12-09T10:35:44+00:00",
+  "last_success_at": "2026-12-09T10:35:44+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Surviving Mars Relaunched Machine Utopia-RUNE",
+      "url": "https://www.skidrowreloaded.com/surviving-mars-relaunched-machine-utopia-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Surviving-Mars-Relaunched.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-09T10:35:44+00:00"
+    },
     {
       "title": "Dont Fret-RUNE",
       "url": "https://www.skidrowreloaded.com/dont-fret-rune/",
@@ -1441,14 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/lay-of-the-land-v1-3-13-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/04/Lay-of-the-Land.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-02T00:55:36+00:00"
-    },
-    {
-      "title": "Paralives v0.1.10 Early Access",
-      "url": "https://www.skidrowreloaded.com/paralives-v0-1-10-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/05/Paralives.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-02T00:55:36+00:00"
     }
