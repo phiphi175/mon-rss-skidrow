@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-10T09:45:47+00:00",
-  "last_success_at": "2026-12-10T09:45:47+00:00",
+  "checked_at": "2026-12-10T09:50:43+00:00",
+  "last_success_at": "2026-12-10T09:50:43+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,22 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Battlefield V v20261207-P2P",
+      "url": "https://www.skidrowreloaded.com/battlefield-v-v20261207-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Battlefield-V.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-10T09:50:43+00:00"
+    },
+    {
+      "title": "Battlefield 1 v20261207-P2P",
+      "url": "https://www.skidrowreloaded.com/battlefield-1-v20261207-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Battlefield-1.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-10T09:50:43+00:00"
+    },
     {
       "title": "The King is Watching Crowns of Legends-TENOKE",
       "url": "https://www.skidrowreloaded.com/the-king-is-watching-crowns-of-legends-tenoke/",
@@ -1433,22 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/steel-umbrella-early-access/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Steel-Umbrella.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-02T15:40:43+00:00"
-    },
-    {
-      "title": "TerraTech Legion Susan Ventura-RUNE",
-      "url": "https://www.skidrowreloaded.com/terratech-legion-susan-ventura-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/04/TerraTech-Legion.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-02T15:40:43+00:00"
-    },
-    {
-      "title": "T.S.K Commander-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/t-s-k-commander-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/T.S.K-Commander.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-02T15:40:43+00:00"
     }
