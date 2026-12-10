@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-10T13:50:45+00:00",
-  "last_success_at": "2026-12-10T13:50:45+00:00",
+  "checked_at": "2026-12-10T13:55:36+00:00",
+  "last_success_at": "2026-12-10T13:55:36+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Varthos Heir to the Throne-RUNE",
+      "url": "https://www.skidrowreloaded.com/varthos-heir-to-the-throne-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/04/Varthos-Heir-to-the-Throne.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-10T13:55:36+00:00"
+    },
     {
       "title": "Titan Crew Early Access",
       "url": "https://www.skidrowreloaded.com/titan-crew-early-access/",
@@ -1441,14 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/till-the-end-early-access/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Till-the-End.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-03T01:01:09+00:00"
-    },
-    {
-      "title": "Backyard Baseball v1.2.1.2-P2P",
-      "url": "https://www.skidrowreloaded.com/backyard-baseball-v1-2-1-2-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Backyard-Baseball.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-03T01:01:09+00:00"
     }

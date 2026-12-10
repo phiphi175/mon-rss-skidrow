@@ -5,9 +5,16 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Thu, 10 Dec 2026 13:50:45 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 13:55:36 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Varthos Heir to the Throne-RUNE</title>
+      <link>https://www.skidrowreloaded.com/varthos-heir-to-the-throne-rune/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/varthos-heir-to-the-throne-rune/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/04/Varthos-Heir-to-the-Throne.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/04/Varthos-Heir-to-the-Throne.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Titan Crew Early Access</title>
       <link>https://www.skidrowreloaded.com/titan-crew-early-access/</link>
@@ -1260,13 +1267,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/till-the-end-early-access/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Till-the-End.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Till-the-End.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Backyard Baseball v1.2.1.2-P2P</title>
-      <link>https://www.skidrowreloaded.com/backyard-baseball-v1-2-1-2-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/backyard-baseball-v1-2-1-2-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Backyard-Baseball.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Backyard-Baseball.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
