@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-10T21:25:32+00:00",
-  "last_success_at": "2026-12-10T21:25:32+00:00",
+  "checked_at": "2026-12-10T21:30:58+00:00",
+  "last_success_at": "2026-12-10T21:30:58+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,22 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Citystate Metropolis Early Access",
+      "url": "https://www.skidrowreloaded.com/citystate-metropolis-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Citystate-Metropolis.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-10T21:30:58+00:00"
+    },
+    {
+      "title": "Winter Resort Simulator 3-GoldBerg",
+      "url": "https://www.skidrowreloaded.com/winter-resort-simulator-3-goldberg/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Winter-Resort-Simulator-3.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-10T21:30:58+00:00"
+    },
     {
       "title": "Theatre of War Rearmed-GoldBerg",
       "url": "https://www.skidrowreloaded.com/theatre-of-war-rearmed-goldberg/",
@@ -1433,22 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/victoria-3-v1-15-3-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2022/10/Victoria-3-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-03T01:45:44+00:00"
-    },
-    {
-      "title": "Graveyard Keeper 2 v1.013.4-P2P",
-      "url": "https://www.skidrowreloaded.com/graveyard-keeper-2-v1-013-4-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Graveyard-Keeper-2.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-03T01:45:44+00:00"
-    },
-    {
-      "title": "SCUM v1.3.6-P2P",
-      "url": "https://www.skidrowreloaded.com/scum-v1-3-6-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/06/SCUM-pc-free-download.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-03T01:45:44+00:00"
     }
