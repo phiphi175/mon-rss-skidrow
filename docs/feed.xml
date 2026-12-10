@@ -5,9 +5,16 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Thu, 10 Dec 2026 02:35:32 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 02:40:43 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Star Trek Voyager Across the Unknown Year of Hell-RUNE</title>
+      <link>https://www.skidrowreloaded.com/star-trek-voyager-across-the-unknown-year-of-hell-rune/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/star-trek-voyager-across-the-unknown-year-of-hell-rune/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/02/Star-Trek-Voyager-Across-the-Unknown.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/02/Star-Trek-Voyager-Across-the-Unknown.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Europa Universalis V v1.4.10-P2P</title>
       <link>https://www.skidrowreloaded.com/europa-universalis-v-v1-4-10-p2p/</link>
@@ -1260,13 +1267,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/kingdom-two-crowns-pharaoh-lands-tenoke/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Kingdom-Two-Crowns-Pharaoh-Lands.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Kingdom-Two-Crowns-Pharaoh-Lands.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The Roast Coffee Shop Simulator-TENOKE</title>
-      <link>https://www.skidrowreloaded.com/the-roast-coffee-shop-simulator-tenoke/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/the-roast-coffee-shop-simulator-tenoke/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/The-Roast-Coffee-Shop-Simulator.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/The-Roast-Coffee-Shop-Simulator.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
