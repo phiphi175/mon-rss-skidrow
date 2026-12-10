@@ -1,18 +1,41 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-10T18:20:52+00:00",
-  "last_success_at": "2026-12-10T18:15:42+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-10T18:25:37+00:00",
+  "last_success_at": "2026-12-10T18:25:37+00:00",
+  "status": "ok",
+  "source_type": "Page d'accueil HTML",
+  "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/?feed=rss2",
-    "HTML non interrogé (robots.txt : HTTP 415)"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Metaphor ReFantazio-VOICES38",
+      "url": "https://www.skidrowreloaded.com/metaphor-refantazio-voices38/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/10/Metaphor-ReFantazio-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-10T18:25:37+00:00"
+    },
+    {
+      "title": "Abyssal Lapidary-P2P",
+      "url": "https://www.skidrowreloaded.com/abyssal-lapidary-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Abyssal-Lapidary.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-10T18:25:37+00:00"
+    },
+    {
+      "title": "OPEN UP ITS ME-P2P",
+      "url": "https://www.skidrowreloaded.com/open-up-its-me-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/OPEN-UP-ITS-ME.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-10T18:25:37+00:00"
+    },
     {
       "title": "Warhammer 40000 Gladius Relics of War Decimation-RUNE",
       "url": "https://www.skidrowreloaded.com/warhammer-40000-gladius-relics-of-war-decimation-pack-rune/",
@@ -1426,30 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/pro-cycling-manager-26-v1-12-0-706-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/06/Pro-Cycling-Manager-26.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-03T01:01:09+00:00"
-    },
-    {
-      "title": "Dune Awakening v1.6.0.0-P2P",
-      "url": "https://www.skidrowreloaded.com/dune-awakening-v1-6-0-0-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Dune-Awakening-pc.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-03T01:01:09+00:00"
-    },
-    {
-      "title": "Conan Exiles Enhanced v3.2.0-P2P",
-      "url": "https://www.skidrowreloaded.com/conan-exiles-enhanced-v3-2-0-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/05/Conan-Exiles-Enhanced.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-03T01:01:09+00:00"
-    },
-    {
-      "title": "The Precinct v1.15.25843-P2P",
-      "url": "https://www.skidrowreloaded.com/the-precinct-v1-15-25843-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/05/The-Precinct-pc-free-download.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-03T01:01:09+00:00"
     }
