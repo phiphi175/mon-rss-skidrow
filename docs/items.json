@@ -1,18 +1,41 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-10T12:10:56+00:00",
-  "last_success_at": "2026-12-10T12:05:38+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-10T12:15:47+00:00",
+  "last_success_at": "2026-12-10T12:15:47+00:00",
+  "status": "ok",
+  "source_type": "Page d'accueil HTML",
+  "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: HTTPSConnectionPool(host='www.skidrowreloaded.com', port=443): Read timed out. (read timeout=16)",
-    "HTML : HTTPSConnectionPool(host='www.skidrowreloaded.com', port=443): Read timed out. (read timeout=16)"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "HavenCraft Early Access",
+      "url": "https://www.skidrowreloaded.com/havencraft-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/HavenCraft.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-10T12:15:47+00:00"
+    },
+    {
+      "title": "Perfectly Folded-P2P",
+      "url": "https://www.skidrowreloaded.com/perfectly-folded-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Perfectly-Folded.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-10T12:15:47+00:00"
+    },
+    {
+      "title": "Football Story-P2P",
+      "url": "https://www.skidrowreloaded.com/football-story-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Football-Story.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-10T12:15:47+00:00"
+    },
     {
       "title": "Battlefield V v20261207-P2P",
       "url": "https://www.skidrowreloaded.com/battlefield-v-v20261207-p2p/",
@@ -1428,30 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/04/LOLLIPOP-CHAINSAW-RePOP-pc-free-download.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-03T01:01:09+00:00"
-    },
-    {
-      "title": "Map Map A Game About Maps v1.09-P2P",
-      "url": "https://www.skidrowreloaded.com/map-map-a-game-about-maps-v1-09-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/05/Map-Map-A-Game-About-Maps.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-03T01:01:09+00:00"
-    },
-    {
-      "title": "Barotrauma Home and Harbor-RUNE",
-      "url": "https://www.skidrowreloaded.com/barotrauma-home-and-harbor-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Barotrauma-Home-and-Harbor.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-02T18:05:32+00:00"
-    },
-    {
-      "title": "Steel Umbrella Early Access",
-      "url": "https://www.skidrowreloaded.com/steel-umbrella-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Steel-Umbrella.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-02T15:40:43+00:00"
     }
   ]
 }

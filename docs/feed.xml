@@ -5,9 +5,30 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Thu, 10 Dec 2026 12:10:56 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 12:15:47 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>HavenCraft Early Access</title>
+      <link>https://www.skidrowreloaded.com/havencraft-early-access/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/havencraft-early-access/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/HavenCraft.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/HavenCraft.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Perfectly Folded-P2P</title>
+      <link>https://www.skidrowreloaded.com/perfectly-folded-p2p/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/perfectly-folded-p2p/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Perfectly-Folded.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Perfectly-Folded.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Football Story-P2P</title>
+      <link>https://www.skidrowreloaded.com/football-story-p2p/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/football-story-p2p/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Football-Story.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Football-Story.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Battlefield V v20261207-P2P</title>
       <link>https://www.skidrowreloaded.com/battlefield-v-v20261207-p2p/</link>
@@ -1246,27 +1267,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/lollipop-chainsaw-repop-v1-22-p2p/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2025/04/LOLLIPOP-CHAINSAW-RePOP-pc-free-download.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2025/04/LOLLIPOP-CHAINSAW-RePOP-pc-free-download.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Map Map A Game About Maps v1.09-P2P</title>
-      <link>https://www.skidrowreloaded.com/map-map-a-game-about-maps-v1-09-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/map-map-a-game-about-maps-v1-09-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/05/Map-Map-A-Game-About-Maps.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/05/Map-Map-A-Game-About-Maps.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Barotrauma Home and Harbor-RUNE</title>
-      <link>https://www.skidrowreloaded.com/barotrauma-home-and-harbor-rune/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/barotrauma-home-and-harbor-rune/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Barotrauma-Home-and-Harbor.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Barotrauma-Home-and-Harbor.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Steel Umbrella Early Access</title>
-      <link>https://www.skidrowreloaded.com/steel-umbrella-early-access/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/steel-umbrella-early-access/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Steel-Umbrella.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Steel-Umbrella.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
