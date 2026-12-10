@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-10T00:55:33+00:00",
-  "last_success_at": "2026-12-10T00:55:33+00:00",
+  "checked_at": "2026-12-10T01:01:09+00:00",
+  "last_success_at": "2026-12-10T01:01:09+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,78 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "High On Life 2 v20261208-P2P",
+      "url": "https://www.skidrowreloaded.com/high-on-life-2-v20261208-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/02/High-On-Life-2.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-10T01:01:09+00:00"
+    },
+    {
+      "title": "Crusader Kings III v1.21.1.1-P2P",
+      "url": "https://www.skidrowreloaded.com/crusader-kings-iii-v1-21-1-1-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2022/09/Crusader-Kings-III-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-10T01:01:09+00:00"
+    },
+    {
+      "title": "Aliens Fireteam Elite 2 v1.0.7-P2P",
+      "url": "https://www.skidrowreloaded.com/aliens-fireteam-elite-2-v1-0-7-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/08/Aliens-Fireteam-Elite-2.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-10T01:01:09+00:00"
+    },
+    {
+      "title": "Graveyard Keeper 2 v1.013.5-P2P",
+      "url": "https://www.skidrowreloaded.com/graveyard-keeper-2-v1-013-5-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Graveyard-Keeper-2.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-10T01:01:09+00:00"
+    },
+    {
+      "title": "Farming Simulator 25 v1.26.0.0-P2P",
+      "url": "https://www.skidrowreloaded.com/farming-simulator-25-v1-26-0-0-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/11/Farming-Simulator-25-Year-1-Bundle.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-10T01:01:09+00:00"
+    },
+    {
+      "title": "Forever Skies v1.3.2.46889-P2P",
+      "url": "https://www.skidrowreloaded.com/forever-skies-v1-3-2-46889-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/12/Forever-Skies.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-10T01:01:09+00:00"
+    },
+    {
+      "title": "Company of Heroes 3 v3.0.5.52954-P2P",
+      "url": "https://www.skidrowreloaded.com/company-of-heroes-3-v3-0-5-52954-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/11/Company-of-Heroes-3.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-10T01:01:09+00:00"
+    },
+    {
+      "title": "Into the Dead Our Darkest Days v0.20.23595 Early Access",
+      "url": "https://www.skidrowreloaded.com/into-the-dead-our-darkest-days-v0-20-23595-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/08/Into-the-Dead-Our-Darkest-Days-pc-free-download.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-10T01:01:09+00:00"
+    },
+    {
+      "title": "inZOI v0.12.2 Early Access",
+      "url": "https://www.skidrowreloaded.com/inzoi-v0-12-2-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/03/inZOI-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-10T01:01:09+00:00"
+    },
     {
       "title": "Professor Layton and the New World of Steam-RUNE",
       "url": "https://www.skidrowreloaded.com/professor-layton-and-the-new-world-of-steam-rune/",
@@ -1379,78 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Diablo-III-Eternal-Collection.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-02T12:31:03+00:00"
-    },
-    {
-      "title": "Forza Horizon 6 v498.592-P2P",
-      "url": "https://www.skidrowreloaded.com/forza-horizon-6-v498-592-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/05/Forza-Horizon-6.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-02T12:25:34+00:00"
-    },
-    {
-      "title": "Gears of War E-Day v4985303-P2P",
-      "url": "https://www.skidrowreloaded.com/gears-of-war-e-day-v4985303-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Gears-of-War-E-Day.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-02T12:25:34+00:00"
-    },
-    {
-      "title": "ICARUS v3.0.38.160489-P2P",
-      "url": "https://www.skidrowreloaded.com/icarus-v3-0-38-160489-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/08/ICARUS-pc-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-02T12:25:34+00:00"
-    },
-    {
-      "title": "GROUND BRANCH v1.1.0.22753-P2P",
-      "url": "https://www.skidrowreloaded.com/ground-branch-v1-1-0-22753-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/GROUND-BRANCH.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-02T12:25:34+00:00"
-    },
-    {
-      "title": "Valor Mortis v20261126-P2P",
-      "url": "https://www.skidrowreloaded.com/valor-mortis-v20261126-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Valor-Mortis.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-02T12:25:34+00:00"
-    },
-    {
-      "title": "Escape from Tarkov v16.9.5.40743-P2P",
-      "url": "https://www.skidrowreloaded.com/escape-from-tarkov-v16-9-5-40743-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2021/07/Escape-from-Tarkov-free-download-pc.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-02T12:35:37+00:00"
-    },
-    {
-      "title": "Subnautica 2 v0.2.0.0 Early Access",
-      "url": "https://www.skidrowreloaded.com/subnautica-2-v0-2-0-0-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/05/Subnautica-2.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-02T02:35:33+00:00"
-    },
-    {
-      "title": "Dying Light 2 Stay Human v1.30.3-P2P",
-      "url": "https://www.skidrowreloaded.com/dying-light-2-stay-human-v1-30-3-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/11/Dying-Light-2-Stay-Human.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-02T01:01:11+00:00"
-    },
-    {
-      "title": "Quarantine Zone The Last Check v2.1.6.2804-P2P",
-      "url": "https://www.skidrowreloaded.com/quarantine-zone-the-last-check-v2-1-6-2804-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Quarantine-Zone-The-Last-Check.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-02T01:01:11+00:00"
     }
   ]
 }
