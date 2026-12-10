@@ -1,18 +1,41 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-10T03:20:51+00:00",
-  "last_success_at": "2026-12-10T03:15:40+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-10T03:25:34+00:00",
+  "last_success_at": "2026-12-10T03:25:34+00:00",
+  "status": "ok",
+  "source_type": "Page d'accueil HTML",
+  "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/?feed=rss2",
-    "HTML : 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Winter Burrow Below the Ice-TENOKE",
+      "url": "https://www.skidrowreloaded.com/winter-burrow-below-the-ice-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/11/Winter-Burrow.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-10T03:25:34+00:00"
+    },
+    {
+      "title": "Stellaris v4.6.2-P2P",
+      "url": "https://www.skidrowreloaded.com/stellaris-v4-6-2-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/06/Stellaris-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-10T03:25:34+00:00"
+    },
+    {
+      "title": "Warhammer 40000 Rogue Trader v1.17.0.2260-P2P",
+      "url": "https://www.skidrowreloaded.com/warhammer-40000-rogue-trader-v1-17-0-2260-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/12/Warhammer-40000-Rogue-Trader-download-pc-free.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-10T03:25:34+00:00"
+    },
     {
       "title": "Star Trek Voyager Across the Unknown Year of Hell-RUNE",
       "url": "https://www.skidrowreloaded.com/star-trek-voyager-across-the-unknown-year-of-hell-rune/",
@@ -1428,30 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/SCRAPSCRAP.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-02T15:40:43+00:00"
-    },
-    {
-      "title": "Mayday Airways-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/mayday-airways-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Mayday-Airways.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-02T15:40:43+00:00"
-    },
-    {
-      "title": "Monastery-TENOKE",
-      "url": "https://www.skidrowreloaded.com/monastery-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Monastery.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-02T14:40:45+00:00"
-    },
-    {
-      "title": "Kingdom Two Crowns Pharaoh Lands-TENOKE",
-      "url": "https://www.skidrowreloaded.com/kingdom-two-crowns-pharaoh-lands-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Kingdom-Two-Crowns-Pharaoh-Lands.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-02T13:45:41+00:00"
     }
   ]
 }

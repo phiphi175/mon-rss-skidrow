@@ -5,9 +5,30 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Thu, 10 Dec 2026 03:20:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 03:25:34 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Winter Burrow Below the Ice-TENOKE</title>
+      <link>https://www.skidrowreloaded.com/winter-burrow-below-the-ice-tenoke/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/winter-burrow-below-the-ice-tenoke/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2025/11/Winter-Burrow.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2025/11/Winter-Burrow.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Stellaris v4.6.2-P2P</title>
+      <link>https://www.skidrowreloaded.com/stellaris-v4-6-2-p2p/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/stellaris-v4-6-2-p2p/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2025/06/Stellaris-pc-free-download.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2025/06/Stellaris-pc-free-download.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Warhammer 40000 Rogue Trader v1.17.0.2260-P2P</title>
+      <link>https://www.skidrowreloaded.com/warhammer-40000-rogue-trader-v1-17-0-2260-p2p/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/warhammer-40000-rogue-trader-v1-17-0-2260-p2p/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2023/12/Warhammer-40000-Rogue-Trader-download-pc-free.png" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2023/12/Warhammer-40000-Rogue-Trader-download-pc-free.png" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Star Trek Voyager Across the Unknown Year of Hell-RUNE</title>
       <link>https://www.skidrowreloaded.com/star-trek-voyager-across-the-unknown-year-of-hell-rune/</link>
@@ -1246,27 +1267,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/scrapscrap-goldberg/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/SCRAPSCRAP.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/SCRAPSCRAP.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Mayday Airways-GoldBerg</title>
-      <link>https://www.skidrowreloaded.com/mayday-airways-goldberg/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/mayday-airways-goldberg/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Mayday-Airways.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Mayday-Airways.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Monastery-TENOKE</title>
-      <link>https://www.skidrowreloaded.com/monastery-tenoke/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/monastery-tenoke/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Monastery.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Monastery.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Kingdom Two Crowns Pharaoh Lands-TENOKE</title>
-      <link>https://www.skidrowreloaded.com/kingdom-two-crowns-pharaoh-lands-tenoke/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/kingdom-two-crowns-pharaoh-lands-tenoke/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Kingdom-Two-Crowns-Pharaoh-Lands.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Kingdom-Two-Crowns-Pharaoh-Lands.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
