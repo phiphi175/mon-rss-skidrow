@@ -5,9 +5,16 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Thu, 10 Dec 2026 01:30:54 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 01:35:34 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Europa Universalis V v1.4.10-P2P</title>
+      <link>https://www.skidrowreloaded.com/europa-universalis-v-v1-4-10-p2p/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/europa-universalis-v-v1-4-10-p2p/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2025/11/Europa-Universalis-V-pc-free-download.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2025/11/Europa-Universalis-V-pc-free-download.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>ZEPHON v1.4.1-P2P</title>
       <link>https://www.skidrowreloaded.com/zephon-v1-4-1-p2p/</link>
@@ -1260,13 +1267,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/the-roast-coffee-shop-simulator-tenoke/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/The-Roast-Coffee-Shop-Simulator.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/The-Roast-Coffee-Shop-Simulator.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Magic Kingdom-TENOKE</title>
-      <link>https://www.skidrowreloaded.com/magic-kingdom-tenoke/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/magic-kingdom-tenoke/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Magic-Kingdom.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Magic-Kingdom.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
