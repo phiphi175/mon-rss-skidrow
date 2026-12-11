@@ -5,9 +5,16 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 11 Dec 2026 02:45:43 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 02:50:39 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Utawarerumono Past and Present Rediscovered v1.08.353437-RUNE</title>
+      <link>https://www.skidrowreloaded.com/utawarerumono-past-and-present-rediscovered-v1-08-353437-rune/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/utawarerumono-past-and-present-rediscovered-v1-08-353437-rune/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/05/Utawarerumono-Past-and-Present-Rediscovered.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/05/Utawarerumono-Past-and-Present-Rediscovered.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>The Planet Crafter v2.208-P2P</title>
       <link>https://www.skidrowreloaded.com/the-planet-crafter-v2-208-p2p/</link>
@@ -1260,13 +1267,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/autobahn-police-simulator-4-rune/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Autobahn-Police-Simulator-4.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Autobahn-Police-Simulator-4.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Aeterna Lucis-RUNE</title>
-      <link>https://www.skidrowreloaded.com/aeterna-lucis-rune/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/aeterna-lucis-rune/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Aeterna-Lucis.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Aeterna-Lucis.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
