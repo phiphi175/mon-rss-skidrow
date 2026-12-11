@@ -5,9 +5,16 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 11 Dec 2026 04:01:04 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 04:05:35 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>CONTROL Resonant v5686909-P2P</title>
+      <link>https://www.skidrowreloaded.com/control-resonant-v5686909-p2p/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/control-resonant-v5686909-p2p/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/CONTROL-Resonant.png" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/CONTROL-Resonant.png" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Battlefield Hardline v12.12.04.15P-P2P</title>
       <link>https://www.skidrowreloaded.com/battlefield-hardline-v12-12-04-15p-p2p/</link>
@@ -1260,13 +1267,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/forza-horizon-5-premium-edition-v1-688-317-0-p2p/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2024/09/Forza-Horizon-5-pc-free-download.png" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2024/09/Forza-Horizon-5-pc-free-download.png" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Reap and Rush v1.0120102-P2P</title>
-      <link>https://www.skidrowreloaded.com/reap-and-rush-v1-0120102-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/reap-and-rush-v1-0120102-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Reap-and-Rush.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Reap-and-Rush.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

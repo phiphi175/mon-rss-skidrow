@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-11T04:01:04+00:00",
-  "last_success_at": "2026-12-11T04:01:04+00:00",
+  "checked_at": "2026-12-11T04:05:35+00:00",
+  "last_success_at": "2026-12-11T04:05:35+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "CONTROL Resonant v5686909-P2P",
+      "url": "https://www.skidrowreloaded.com/control-resonant-v5686909-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/CONTROL-Resonant.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-11T04:05:35+00:00"
+    },
     {
       "title": "Battlefield Hardline v12.12.04.15P-P2P",
       "url": "https://www.skidrowreloaded.com/battlefield-hardline-v12-12-04-15p-p2p/",
@@ -1441,14 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/forza-horizon-5-premium-edition-v1-688-317-0-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/09/Forza-Horizon-5-pc-free-download.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-04T01:40:40+00:00"
-    },
-    {
-      "title": "Reap and Rush v1.0120102-P2P",
-      "url": "https://www.skidrowreloaded.com/reap-and-rush-v1-0120102-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Reap-and-Rush.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-04T01:40:40+00:00"
     }
