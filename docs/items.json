@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-11T01:35:34+00:00",
-  "last_success_at": "2026-12-11T01:35:34+00:00",
+  "checked_at": "2026-12-11T01:40:44+00:00",
+  "last_success_at": "2026-12-11T01:40:44+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Castlevania Belmonts Curse v1.1.5-RUNE",
+      "url": "https://www.skidrowreloaded.com/castlevania-belmonts-curse-v1-1-5-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Castlevania-Belmonts-Curse.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-11T01:40:44+00:00"
+    },
     {
       "title": "Ara History Untold v2.2.0-P2P",
       "url": "https://www.skidrowreloaded.com/ara-history-untold-v2-2-0-p2p/",
@@ -1441,14 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/going-my-way-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Going-my-way.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-03T11:10:42+00:00"
-    },
-    {
-      "title": "Still With Me-P2P",
-      "url": "https://www.skidrowreloaded.com/still-with-me-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Still-With-Me.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-03T11:10:42+00:00"
     }
