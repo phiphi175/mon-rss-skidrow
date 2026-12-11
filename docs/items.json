@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-11T01:45:44+00:00",
-  "last_success_at": "2026-12-11T01:45:44+00:00",
+  "checked_at": "2026-12-11T01:50:43+00:00",
+  "last_success_at": "2026-12-11T01:50:43+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,46 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Shadow of the Beast-P2P",
+      "url": "https://www.skidrowreloaded.com/shadow-of-the-beast-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Shadow-of-the-Beast.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-11T01:50:43+00:00"
+    },
+    {
+      "title": "Catherine Full Body-P2P",
+      "url": "https://www.skidrowreloaded.com/catherine-full-body-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Catherine-Full-Body.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-11T01:50:43+00:00"
+    },
+    {
+      "title": "Paper Mario The Origami King-P2P",
+      "url": "https://www.skidrowreloaded.com/paper-mario-the-origami-king-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Paper-Mario-The-Origami-King.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-11T01:50:43+00:00"
+    },
+    {
+      "title": "Granblue Fantasy Versus Rising v2.63-P2P",
+      "url": "https://www.skidrowreloaded.com/granblue-fantasy-versus-rising-v2-63-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/01/Granblue-Fantasy-Versus-Rising-pc-free-download.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-11T01:50:43+00:00"
+    },
+    {
+      "title": "RuneScape Dragonwilds v1.1.0-P2P",
+      "url": "https://www.skidrowreloaded.com/runescape-dragonwilds-v1-1-0-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/RuneScape-Dragonwilds.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-11T01:50:43+00:00"
+    },
     {
       "title": "Castlevania Belmonts Curse v1.1.5-RUNE",
       "url": "https://www.skidrowreloaded.com/castlevania-belmonts-curse-v1-1-5-rune/",
@@ -1411,46 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Cronos-Lazarus.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-03T17:35:43+00:00"
-    },
-    {
-      "title": "Waltz and Jam-RUNE",
-      "url": "https://www.skidrowreloaded.com/waltz-and-jam-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Waltz-and-Jam.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-03T13:50:45+00:00"
-    },
-    {
-      "title": "Dinghai The Ocean Pillar-RUNE",
-      "url": "https://www.skidrowreloaded.com/dinghai-the-ocean-pillar-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Dinghai-The-Ocean-Pillar.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-03T13:10:44+00:00"
-    },
-    {
-      "title": "Edge of Memories-RUNE",
-      "url": "https://www.skidrowreloaded.com/edge-of-memories-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Edge-of-Memories.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-03T11:10:42+00:00"
-    },
-    {
-      "title": "Hacker The Dark Shadow-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/hacker-the-dark-shadow-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Hacker-The-Dark-Shadow.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-03T11:10:42+00:00"
-    },
-    {
-      "title": "Going my way-P2P",
-      "url": "https://www.skidrowreloaded.com/going-my-way-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Going-my-way.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-03T11:10:42+00:00"
     }
   ]
 }
