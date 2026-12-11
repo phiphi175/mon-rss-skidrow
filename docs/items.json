@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-11T02:15:52+00:00",
-  "last_success_at": "2026-12-11T02:15:52+00:00",
+  "checked_at": "2026-12-11T02:20:42+00:00",
+  "last_success_at": "2026-12-11T02:20:42+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,22 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "The Planet Crafter v2.208-P2P",
+      "url": "https://www.skidrowreloaded.com/the-planet-crafter-v2-208-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/04/The-Planet-Crafter-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-11T02:20:42+00:00"
+    },
+    {
+      "title": "Silica v1.0.29-P2P",
+      "url": "https://www.skidrowreloaded.com/silica-v1-0-29-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Silica.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-11T02:20:42+00:00"
+    },
     {
       "title": "Shadow of the Beast-P2P",
       "url": "https://www.skidrowreloaded.com/shadow-of-the-beast-p2p/",
@@ -1435,22 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Aeterna-Lucis.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-03T18:01:19+00:00"
-    },
-    {
-      "title": "Blind Descent Early Access",
-      "url": "https://www.skidrowreloaded.com/blind-descent-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Blind-Descent.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-03T17:35:43+00:00"
-    },
-    {
-      "title": "Cronos The New Dawn Lazarus-RUNE",
-      "url": "https://www.skidrowreloaded.com/cronos-the-new-dawn-lazarus-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Cronos-Lazarus.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-03T17:35:43+00:00"
     }
   ]
 }
