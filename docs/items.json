@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-11T18:35:30+00:00",
-  "last_success_at": "2026-12-11T18:35:30+00:00",
+  "checked_at": "2026-12-11T18:40:50+00:00",
+  "last_success_at": "2026-12-11T18:40:50+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Shattered Realm Rebirth-GoldBerg",
+      "url": "https://www.skidrowreloaded.com/shattered-realm-rebirth-goldberg/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Shattered-Realm-Rebirth.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-11T18:40:50+00:00"
+    },
     {
       "title": "DataCenter Tycoon-GoldBerg",
       "url": "https://www.skidrowreloaded.com/datacenter-tycoon-goldberg/",
@@ -1443,14 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/10/PowerWash-Simulator-2-pc-free-download.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-04T07:45:45+00:00"
-    },
-    {
-      "title": "Warhammer 40000 Dawn of War IV v20261203-P2P",
-      "url": "https://www.skidrowreloaded.com/warhammer-40000-dawn-of-war-iv-v20261203-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Warhammer-40000-Dawn-of-War-IV.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-04T07:31:00+00:00"
     }
   ]
 }
