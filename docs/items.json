@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-11T03:55:42+00:00",
-  "last_success_at": "2026-12-11T03:55:42+00:00",
+  "checked_at": "2026-12-11T04:01:04+00:00",
+  "last_success_at": "2026-12-11T04:01:04+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,30 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Battlefield Hardline v12.12.04.15P-P2P",
+      "url": "https://www.skidrowreloaded.com/battlefield-hardline-v12-12-04-15p-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Battlefield-Hardline.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-11T04:01:04+00:00"
+    },
+    {
+      "title": "theHunter Call of the Wild v20261208-P2P",
+      "url": "https://www.skidrowreloaded.com/thehunter-call-of-the-wild-v20261208-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2021/12/theHunter-Call-of-the-Wild-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-11T04:01:04+00:00"
+    },
+    {
+      "title": "Guns of Eschaton v108546-P2P",
+      "url": "https://www.skidrowreloaded.com/guns-of-eschaton-v108546-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Guns-of-Eschaton.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-11T04:01:04+00:00"
+    },
     {
       "title": "Utawarerumono Past & Present Rediscovered v1.08-RUNE",
       "url": "https://www.skidrowreloaded.com/utawarerumono-past-and-present-rediscovered-v1-08-353437-rune/",
@@ -1427,30 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Reap-and-Rush.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-04T01:40:40+00:00"
-    },
-    {
-      "title": "Thief The Dark Project Remastered-RUNE",
-      "url": "https://www.skidrowreloaded.com/thief-the-dark-project-remastered-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Thief-The-Dark-Project-Remastered.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-03T20:25:44+00:00"
-    },
-    {
-      "title": "SOMBRAS negative frames-Razor1911",
-      "url": "https://www.skidrowreloaded.com/sombras-negative-frames-razor1911/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/SOMBRAS-negative-frames.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-03T20:15:46+00:00"
-    },
-    {
-      "title": "Autobahn Police Simulator 4-RUNE",
-      "url": "https://www.skidrowreloaded.com/autobahn-police-simulator-4-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Autobahn-Police-Simulator-4.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-03T18:35:34+00:00"
     }
   ]
 }
