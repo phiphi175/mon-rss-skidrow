@@ -5,9 +5,30 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 11 Dec 2026 04:15:43 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 04:20:42 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>BioShock Infinite Legacy Edition-RUNE</title>
+      <link>https://www.skidrowreloaded.com/bioshock-infinite-legacy-edition-rune/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/bioshock-infinite-legacy-edition-rune/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/BioShock-Infinite-Legacy-Edition.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/BioShock-Infinite-Legacy-Edition.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>BioShock 2 Legacy Edition-RUNE</title>
+      <link>https://www.skidrowreloaded.com/bioshock-2-legacy-edition-rune/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/bioshock-2-legacy-edition-rune/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/BioShock-2-Legacy-Edition.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/BioShock-2-Legacy-Edition.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>BioShock Legacy Edition-RUNE</title>
+      <link>https://www.skidrowreloaded.com/bioshock-legacy-edition-rune/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/bioshock-legacy-edition-rune/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/BioShock-Legacy-Edition.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/BioShock-Legacy-Edition.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Winter Whiskers-TENOKE</title>
       <link>https://www.skidrowreloaded.com/winter-whiskers-tenoke/</link>
@@ -1246,27 +1267,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/scum-v1-3-6-4-182282-p2p/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2025/06/SCUM-pc-free-download.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2025/06/SCUM-pc-free-download.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>IRON NEST Heavy Turret Simulator v1902-P2P</title>
-      <link>https://www.skidrowreloaded.com/iron-nest-heavy-turret-simulator-v1902-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/iron-nest-heavy-turret-simulator-v1902-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/08/IRON-NEST-Heavy-Turret-Simulator.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/08/IRON-NEST-Heavy-Turret-Simulator.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Clear the Snow-P2P</title>
-      <link>https://www.skidrowreloaded.com/clear-the-snow-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/clear-the-snow-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Clear-the-Snow.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Clear-the-Snow.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Dragon Quest Monsters The Withered World HYPERVISOR-P2P</title>
-      <link>https://www.skidrowreloaded.com/dragon-quest-monsters-the-withered-world-hypervisor-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/dragon-quest-monsters-the-withered-world-hypervisor-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Dragon-Quest-Monsters-The-Withered-World.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Dragon-Quest-Monsters-The-Withered-World.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

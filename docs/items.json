@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-11T04:15:43+00:00",
-  "last_success_at": "2026-12-11T04:15:43+00:00",
+  "checked_at": "2026-12-11T04:20:42+00:00",
+  "last_success_at": "2026-12-11T04:20:42+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,30 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "BioShock Infinite Legacy Edition-RUNE",
+      "url": "https://www.skidrowreloaded.com/bioshock-infinite-legacy-edition-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/BioShock-Infinite-Legacy-Edition.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-11T04:20:42+00:00"
+    },
+    {
+      "title": "BioShock 2 Legacy Edition-RUNE",
+      "url": "https://www.skidrowreloaded.com/bioshock-2-legacy-edition-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/BioShock-2-Legacy-Edition.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-11T04:20:42+00:00"
+    },
+    {
+      "title": "BioShock Legacy Edition-RUNE",
+      "url": "https://www.skidrowreloaded.com/bioshock-legacy-edition-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/BioShock-Legacy-Edition.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-11T04:20:42+00:00"
+    },
     {
       "title": "Winter Whiskers-TENOKE",
       "url": "https://www.skidrowreloaded.com/winter-whiskers-tenoke/",
@@ -1425,30 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/scum-v1-3-6-4-182282-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/06/SCUM-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-04T01:40:40+00:00"
-    },
-    {
-      "title": "IRON NEST Heavy Turret Simulator v1902-P2P",
-      "url": "https://www.skidrowreloaded.com/iron-nest-heavy-turret-simulator-v1902-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/08/IRON-NEST-Heavy-Turret-Simulator.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-04T01:40:40+00:00"
-    },
-    {
-      "title": "Clear the Snow-P2P",
-      "url": "https://www.skidrowreloaded.com/clear-the-snow-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Clear-the-Snow.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-04T01:40:40+00:00"
-    },
-    {
-      "title": "Dragon Quest Monsters The Withered World HYPERVISOR-P2P",
-      "url": "https://www.skidrowreloaded.com/dragon-quest-monsters-the-withered-world-hypervisor-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Dragon-Quest-Monsters-The-Withered-World.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-04T01:40:40+00:00"
     }
