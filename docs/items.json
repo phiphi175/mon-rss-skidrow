@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-12T18:05:33+00:00",
-  "last_success_at": "2026-12-12T18:05:33+00:00",
+  "checked_at": "2026-12-12T18:10:39+00:00",
+  "last_success_at": "2026-12-12T18:10:39+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,22 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "A-Train 9 PRIME LINE-P2P",
+      "url": "https://www.skidrowreloaded.com/a-train-9-prime-line-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/A-Train-9-PRIME-LINE.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-12T18:10:39+00:00"
+    },
+    {
+      "title": "SNOWBALLZ-GoldBerg",
+      "url": "https://www.skidrowreloaded.com/snowballz-goldberg/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/SNOWBALLZ.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-12T18:10:39+00:00"
+    },
     {
       "title": "Carpet Daddy-P2P",
       "url": "https://www.skidrowreloaded.com/carpet-daddy-p2p/",
@@ -1435,22 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/08/Granblue-Fantasy-Relink.png",
       "image_checked_at": "",
       "first_seen": "2026-12-06T01:01:07+00:00"
-    },
-    {
-      "title": "SWORD ART ONLINE Fractured Daydream v1.8.1.0-P2P",
-      "url": "https://www.skidrowreloaded.com/sword-art-online-fractured-daydream-v1-8-1-0-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/12/SWORD-ART-ONLINE-Fractured-Daydream.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-06T00:55:33+00:00"
-    },
-    {
-      "title": "Trails in the Sky 2nd Chapter v1.05-P2P",
-      "url": "https://www.skidrowreloaded.com/trails-in-the-sky-2nd-chapter-v1-05-p2p-2/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Trails-in-the-Sky-2nd-Chapter.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-06T00:55:33+00:00"
     }
   ]
 }
