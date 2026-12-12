@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-12T13:20:43+00:00",
-  "last_success_at": "2026-12-12T13:20:43+00:00",
+  "checked_at": "2026-12-12T13:25:37+00:00",
+  "last_success_at": "2026-12-12T13:25:37+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,46 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Carpet Daddy-P2P",
+      "url": "https://www.skidrowreloaded.com/carpet-daddy-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Carpet-Daddy.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-12T13:25:37+00:00"
+    },
+    {
+      "title": "PAPERWORKS Early Access",
+      "url": "https://www.skidrowreloaded.com/paperworks-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/PAPERWORKS.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-12T13:25:37+00:00"
+    },
+    {
+      "title": "Meltdown Crew-GoldBerg",
+      "url": "https://www.skidrowreloaded.com/meltdown-crew-goldberg/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Meltdown-Crew.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-12T13:25:37+00:00"
+    },
+    {
+      "title": "Not My Dad-P2P",
+      "url": "https://www.skidrowreloaded.com/not-my-dad-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Not-My-Dad.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-12T13:25:37+00:00"
+    },
+    {
+      "title": "Quickdrive-GoldBerg",
+      "url": "https://www.skidrowreloaded.com/quickdrive-goldberg/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Quickdrive.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-12T13:25:37+00:00"
+    },
     {
       "title": "Wonderfall-RUNE",
       "url": "https://www.skidrowreloaded.com/wonderfall-rune/",
@@ -1409,46 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/trails-in-the-sky-2nd-chapter-v1-05-p2p-2/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Trails-in-the-Sky-2nd-Chapter.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-06T00:55:33+00:00"
-    },
-    {
-      "title": "Trails in the Sky 1st Chapter v1.08-P2P",
-      "url": "https://www.skidrowreloaded.com/trails-in-the-sky-1st-chapter-v-1-08-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/09/Trails-in-the-Sky-1st-Chapter-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-06T00:55:33+00:00"
-    },
-    {
-      "title": "THE MULLER POWELL PRINCIPLE Directors Cut v1.1.0-P2P",
-      "url": "https://www.skidrowreloaded.com/the-muller-powell-principle-directors-cut-v1-1-0-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/THE-MULLER-POWELL-PRINCIPLE-Directors-Cut.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-06T00:55:33+00:00"
-    },
-    {
-      "title": "Qliphah in Providences Shadow v1.0.5-P2P",
-      "url": "https://www.skidrowreloaded.com/qliphah-in-providences-shadow-v1-0-5-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Qliphah-in-Providences-Shadow.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-06T00:55:33+00:00"
-    },
-    {
-      "title": "Luma Island v1.2.0.27728-P2P",
-      "url": "https://www.skidrowreloaded.com/luma-island-v1-2-0-27728-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/11/Luma-Island-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-06T00:55:33+00:00"
-    },
-    {
-      "title": "Multiverse Loot Hunter v1.3.0.0-P2P",
-      "url": "https://www.skidrowreloaded.com/multiverse-loot-hunter-v1-3-0-0-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/01/Multiverse-Loot-Hunter-pc-free-download.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-06T00:55:33+00:00"
     }
