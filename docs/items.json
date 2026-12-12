@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-12T11:45:50+00:00",
-  "last_success_at": "2026-12-12T11:45:50+00:00",
+  "checked_at": "2026-12-12T11:50:41+00:00",
+  "last_success_at": "2026-12-12T11:50:41+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,30 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Ember Express-TENOKE",
+      "url": "https://www.skidrowreloaded.com/ember-express-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Ember-Express.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-12T11:50:41+00:00"
+    },
+    {
+      "title": "Pubes-TENOKE",
+      "url": "https://www.skidrowreloaded.com/pubes-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Pubes.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-12T11:50:41+00:00"
+    },
+    {
+      "title": "Seven Nights Ghost 2-TENOKE",
+      "url": "https://www.skidrowreloaded.com/seven-nights-ghost-2-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Seven-Nights-Ghost-2.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-12T11:50:41+00:00"
+    },
     {
       "title": "A Wasteland Full of Cats-TENOKE",
       "url": "https://www.skidrowreloaded.com/a-wasteland-full-of-cats-tenoke/",
@@ -1427,30 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Farlands.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-06T00:55:33+00:00"
-    },
-    {
-      "title": "Artificial Extinction 2 v1.0.08-P2P",
-      "url": "https://www.skidrowreloaded.com/artificial-extinction-2-v1-0-08-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/06/Artificial-Extinction-2.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-06T00:55:33+00:00"
-    },
-    {
-      "title": "AetherCycle Early Access",
-      "url": "https://www.skidrowreloaded.com/aethercycle-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/AetherCycle.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-05T05:20:43+00:00"
-    },
-    {
-      "title": "Transience Anniversary-RUNE",
-      "url": "https://www.skidrowreloaded.com/transience-anniversary-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/12/Transience.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-05T05:20:43+00:00"
     }
   ]
 }

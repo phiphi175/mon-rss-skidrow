@@ -5,9 +5,30 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Sat, 12 Dec 2026 11:45:50 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 11:50:41 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ember Express-TENOKE</title>
+      <link>https://www.skidrowreloaded.com/ember-express-tenoke/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/ember-express-tenoke/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Ember-Express.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Ember-Express.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Pubes-TENOKE</title>
+      <link>https://www.skidrowreloaded.com/pubes-tenoke/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/pubes-tenoke/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Pubes.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Pubes.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Seven Nights Ghost 2-TENOKE</title>
+      <link>https://www.skidrowreloaded.com/seven-nights-ghost-2-tenoke/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/seven-nights-ghost-2-tenoke/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Seven-Nights-Ghost-2.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Seven-Nights-Ghost-2.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>A Wasteland Full of Cats-TENOKE</title>
       <link>https://www.skidrowreloaded.com/a-wasteland-full-of-cats-tenoke/</link>
@@ -1246,27 +1267,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/farlands-v1-3-0-p2p/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Farlands.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Farlands.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Artificial Extinction 2 v1.0.08-P2P</title>
-      <link>https://www.skidrowreloaded.com/artificial-extinction-2-v1-0-08-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/artificial-extinction-2-v1-0-08-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/06/Artificial-Extinction-2.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/06/Artificial-Extinction-2.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AetherCycle Early Access</title>
-      <link>https://www.skidrowreloaded.com/aethercycle-early-access/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/aethercycle-early-access/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/AetherCycle.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/AetherCycle.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Transience Anniversary-RUNE</title>
-      <link>https://www.skidrowreloaded.com/transience-anniversary-rune/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/transience-anniversary-rune/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2025/12/Transience.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2025/12/Transience.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
