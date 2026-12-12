@@ -5,9 +5,16 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Sat, 12 Dec 2026 01:15:48 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:20:53 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Touhou Makuka Sai Fantastic Danmaku Festival Part III v20261208-P2P</title>
+      <link>https://www.skidrowreloaded.com/touhou-makuka-sai-fantastic-danmaku-festival-part-iii-v20261208-p2p/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/touhou-makuka-sai-fantastic-danmaku-festival-part-iii-v20261208-p2p/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2025/09/Touhou-Makuka-Sai-Fantastic-Danmaku-Festival-Part-III.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2025/09/Touhou-Makuka-Sai-Fantastic-Danmaku-Festival-Part-III.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Hollow Knight Silksong Sea of Sorrow-RUNE</title>
       <link>https://www.skidrowreloaded.com/hollow-knight-silksong-sea-of-sorrow-rune/</link>
@@ -1260,13 +1267,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/bloodrush-undying-wish-tenoke/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/BloodRush-Undying-Wish.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/BloodRush-Undying-Wish.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Suzerain Stories The Neutral Lens-TENOKE</title>
-      <link>https://www.skidrowreloaded.com/suzerain-stories-the-neutral-lens-tenoke/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/suzerain-stories-the-neutral-lens-tenoke/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2024/03/Suzerain-Kingdom-of-Rizia-pc-free-download.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2024/03/Suzerain-Kingdom-of-Rizia-pc-free-download.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

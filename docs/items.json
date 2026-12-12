@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-12T01:15:48+00:00",
-  "last_success_at": "2026-12-12T01:15:48+00:00",
+  "checked_at": "2026-12-12T01:20:53+00:00",
+  "last_success_at": "2026-12-12T01:20:53+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Touhou Makuka Sai Fantastic Danmaku Festival Part III v20261208-P2P",
+      "url": "https://www.skidrowreloaded.com/touhou-makuka-sai-fantastic-danmaku-festival-part-iii-v20261208-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/09/Touhou-Makuka-Sai-Fantastic-Danmaku-Festival-Part-III.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-12T01:20:53+00:00"
+    },
     {
       "title": "Hollow Knight Silksong Sea of Sorrow-RUNE",
       "url": "https://www.skidrowreloaded.com/hollow-knight-silksong-sea-of-sorrow-rune/",
@@ -1441,14 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/bloodrush-undying-wish-tenoke/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/BloodRush-Undying-Wish.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-04T07:45:45+00:00"
-    },
-    {
-      "title": "Suzerain Stories The Neutral Lens-TENOKE",
-      "url": "https://www.skidrowreloaded.com/suzerain-stories-the-neutral-lens-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/03/Suzerain-Kingdom-of-Rizia-pc-free-download.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-04T07:45:45+00:00"
     }
