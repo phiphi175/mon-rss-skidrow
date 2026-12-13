@@ -1,18 +1,25 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-13T10:01:13+00:00",
-  "last_success_at": "2026-12-13T09:55:35+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-13T10:05:38+00:00",
+  "last_success_at": "2026-12-13T10:05:38+00:00",
+  "status": "ok",
+  "source_type": "Page d'accueil HTML",
+  "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/?feed=rss2",
-    "HTML non interrogé (robots.txt : HTTP 415)"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Riders Republic v1.34.0-P2P",
+      "url": "https://www.skidrowreloaded.com/riders-republic-v1-34-0-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/02/Riders-Republic-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-13T10:05:38+00:00"
+    },
     {
       "title": "Night Machine-TENOKE",
       "url": "https://www.skidrowreloaded.com/night-machine-tenoke/",
@@ -1444,14 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Tiny-Bookshop-Arts-and-Crafts.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-07T03:10:42+00:00"
-    },
-    {
-      "title": "Tabletop Tavern v1.12.6-TENOKE",
-      "url": "https://www.skidrowreloaded.com/tabletop-tavern-v1-12-6-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/06/Tabletop-Tavern.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-07T02:55:38+00:00"
     }
   ]
 }
