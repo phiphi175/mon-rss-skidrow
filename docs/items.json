@@ -1,18 +1,25 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-13T02:10:52+00:00",
-  "last_success_at": "2026-12-13T02:05:38+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-13T02:15:39+00:00",
+  "last_success_at": "2026-12-13T02:15:39+00:00",
+  "status": "ok",
+  "source_type": "Page d'accueil HTML",
+  "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/?feed=rss2",
-    "HTML : 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Night Machine-TENOKE",
+      "url": "https://www.skidrowreloaded.com/night-machine-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Night-Machine.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-13T02:15:39+00:00"
+    },
     {
       "title": "MMOS MMO Simulator-TENOKE",
       "url": "https://www.skidrowreloaded.com/mmos-mmo-simulator-tenoke/",
@@ -1444,14 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/06/Tabletop-Tavern.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-07T02:55:38+00:00"
-    },
-    {
-      "title": "Hadean Tactics v3.1.2-TENOKE",
-      "url": "https://www.skidrowreloaded.com/hadean-tactics-v3-1-2-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/08/Hadean-Tactics-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-07T02:45:37+00:00"
     }
   ]
 }
