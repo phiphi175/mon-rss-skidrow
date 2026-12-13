@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-13T01:35:43+00:00",
-  "last_success_at": "2026-12-13T01:35:43+00:00",
+  "checked_at": "2026-12-13T01:40:46+00:00",
+  "last_success_at": "2026-12-13T01:40:46+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,78 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "RIDE 6 v1911878-P2P",
+      "url": "https://www.skidrowreloaded.com/ride-6-v1911878-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/02/RIDE-6.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-13T01:40:46+00:00"
+    },
+    {
+      "title": "Gears of War E-Day v20261210-P2P",
+      "url": "https://www.skidrowreloaded.com/gears-of-war-e-day-v20261210-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Gears-of-War-E-Day.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-13T01:40:46+00:00"
+    },
+    {
+      "title": "Thief The Dark Project Remastered v1.1.2-P2P",
+      "url": "https://www.skidrowreloaded.com/thief-the-dark-project-remastered-v1-1-2-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Thief-The-Dark-Project-Remastered.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-13T01:40:46+00:00"
+    },
+    {
+      "title": "BioShock 2 Legacy Edition v20261211-P2P",
+      "url": "https://www.skidrowreloaded.com/bioshock-2-legacy-edition-v20261211-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/BioShock-2-Legacy-Edition.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-13T01:40:46+00:00"
+    },
+    {
+      "title": "BioShock Legacy Edition v20261211-P2P",
+      "url": "https://www.skidrowreloaded.com/bioshock-legacy-edition-v20261211-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/BioShock-Legacy-Edition.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-13T01:40:46+00:00"
+    },
+    {
+      "title": "Roots of Pacha v1.3.2-P2P",
+      "url": "https://www.skidrowreloaded.com/roots-of-pacha-v1-3-2-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/04/Roots-of-Pacha-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-13T01:40:46+00:00"
+    },
+    {
+      "title": "Warhammer 40000 Rogue Trader v1.7.1.2-P2P",
+      "url": "https://www.skidrowreloaded.com/warhammer-40000-rogue-trader-v1-7-1-2-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/12/Warhammer-40000-Rogue-Trader-download-pc-free.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-13T01:40:46+00:00"
+    },
+    {
+      "title": "Hela of Mice and Magic v1.3.0-P2P",
+      "url": "https://www.skidrowreloaded.com/hela-of-mice-and-magic-v1-3-0-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Hela-of-Mice-and-Magic.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-13T01:40:46+00:00"
+    },
+    {
+      "title": "Wrap House Simulator v1.15-P2P",
+      "url": "https://www.skidrowreloaded.com/wrap-house-simulator-v1-15-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/06/Wrap-House-Simulator-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-13T01:40:46+00:00"
+    },
     {
       "title": "A-Train 9 PRIME LINE-P2P",
       "url": "https://www.skidrowreloaded.com/a-train-9-prime-line-p2p/",
@@ -1379,78 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/08/Age-of-Mythology-Retold-pc-free-download.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-07T02:45:37+00:00"
-    },
-    {
-      "title": "The Legend of Zelda Ocarina of Time v20261206-P2P",
-      "url": "https://www.skidrowreloaded.com/the-legend-of-zelda-ocarina-of-time-v20261206-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/The-Legend-of-Zelda-Ocarina-of-Time.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-07T02:45:37+00:00"
-    },
-    {
-      "title": "RetroSpace v6608-P2P",
-      "url": "https://www.skidrowreloaded.com/retrospace-v6608-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/RetroSpace.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-07T02:45:37+00:00"
-    },
-    {
-      "title": "Moss The Forgotten Relic v164047-P2P",
-      "url": "https://www.skidrowreloaded.com/moss-the-forgotten-relic-v164047-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Moss-The-Forgotten-Relic.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-07T02:45:37+00:00"
-    },
-    {
-      "title": "Black Jacket v1.0.9-P2P",
-      "url": "https://www.skidrowreloaded.com/black-jacket-v1-0-9-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/05/Black-Jacket.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-07T02:45:37+00:00"
-    },
-    {
-      "title": "The Regreening-RUNE",
-      "url": "https://www.skidrowreloaded.com/the-regreening-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/The-Regreening.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-06T15:40:43+00:00"
-    },
-    {
-      "title": "Chief About That File-TENOKE",
-      "url": "https://www.skidrowreloaded.com/chief-about-that-file-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Chief-About-That-File.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-06T04:05:31+00:00"
-    },
-    {
-      "title": "Rogoz Fishing-TENOKE",
-      "url": "https://www.skidrowreloaded.com/rogoz-fishing-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Rogoz-Fishing.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-06T04:05:31+00:00"
-    },
-    {
-      "title": "Lens Island v1.2-RUNE",
-      "url": "https://www.skidrowreloaded.com/lens-island-v1-2-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/06/Lens-Island-pc-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-06T02:40:41+00:00"
-    },
-    {
-      "title": "Granblue Fantasy Relink v2.1.1-P2P",
-      "url": "https://www.skidrowreloaded.com/granblue-fantasy-relink-v2-1-1-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/08/Granblue-Fantasy-Relink.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-06T01:01:07+00:00"
     }
   ]
 }
