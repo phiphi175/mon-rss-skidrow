@@ -1,17 +1,33 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-13T17:55:31+00:00",
-  "last_success_at": "2026-12-13T17:55:31+00:00",
+  "checked_at": "2026-12-13T18:01:05+00:00",
+  "last_success_at": "2026-12-13T18:01:05+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: HTTPSConnectionPool(host='www.skidrowreloaded.com', port=443): Read timed out. (read timeout=16)"
   ],
   "items": [
+    {
+      "title": "FPV Military Kamikaze Drone Simulator Early Access",
+      "url": "https://www.skidrowreloaded.com/fpv-military-kamikaze-drone-simulator-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/FPV-Military-Kamikaze-Drone-Simulator.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-13T18:01:05+00:00"
+    },
+    {
+      "title": "Dumpster Diving Simulator-GoldBerg",
+      "url": "https://www.skidrowreloaded.com/dumpster-diving-simulator-goldberg/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Dumpster-Diving-Simulator.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-13T18:01:05+00:00"
+    },
     {
       "title": "Dear Passengers Airline Chaos-P2P",
       "url": "https://www.skidrowreloaded.com/dear-passengers-airline-chaos-p2p/",
@@ -1435,22 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/02/FACEMINER-pc-free-download.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-08T01:45:49+00:00"
-    },
-    {
-      "title": "The Legend of Zelda Echoes of Wisdom-P2P",
-      "url": "https://www.skidrowreloaded.com/the-legend-of-zelda-echoes-of-wisdom-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/The-Legend-of-Zelda-Echoes-of-Wisdom.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-08T01:40:41+00:00"
-    },
-    {
-      "title": "Beneath v1.06f-P2P",
-      "url": "https://www.skidrowreloaded.com/beneath-v1-06f-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/10/Beneath-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-08T01:40:41+00:00"
     }
   ]
 }
