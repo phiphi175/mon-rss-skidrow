@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-14T02:55:32+00:00",
-  "last_success_at": "2026-12-14T02:55:32+00:00",
+  "checked_at": "2026-12-14T03:01:07+00:00",
+  "last_success_at": "2026-12-14T03:01:07+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,38 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Hubert v1.0.4.0-RUNE",
+      "url": "https://www.skidrowreloaded.com/hubert-v1-0-4-0-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Hubert.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-14T03:01:07+00:00"
+    },
+    {
+      "title": "Quarantine Zone The Last Check v2.1.6.2804-RUNE",
+      "url": "https://www.skidrowreloaded.com/quarantine-zone-the-last-check-v2-1-6-2804-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Quarantine-Zone-The-Last-Check.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-14T03:01:07+00:00"
+    },
+    {
+      "title": "Baldurs Gate 3 v4.1.1.7854485-P2P",
+      "url": "https://www.skidrowreloaded.com/baldurs-gate-3-v4-1-1-7854485-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/04/Baldurs-Gate-3-pc-free-download.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-14T03:01:07+00:00"
+    },
+    {
+      "title": "Assetto Corsa EVO v0.10.1 Early Access",
+      "url": "https://www.skidrowreloaded.com/assetto-corsa-evo-v0-10-1-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Assetto-Corsa-EVO.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-14T03:01:07+00:00"
+    },
     {
       "title": "ICARUS v3.1.0.161510-P2P",
       "url": "https://www.skidrowreloaded.com/icarus-v3-1-0-161510-p2p/",
@@ -1419,38 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/TROLLHEIM-GNOMES.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-09T01:30:54+00:00"
-    },
-    {
-      "title": "Denizen v1.0.23-P2P",
-      "url": "https://www.skidrowreloaded.com/denizen-v1-0-23-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/05/Denizen-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-09T01:30:54+00:00"
-    },
-    {
-      "title": "Lunarium v1.0.25-P2P",
-      "url": "https://www.skidrowreloaded.com/lunarium-v1-0-25-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Lunarium.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-09T01:30:54+00:00"
-    },
-    {
-      "title": "Neon Abyss 2 v20261204-P2P",
-      "url": "https://www.skidrowreloaded.com/neon-abyss-2-v20261204-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Neon-Abyss-2.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-09T01:30:54+00:00"
-    },
-    {
-      "title": "Invincible VS Season 3-RUNE",
-      "url": "https://www.skidrowreloaded.com/invincible-vs-season-3-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/04/Invincible-VS.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-08T20:40:38+00:00"
     }
   ]
 }
