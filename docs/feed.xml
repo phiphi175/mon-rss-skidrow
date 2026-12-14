@@ -5,9 +5,16 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Mon, 14 Dec 2026 05:25:34 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 05:30:53 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Craft The World Primal Craft-TENOKE</title>
+      <link>https://www.skidrowreloaded.com/craft-the-world-primal-craft-tenoke/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/craft-the-world-primal-craft-tenoke/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2023/12/Craft-The-World-pc-free-download.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2023/12/Craft-The-World-pc-free-download.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Hubert v1.0.4.0-RUNE</title>
       <link>https://www.skidrowreloaded.com/hubert-v1-0-4-0-rune/</link>
@@ -1260,13 +1267,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/shunt-and-haul-rail-logistics-early-access/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Shunt-and-Haul-Rail-Logistics.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Shunt-and-Haul-Rail-Logistics.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>TROLLHEIM GNOMES Early Access</title>
-      <link>https://www.skidrowreloaded.com/trollheim-gnomes-early-access/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/trollheim-gnomes-early-access/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/TROLLHEIM-GNOMES.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/TROLLHEIM-GNOMES.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-14T05:25:34+00:00",
-  "last_success_at": "2026-12-14T05:25:34+00:00",
+  "checked_at": "2026-12-14T05:30:53+00:00",
+  "last_success_at": "2026-12-14T05:30:53+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Craft The World Primal Craft-TENOKE",
+      "url": "https://www.skidrowreloaded.com/craft-the-world-primal-craft-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/12/Craft-The-World-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-14T05:30:53+00:00"
+    },
     {
       "title": "Hubert v1.0.4.0-RUNE",
       "url": "https://www.skidrowreloaded.com/hubert-v1-0-4-0-rune/",
@@ -1441,14 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/shunt-and-haul-rail-logistics-early-access/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Shunt-and-Haul-Rail-Logistics.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-09T01:30:54+00:00"
-    },
-    {
-      "title": "TROLLHEIM GNOMES Early Access",
-      "url": "https://www.skidrowreloaded.com/trollheim-gnomes-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/TROLLHEIM-GNOMES.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-09T01:30:54+00:00"
     }
