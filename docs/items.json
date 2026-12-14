@@ -1,18 +1,25 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-14T02:45:47+00:00",
-  "last_success_at": "2026-12-14T02:40:49+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-14T02:50:39+00:00",
+  "last_success_at": "2026-12-14T02:50:39+00:00",
+  "status": "ok",
+  "source_type": "Page d'accueil HTML",
+  "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/?feed=rss2",
-    "HTML non interrogé (robots.txt : HTTP 415)"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "ICARUS v3.1.0.161510-P2P",
+      "url": "https://www.skidrowreloaded.com/icarus-v3-1-0-161510-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/ICARUS.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-14T02:50:39+00:00"
+    },
     {
       "title": "POSTAL 2 v5100-P2P",
       "url": "https://www.skidrowreloaded.com/postal-2-v5100-p2p/",
@@ -1444,14 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/04/Invincible-VS.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-08T20:40:38+00:00"
-    },
-    {
-      "title": "Cyberpunk 2077 v2.51-P2P",
-      "url": "https://www.skidrowreloaded.com/cyberpunk-2077-v2-51-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/12/Cyberpunk-2077-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-08T16:55:31+00:00"
     }
   ]
 }
