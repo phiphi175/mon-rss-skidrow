@@ -1,18 +1,89 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-14T00:50:55+00:00",
-  "last_success_at": "2026-12-14T00:45:45+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-14T00:55:30+00:00",
+  "last_success_at": "2026-12-14T00:55:30+00:00",
+  "status": "ok",
+  "source_type": "Page d'accueil HTML",
+  "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/?feed=rss2",
-    "HTML : 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "POSTAL 2 v5100-P2P",
+      "url": "https://www.skidrowreloaded.com/postal-2-v5100-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/POSTAL-2.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-14T00:55:30+00:00"
+    },
+    {
+      "title": "Fire Emblem Engage-P2P",
+      "url": "https://www.skidrowreloaded.com/fire-emblem-engage-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Fire-Emblem-Engage.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-14T00:55:30+00:00"
+    },
+    {
+      "title": "Project Motor Racing v2.4.0.0-P2P",
+      "url": "https://www.skidrowreloaded.com/project-motor-racing-v2-4-0-0-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/11/Project-Motor-Racing.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-14T00:55:30+00:00"
+    },
+    {
+      "title": "StarSand Island v1.0.0.15969.225032-P2P",
+      "url": "https://www.skidrowreloaded.com/starsand-island-v1-0-0-15969-225032-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/02/StarSand-Island.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-14T00:55:30+00:00"
+    },
+    {
+      "title": "Dune Awakening v1.6.0.2-P2P",
+      "url": "https://www.skidrowreloaded.com/dune-awakening-v1-6-0-2-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Dune-Awakening-pc.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-14T00:55:30+00:00"
+    },
+    {
+      "title": "Bus Bound v176264-P2P",
+      "url": "https://www.skidrowreloaded.com/bus-bound-v176264-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/04/Bus-Bound.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-14T00:55:30+00:00"
+    },
+    {
+      "title": "Ashes of the Singularity II v1.1.0.4-P2P",
+      "url": "https://www.skidrowreloaded.com/ashes-of-the-singularity-ii-v1-1-0-4-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Ashes-of-the-Singularity-II.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-14T00:55:30+00:00"
+    },
+    {
+      "title": "Outbound v1.3.10-P2P",
+      "url": "https://www.skidrowreloaded.com/outbound-v1-3-10-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/05/Outbound.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-14T00:55:30+00:00"
+    },
+    {
+      "title": "ZERO PARADES Directors Cut v1.1.41164-P2P",
+      "url": "https://www.skidrowreloaded.com/zero-parades-directors-cut-v1-1-41164-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/ZERO-PARADES-Directors-Cut.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-14T00:55:30+00:00"
+    },
     {
       "title": "Moonlighter 2 The Endless Vault v1.1.2.6-P2P",
       "url": "https://www.skidrowreloaded.com/moonlighter-2-the-endless-vault-v1-1-2-6-p2p/",
@@ -1380,78 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/12/Cyberpunk-2077-pc-free-download.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-08T16:55:31+00:00"
-    },
-    {
-      "title": "Le Mans Ultimate v1.5-RUNE",
-      "url": "https://www.skidrowreloaded.com/le-mans-ultimate-v1-5-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Le-Mans-Ultimate.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-08T16:50:41+00:00"
-    },
-    {
-      "title": "Warhammer 40000 RT Processional of the Damned-RUNE",
-      "url": "https://www.skidrowreloaded.com/warhammer-40000-rogue-trader-processional-of-the-damned-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Warhammer-40000-Rogue-Trader-Processional-of-the-Damned.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-08T16:50:41+00:00"
-    },
-    {
-      "title": "Edenfall Legacy of the First Wardens-RUNE",
-      "url": "https://www.skidrowreloaded.com/edenfall-legacy-of-the-first-wardens-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Edenfall-Legacy-of-the-First-Wardens.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-08T16:25:44+00:00"
-    },
-    {
-      "title": "The Planet Crafter Magnetaris-RUNE",
-      "url": "https://www.skidrowreloaded.com/the-planet-crafter-magnetaris-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/The-Planet-Crafter-Magnetaris.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-08T16:15:41+00:00"
-    },
-    {
-      "title": "Unharvest-P2P",
-      "url": "https://www.skidrowreloaded.com/unharvest-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Unharvest.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-08T10:05:35+00:00"
-    },
-    {
-      "title": "Sushi On Wheels-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/sushi-on-wheels-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Sushi-On-Wheels.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-08T10:05:35+00:00"
-    },
-    {
-      "title": "3D Printing Store Simulator-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/3d-printing-store-simulator-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/3D-Printing-Store-Simulator.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-08T10:05:35+00:00"
-    },
-    {
-      "title": "Hot Rod Mayhem v1.4.21-RUNE",
-      "url": "https://www.skidrowreloaded.com/hot-rod-mayhem-v1-4-21-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/07/Hot-Rod-Mayhem-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-08T04:50:40+00:00"
-    },
-    {
-      "title": "Gunfire Reborn Lunar Melody-RUNE",
-      "url": "https://www.skidrowreloaded.com/gunfire-reborn-lunar-melody-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Gunfire-Reborn-Lunar-Melody.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-08T04:35:40+00:00"
     }
   ]
 }
