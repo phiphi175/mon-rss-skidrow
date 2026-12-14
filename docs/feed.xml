@@ -5,9 +5,16 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Mon, 14 Dec 2026 22:01:17 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:05:35 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Grand Theft Auto VI Recomp Americas Launcher v3.3.0-P2P</title>
+      <link>https://www.skidrowreloaded.com/grand-theft-auto-vi-recomp-americas-launcher-v3-3-0-p2p/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/grand-theft-auto-vi-recomp-americas-launcher-v3-3-0-p2p/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Grand-Theft-Auto-VI.png" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Grand-Theft-Auto-VI.png" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Frostpunk 2 The Surge-RUNE</title>
       <link>https://www.skidrowreloaded.com/frostpunk-2-the-surge-rune/</link>
@@ -1260,13 +1267,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/seoul-zombie-city-tenoke/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Seoul-Zombie-City.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Seoul-Zombie-City.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Sushi On Wheels-TENOKE</title>
-      <link>https://www.skidrowreloaded.com/sushi-on-wheels-tenoke/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/sushi-on-wheels-tenoke/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Sushi-On-Wheels.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Sushi-On-Wheels.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
