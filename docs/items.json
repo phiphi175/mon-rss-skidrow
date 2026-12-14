@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-14T18:01:10+00:00",
-  "last_success_at": "2026-12-14T18:01:10+00:00",
+  "checked_at": "2026-12-14T18:05:34+00:00",
+  "last_success_at": "2026-12-14T18:05:34+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Frostpunk 2 The Surge-RUNE",
+      "url": "https://www.skidrowreloaded.com/frostpunk-2-the-surge-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Frostpunk-2-The-Surge.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-14T18:05:34+00:00"
+    },
     {
       "title": "Punch Upon a Time-P2P",
       "url": "https://www.skidrowreloaded.com/punch-upon-a-time-p2p/",
@@ -1443,14 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Sushi-On-Wheels.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-09T02:20:41+00:00"
-    },
-    {
-      "title": "The Sims 4 v1.130.60.1030-P2P",
-      "url": "https://www.skidrowreloaded.com/the-sims-4-v1-130-60-1030-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/02/The-Sims-4-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-09T02:10:51+00:00"
     }
   ]
 }
