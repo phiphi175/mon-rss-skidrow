@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-14T00:40:40+00:00",
-  "last_success_at": "2026-12-14T00:40:40+00:00",
+  "checked_at": "2026-12-14T00:45:45+00:00",
+  "last_success_at": "2026-12-14T00:45:45+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,78 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Moonlighter 2 The Endless Vault v1.1.2.6-P2P",
+      "url": "https://www.skidrowreloaded.com/moonlighter-2-the-endless-vault-v1-1-2-6-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/11/Moonlighter-2-The-Endless-Vault.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-14T00:45:45+00:00"
+    },
+    {
+      "title": "Frosthaven v1.0.34824-P2P",
+      "url": "https://www.skidrowreloaded.com/frosthaven-v1-0-34824-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Frosthaven.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-14T00:45:45+00:00"
+    },
+    {
+      "title": "Esports Manager 2026 v1.1.4.8-P2P",
+      "url": "https://www.skidrowreloaded.com/esports-manager-2026-v1-1-4-8-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Esports-Manager-2026.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-14T00:45:45+00:00"
+    },
+    {
+      "title": "Nivalis Nights v1.1.0064-P2P",
+      "url": "https://www.skidrowreloaded.com/nivalis-nights-v1-1-0064-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Nivalis-Nights.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-14T00:45:45+00:00"
+    },
+    {
+      "title": "Heart of the Machine v2.009-P2P",
+      "url": "https://www.skidrowreloaded.com/heart-of-the-machine-v2-009-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Heart-of-the-Machine.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-14T00:45:45+00:00"
+    },
+    {
+      "title": "Alchemy Factory v1.1.5035-P2P",
+      "url": "https://www.skidrowreloaded.com/alchemy-factory-v1-1-5035-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Alchemy-Factory.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-14T00:45:45+00:00"
+    },
+    {
+      "title": "Decktamer v1.11.8-P2P",
+      "url": "https://www.skidrowreloaded.com/decktamer-v1-11-8-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/10/Decktamer-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-14T00:45:45+00:00"
+    },
+    {
+      "title": "Squeakross Home Squeak Home v1.94-P2P",
+      "url": "https://www.skidrowreloaded.com/squeakross-home-squeak-home-v1-94-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/06/Squeakross-Home-Squeak-Home.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-14T00:45:45+00:00"
+    },
+    {
+      "title": "Parcel Simulator v20261209-P2P",
+      "url": "https://www.skidrowreloaded.com/parcel-simulator-v20261209-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/06/Parcel-Simulator-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-14T00:45:45+00:00"
+    },
     {
       "title": "FPV Military Kamikaze Drone Simulator Early Access",
       "url": "https://www.skidrowreloaded.com/fpv-military-kamikaze-drone-simulator-early-access/",
@@ -1379,78 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Gunfire-Reborn-Lunar-Melody.png",
       "image_checked_at": "",
       "first_seen": "2026-12-08T04:35:40+00:00"
-    },
-    {
-      "title": "Guns of Eschaton-RUNE",
-      "url": "https://www.skidrowreloaded.com/guns-of-eschaton-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Guns-of-Eschaton.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-08T02:10:42+00:00"
-    },
-    {
-      "title": "Crimson Banner War of Liberation-TENOKE",
-      "url": "https://www.skidrowreloaded.com/crimson-banner-war-of-liberation-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Crimson-Banner-War-of-Liberation.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-08T03:05:35+00:00"
-    },
-    {
-      "title": "Grind Survivors Nether Mire-TENOKE",
-      "url": "https://www.skidrowreloaded.com/grind-survivors-nether-mire-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Grind-Survivors-Nether-Mire.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-08T02:10:42+00:00"
-    },
-    {
-      "title": "inZOI v0.12.1 Early Access",
-      "url": "https://www.skidrowreloaded.com/inzoi-v0-12-1-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/03/inZOI-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-08T02:01:04+00:00"
-    },
-    {
-      "title": "Abiotic Factor v1.6.0.33360-P2P",
-      "url": "https://www.skidrowreloaded.com/abiotic-factor-v1-6-0-33360-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/07/Abiotic-Factor-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-08T01:45:49+00:00"
-    },
-    {
-      "title": "Oxygen Not Included v766087-P2P",
-      "url": "https://www.skidrowreloaded.com/oxygen-not-included-v766087-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/03/Oxygen-Not-Included-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-08T01:45:49+00:00"
-    },
-    {
-      "title": "Cleaning Up The Puzzle Gallery v1.6-P2P",
-      "url": "https://www.skidrowreloaded.com/cleaning-up-the-puzzle-gallery-v1-6-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/08/Cleaning-Up-The-Puzzle-Gallery.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-08T01:45:49+00:00"
-    },
-    {
-      "title": "Mall Together v1.20-P2P",
-      "url": "https://www.skidrowreloaded.com/mall-together-v1-20-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Mall-Together.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-08T01:45:49+00:00"
-    },
-    {
-      "title": "FACEMINER v3.0.0-P2P",
-      "url": "https://www.skidrowreloaded.com/faceminer-v3-0-0-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/02/FACEMINER-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-08T01:45:49+00:00"
     }
   ]
 }
