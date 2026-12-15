@@ -1,18 +1,33 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-15T11:35:40+00:00",
-  "last_success_at": "2026-12-15T11:30:56+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-15T11:45:41+00:00",
+  "last_success_at": "2026-12-15T11:45:41+00:00",
+  "status": "ok",
+  "source_type": "Page d'accueil HTML",
+  "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/?feed=rss2",
-    "HTML : 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Yooka Laylee & the Impossible Lair Definitive Edition-RUNE",
+      "url": "https://www.skidrowreloaded.com/yooka-laylee-and-the-impossible-lair-definitive-edition-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Yooka-Laylee-and-the-Impossible-Lair.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-15T11:45:41+00:00"
+    },
+    {
+      "title": "Disney Pixar Toy Story Retro Roundup v1.03-RUNE",
+      "url": "https://www.skidrowreloaded.com/disney-pixar-toy-story-retro-roundup-v1-03-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Disney-Pixar-Toy-Story-Retro-Roundup.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-15T11:45:41+00:00"
+    },
     {
       "title": "S.T.A.L.K.E.R 2 Heart of Chornobyl v2.1.1-P2P",
       "url": "https://www.skidrowreloaded.com/s-t-a-l-k-e-r-2-heart-of-chornobyl-v2-1-1-p2p/",
@@ -1436,22 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/11/ZEPHON-pc-free-download.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-10T01:30:54+00:00"
-    },
-    {
-      "title": "High On Life 2 v20261208-P2P",
-      "url": "https://www.skidrowreloaded.com/high-on-life-2-v20261208-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/02/High-On-Life-2.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-10T01:01:09+00:00"
-    },
-    {
-      "title": "Crusader Kings III v1.21.1.1-P2P",
-      "url": "https://www.skidrowreloaded.com/crusader-kings-iii-v1-21-1-1-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2022/09/Crusader-Kings-III-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-10T01:01:09+00:00"
     }
   ]
 }
