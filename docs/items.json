@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-15T10:31:03+00:00",
-  "last_success_at": "2026-12-15T10:31:03+00:00",
+  "checked_at": "2026-12-15T10:35:42+00:00",
+  "last_success_at": "2026-12-15T10:35:42+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,30 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Chrono Ark v1.2.10-TENOKE",
+      "url": "https://www.skidrowreloaded.com/chrono-ark-v1-2-10-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/05/Chrono-Ark-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-15T10:35:42+00:00"
+    },
+    {
+      "title": "Ledgerbound-TENOKE",
+      "url": "https://www.skidrowreloaded.com/ledgerbound-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/08/Ledgerbound.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-15T10:35:42+00:00"
+    },
+    {
+      "title": "TROUBLESHOOTER Abandoned Children v20261208-TENOKE",
+      "url": "https://www.skidrowreloaded.com/troubleshooter-abandoned-children-v20261208-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/04/TROUBLESHOOTER-Abandoned-Children-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-15T10:35:42+00:00"
+    },
     {
       "title": "Godzilla The Game-P2P",
       "url": "https://www.skidrowreloaded.com/godzilla-the-game-p2p/",
@@ -1425,30 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/aliens-fireteam-elite-2-v1-0-7-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/08/Aliens-Fireteam-Elite-2.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-10T01:01:09+00:00"
-    },
-    {
-      "title": "Graveyard Keeper 2 v1.013.5-P2P",
-      "url": "https://www.skidrowreloaded.com/graveyard-keeper-2-v1-013-5-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Graveyard-Keeper-2.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-10T01:01:09+00:00"
-    },
-    {
-      "title": "Farming Simulator 25 v1.26.0.0-P2P",
-      "url": "https://www.skidrowreloaded.com/farming-simulator-25-v1-26-0-0-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/11/Farming-Simulator-25-Year-1-Bundle.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-10T01:01:09+00:00"
-    },
-    {
-      "title": "Forever Skies v1.3.2.46889-P2P",
-      "url": "https://www.skidrowreloaded.com/forever-skies-v1-3-2-46889-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/12/Forever-Skies.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-10T01:01:09+00:00"
     }
