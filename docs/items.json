@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-15T10:35:42+00:00",
-  "last_success_at": "2026-12-15T10:35:42+00:00",
+  "checked_at": "2026-12-15T10:40:39+00:00",
+  "last_success_at": "2026-12-15T10:40:39+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "S.T.A.L.K.E.R 2 Heart of Chornobyl v2.1.1-P2P",
+      "url": "https://www.skidrowreloaded.com/s-t-a-l-k-e-r-2-heart-of-chornobyl-v2-1-1-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/11/STALKER-2-pc-crack.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-15T10:40:39+00:00"
+    },
     {
       "title": "Chrono Ark v1.2.10-TENOKE",
       "url": "https://www.skidrowreloaded.com/chrono-ark-v1-2-10-tenoke/",
@@ -1441,14 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/crusader-kings-iii-v1-21-1-1-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2022/09/Crusader-Kings-III-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-10T01:01:09+00:00"
-    },
-    {
-      "title": "Aliens Fireteam Elite 2 v1.0.7-P2P",
-      "url": "https://www.skidrowreloaded.com/aliens-fireteam-elite-2-v1-0-7-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/08/Aliens-Fireteam-Elite-2.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-10T01:01:09+00:00"
     }
