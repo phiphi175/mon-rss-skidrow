@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-15T00:40:38+00:00",
-  "last_success_at": "2026-12-15T00:40:38+00:00",
+  "checked_at": "2026-12-15T00:45:44+00:00",
+  "last_success_at": "2026-12-15T00:45:44+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,78 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Solo Leveling ARISE OVERDRIVE v1.1.110-P2P",
+      "url": "https://www.skidrowreloaded.com/solo-leveling-arise-overdrive-v1-1-110-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/11/Solo-Leveling-ARISE-OVERDRIVE.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-15T00:45:44+00:00"
+    },
+    {
+      "title": "JDM Japanese Drift Master v1.4.308.1-P2P",
+      "url": "https://www.skidrowreloaded.com/jdm-japanese-drift-master-v1-4-308-1-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/JDM-Japanese-Drift-Master.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-15T00:45:44+00:00"
+    },
+    {
+      "title": "Pinball FX v1.0.39-P2P",
+      "url": "https://www.skidrowreloaded.com/pinball-fx-v1-0-39-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/06/Pinball-FX-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-15T00:45:44+00:00"
+    },
+    {
+      "title": "EA SPORTS College Football 27 v1.0.141.55564-P2P",
+      "url": "https://www.skidrowreloaded.com/ea-sports-college-football-27-v1-0-141-55564-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/EA-SPORTS-College-Football-27.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-15T00:45:44+00:00"
+    },
+    {
+      "title": "R-Type Tactics I and II Cosmos v1.0.7-P2P",
+      "url": "https://www.skidrowreloaded.com/r-type-tactics-i-and-ii-cosmos-v1-0-7-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/06/R-Type-Tactics-I-and-II-Cosmos.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-15T00:45:44+00:00"
+    },
+    {
+      "title": "Used Cars Simulator v20261014-P2P",
+      "url": "https://www.skidrowreloaded.com/used-cars-simulator-v20261014-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/04/Used-Cars-Simulator-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-15T00:45:44+00:00"
+    },
+    {
+      "title": "Deer and Boy v1.2.07-P2P",
+      "url": "https://www.skidrowreloaded.com/deer-and-boy-v1-2-07-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/06/Deer-and-Boy.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-15T00:45:44+00:00"
+    },
+    {
+      "title": "Denshattack v1.4.1.1g-P2P",
+      "url": "https://www.skidrowreloaded.com/denshattack-v1-4-1-1g-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Denshattack.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-15T00:45:44+00:00"
+    },
+    {
+      "title": "Light Up The Town v1.2.0-P2P",
+      "url": "https://www.skidrowreloaded.com/light-up-the-town-v1-2-0-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/12/Light-Up-The-Town-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-15T00:45:44+00:00"
+    },
     {
       "title": "Besiege v1.91-P2P",
       "url": "https://www.skidrowreloaded.com/besiege-v1-91-p2p/",
@@ -1379,78 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/FINAL-FANTASY-RESONANCE.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-09T16:10:44+00:00"
-    },
-    {
-      "title": "Grand Theft Auto VI Recomp Americas Launcher v2.5.5-P2P",
-      "url": "https://www.skidrowreloaded.com/grand-theft-auto-vi-recomp-americas-launcher-v2-5-5-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Grand-Theft-Auto-VI.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-09T15:50:45+00:00"
-    },
-    {
-      "title": "Wartales Knights of Fardensa-RUNE",
-      "url": "https://www.skidrowreloaded.com/wartales-knights-of-fardensa-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Wartales-Knights-of-Fardensa.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-09T15:01:14+00:00"
-    },
-    {
-      "title": "Something is Wrong with the Library-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/something-is-wrong-with-the-library-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Something-is-Wrong-With-the-Library.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-09T11:30:57+00:00"
-    },
-    {
-      "title": "Alt Video Early Access",
-      "url": "https://www.skidrowreloaded.com/alt-video-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Alt-Video.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-09T11:30:57+00:00"
-    },
-    {
-      "title": "Blood of Rome-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/blood-of-rome-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Blood-of-Rome.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-09T11:30:57+00:00"
-    },
-    {
-      "title": "Tidy Up Christmas Shop-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/tidy-up-christmas-shop-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Tidy-Up-Christmas-Shop.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-09T11:30:57+00:00"
-    },
-    {
-      "title": "Steel Wolverines Modern Armored Combat Early Access",
-      "url": "https://www.skidrowreloaded.com/steel-wolverines-modern-armored-combat-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Steel-Wolverines-Modern-Armored-Combat.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-09T11:30:57+00:00"
-    },
-    {
-      "title": "Surviving Mars Relaunched Machine Utopia-RUNE",
-      "url": "https://www.skidrowreloaded.com/surviving-mars-relaunched-machine-utopia-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Surviving-Mars-Relaunched.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-09T10:35:44+00:00"
-    },
-    {
-      "title": "Dont Fret-RUNE",
-      "url": "https://www.skidrowreloaded.com/dont-fret-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Dont-Fret.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-09T07:55:35+00:00"
     }
   ]
 }
