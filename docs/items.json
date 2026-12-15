@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-15T10:20:42+00:00",
-  "last_success_at": "2026-12-15T10:20:42+00:00",
+  "checked_at": "2026-12-15T10:25:32+00:00",
+  "last_success_at": "2026-12-15T10:25:32+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,30 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Godzilla The Game-P2P",
+      "url": "https://www.skidrowreloaded.com/godzilla-the-game-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Godzilla-The-Game.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-15T10:25:32+00:00"
+    },
+    {
+      "title": "Deception IV The Nightmare Princess-P2P",
+      "url": "https://www.skidrowreloaded.com/deception-iv-the-nightmare-princess-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Deception-IV-The-Nightmare-Princess.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-15T10:25:32+00:00"
+    },
+    {
+      "title": "Guitar Hero Live-P2P",
+      "url": "https://www.skidrowreloaded.com/guitar-hero-live-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Guitar-Hero-Live.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-15T10:25:32+00:00"
+    },
     {
       "title": "Thief Simulator Private Collection-RUNE",
       "url": "https://www.skidrowreloaded.com/thief-simulator-private-collection-rune/",
@@ -1425,30 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/forever-skies-v1-3-2-46889-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/12/Forever-Skies.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-10T01:01:09+00:00"
-    },
-    {
-      "title": "Company of Heroes 3 v3.0.5.52954-P2P",
-      "url": "https://www.skidrowreloaded.com/company-of-heroes-3-v3-0-5-52954-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/11/Company-of-Heroes-3.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-10T01:01:09+00:00"
-    },
-    {
-      "title": "Into the Dead Our Darkest Days v0.20.23595 Early Access",
-      "url": "https://www.skidrowreloaded.com/into-the-dead-our-darkest-days-v0-20-23595-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/08/Into-the-Dead-Our-Darkest-Days-pc-free-download.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-10T01:01:09+00:00"
-    },
-    {
-      "title": "inZOI v0.12.2 Early Access",
-      "url": "https://www.skidrowreloaded.com/inzoi-v0-12-2-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/03/inZOI-pc-free-download.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-10T01:01:09+00:00"
     }
