@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-15T20:20:43+00:00",
-  "last_success_at": "2026-12-15T20:20:43+00:00",
+  "checked_at": "2026-12-15T20:25:31+00:00",
+  "last_success_at": "2026-12-15T20:25:31+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Sanitarium Enhanced-FCKDRM",
+      "url": "https://www.skidrowreloaded.com/sanitarium-enhanced-fckdrm/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Sanitarium-Enhanced.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-15T20:25:31+00:00"
+    },
     {
       "title": "Defilade Early Access",
       "url": "https://www.skidrowreloaded.com/defilade-early-access/",
@@ -1441,14 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/the-king-is-watching-crowns-of-legends-tenoke/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/07/The-King-is-Watching-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-10T09:40:41+00:00"
-    },
-    {
-      "title": "Rule of Iron Dark Age-TENOKE",
-      "url": "https://www.skidrowreloaded.com/rule-of-iron-dark-age-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Rule-of-Iron-Dark-Age.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-10T09:40:41+00:00"
     }
