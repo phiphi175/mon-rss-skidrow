@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-16T08:55:33+00:00",
-  "last_success_at": "2026-12-16T08:55:33+00:00",
+  "checked_at": "2026-12-16T09:01:09+00:00",
+  "last_success_at": "2026-12-16T09:01:09+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,22 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "American Truck Simulator v1.62.3.2-P2P",
+      "url": "https://www.skidrowreloaded.com/american-truck-simulator-v1-62-3-2-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/07/American-Truck-Simulator.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-16T09:01:09+00:00"
+    },
+    {
+      "title": "Euro Truck Simulator 2 v1.62.4.2-P2P",
+      "url": "https://www.skidrowreloaded.com/euro-truck-simulator-2-v1-62-4-2-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/12/Euro-Truck-Simulator-2-pc-free-download.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-16T09:01:09+00:00"
+    },
     {
       "title": "Perfectly Folded-TENOKE",
       "url": "https://www.skidrowreloaded.com/perfectly-folded-tenoke/",
@@ -1435,22 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/09/Bookshop-Simulator-pc-free-download.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-11T01:35:34+00:00"
-    },
-    {
-      "title": "Citystate Metropolis Early Access",
-      "url": "https://www.skidrowreloaded.com/citystate-metropolis-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Citystate-Metropolis.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-10T21:30:58+00:00"
-    },
-    {
-      "title": "Winter Resort Simulator 3-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/winter-resort-simulator-3-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Winter-Resort-Simulator-3.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-10T21:30:58+00:00"
     }
   ]
 }
