@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-16T17:15:41+00:00",
-  "last_success_at": "2026-12-16T17:15:41+00:00",
+  "checked_at": "2026-12-16T17:20:49+00:00",
+  "last_success_at": "2026-12-16T17:20:49+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "The Tram Early Access",
+      "url": "https://www.skidrowreloaded.com/the-tram-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/The-Tram.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-16T17:20:49+00:00"
+    },
     {
       "title": "Slimetopia-GoldBerg",
       "url": "https://www.skidrowreloaded.com/slimetopia-goldberg/",
@@ -1441,14 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/teardown-v2-3-0-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/04/teardown-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-11T01:35:34+00:00"
-    },
-    {
-      "title": "Rogue Blight v1.01.01-P2P",
-      "url": "https://www.skidrowreloaded.com/rogue-blight-v1-01-01-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Rogue-Blight.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-11T01:35:34+00:00"
     }
