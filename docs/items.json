@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-16T00:40:42+00:00",
-  "last_success_at": "2026-12-16T00:40:42+00:00",
+  "checked_at": "2026-12-16T00:45:41+00:00",
+  "last_success_at": "2026-12-16T00:45:41+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,78 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Satisfactory v1.2.5.3-P2P",
+      "url": "https://www.skidrowreloaded.com/satisfactory-v1-2-5-3-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/09/Satisfactory-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-16T00:45:41+00:00"
+    },
+    {
+      "title": "SILENT HILL Townfall v1.6.157328-P2P",
+      "url": "https://www.skidrowreloaded.com/silent-hill-townfall-v1-6-157328-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/SILENT-HILL-Townfall.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-16T00:45:41+00:00"
+    },
+    {
+      "title": "Crusader Kings III v1.21.2-P2P",
+      "url": "https://www.skidrowreloaded.com/crusader-kings-iii-v1-21-2-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2022/09/Crusader-Kings-III-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-16T00:45:41+00:00"
+    },
+    {
+      "title": "Wartales v1.0.49997-P2P",
+      "url": "https://www.skidrowreloaded.com/wartales-v1-0-49997-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Wartales.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-16T00:45:41+00:00"
+    },
+    {
+      "title": "Knights of Honor II Sovereign v1.9.0-P2P",
+      "url": "https://www.skidrowreloaded.com/knights-of-honor-ii-sovereign-v1-9-0-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2022/12/Knights-of-Honor-II-Sovereign-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-16T00:45:41+00:00"
+    },
+    {
+      "title": "Warhammer 40000 Rogue Trader v1.7.1.5-P2P",
+      "url": "https://www.skidrowreloaded.com/warhammer-40000-rogue-trader-v1-7-1-5-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/12/Warhammer-40000-Rogue-Trader-download-pc-free.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-16T00:45:41+00:00"
+    },
+    {
+      "title": "Frostpunk 2 v1.7.0-P2P",
+      "url": "https://www.skidrowreloaded.com/frostpunk-2-v1-7-0-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/09/Frostpunk-2-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-16T00:45:41+00:00"
+    },
+    {
+      "title": "Norse Oath of Blood v1.0.8-P2P",
+      "url": "https://www.skidrowreloaded.com/norse-oath-of-blood-v1-0-8-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/02/NORSE-Oath-of-Blood-pc.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-16T00:45:41+00:00"
+    },
+    {
+      "title": "Tainted Grail The Fall of Avalon v1.32-P2P",
+      "url": "https://www.skidrowreloaded.com/tainted-grail-the-fall-of-avalon-v1-32-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Tainted-Grail-The-Fall-of-Avalon.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-16T00:45:41+00:00"
+    },
     {
       "title": "Sanitarium Enhanced-FCKDRM",
       "url": "https://www.skidrowreloaded.com/sanitarium-enhanced-fckdrm/",
@@ -1379,78 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/12/Warhammer-40000-Gladius-Relics-of-War-pc-free-download.png",
       "image_checked_at": "",
       "first_seen": "2026-12-10T16:10:46+00:00"
-    },
-    {
-      "title": "STAGE TOUR-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/stage-tour-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/STAGE-TOUR.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-10T15:05:41+00:00"
-    },
-    {
-      "title": "Varthos Heir to the Throne-RUNE",
-      "url": "https://www.skidrowreloaded.com/varthos-heir-to-the-throne-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/04/Varthos-Heir-to-the-Throne.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-10T13:55:36+00:00"
-    },
-    {
-      "title": "Titan Crew Early Access",
-      "url": "https://www.skidrowreloaded.com/titan-crew-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Titan-Crew.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-10T13:11:06+00:00"
-    },
-    {
-      "title": "HavenCraft Early Access",
-      "url": "https://www.skidrowreloaded.com/havencraft-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/HavenCraft.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-10T12:15:47+00:00"
-    },
-    {
-      "title": "Perfectly Folded-P2P",
-      "url": "https://www.skidrowreloaded.com/perfectly-folded-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Perfectly-Folded.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-10T12:15:47+00:00"
-    },
-    {
-      "title": "Football Story-P2P",
-      "url": "https://www.skidrowreloaded.com/football-story-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Football-Story.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-10T12:15:47+00:00"
-    },
-    {
-      "title": "Battlefield V v20261207-P2P",
-      "url": "https://www.skidrowreloaded.com/battlefield-v-v20261207-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Battlefield-V.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-10T09:50:43+00:00"
-    },
-    {
-      "title": "Battlefield 1 v20261207-P2P",
-      "url": "https://www.skidrowreloaded.com/battlefield-1-v20261207-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Battlefield-1.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-10T09:50:43+00:00"
-    },
-    {
-      "title": "The King is Watching Crowns of Legends-TENOKE",
-      "url": "https://www.skidrowreloaded.com/the-king-is-watching-crowns-of-legends-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/07/The-King-is-Watching-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-10T09:40:41+00:00"
     }
   ]
 }
