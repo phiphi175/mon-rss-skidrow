@@ -1,18 +1,41 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-16T10:45:49+00:00",
-  "last_success_at": "2026-12-16T10:40:38+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-16T10:50:39+00:00",
+  "last_success_at": "2026-12-16T10:50:39+00:00",
+  "status": "ok",
+  "source_type": "Page d'accueil HTML",
+  "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/?feed=rss2",
-    "HTML : 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Slimetopia-GoldBerg",
+      "url": "https://www.skidrowreloaded.com/slimetopia-goldberg/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Slimetopia.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-16T10:50:39+00:00"
+    },
+    {
+      "title": "Sandcastle-P2P",
+      "url": "https://www.skidrowreloaded.com/sandcastle-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Sandcastle.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-16T10:50:39+00:00"
+    },
+    {
+      "title": "Express Rider Simulator-GoldBerg",
+      "url": "https://www.skidrowreloaded.com/express-rider-simulator-goldberg/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/08/Express-Rider-Simulator.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-16T10:50:39+00:00"
+    },
     {
       "title": "American Truck Simulator v1.62.3.2-P2P",
       "url": "https://www.skidrowreloaded.com/american-truck-simulator-v1-62-3-2-p2p/",
@@ -1426,30 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/rogue-blight-v1-01-01-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Rogue-Blight.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-11T01:35:34+00:00"
-    },
-    {
-      "title": "Battleplan v1.2.4-P2P",
-      "url": "https://www.skidrowreloaded.com/battleplan-v1-2-4-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Battleplan.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-11T01:35:34+00:00"
-    },
-    {
-      "title": "Outworld Station v1.2.0.2-P2P",
-      "url": "https://www.skidrowreloaded.com/outworld-station-v1-2-0-2-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/05/Outworld-Station.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-11T01:35:34+00:00"
-    },
-    {
-      "title": "Bookshop Simulator v1.3.1270-P2P",
-      "url": "https://www.skidrowreloaded.com/bookshop-simulator-v1-3-1270-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/09/Bookshop-Simulator-pc-free-download.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-11T01:35:34+00:00"
     }

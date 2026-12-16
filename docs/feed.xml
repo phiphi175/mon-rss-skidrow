@@ -5,9 +5,30 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 16 Dec 2026 10:45:49 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 10:50:39 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Slimetopia-GoldBerg</title>
+      <link>https://www.skidrowreloaded.com/slimetopia-goldberg/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/slimetopia-goldberg/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Slimetopia.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Slimetopia.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Sandcastle-P2P</title>
+      <link>https://www.skidrowreloaded.com/sandcastle-p2p/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/sandcastle-p2p/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Sandcastle.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Sandcastle.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Express Rider Simulator-GoldBerg</title>
+      <link>https://www.skidrowreloaded.com/express-rider-simulator-goldberg/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/express-rider-simulator-goldberg/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/08/Express-Rider-Simulator.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/08/Express-Rider-Simulator.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>American Truck Simulator v1.62.3.2-P2P</title>
       <link>https://www.skidrowreloaded.com/american-truck-simulator-v1-62-3-2-p2p/</link>
@@ -1246,27 +1267,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/rogue-blight-v1-01-01-p2p/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Rogue-Blight.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Rogue-Blight.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Battleplan v1.2.4-P2P</title>
-      <link>https://www.skidrowreloaded.com/battleplan-v1-2-4-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/battleplan-v1-2-4-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Battleplan.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Battleplan.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Outworld Station v1.2.0.2-P2P</title>
-      <link>https://www.skidrowreloaded.com/outworld-station-v1-2-0-2-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/outworld-station-v1-2-0-2-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/05/Outworld-Station.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/05/Outworld-Station.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Bookshop Simulator v1.3.1270-P2P</title>
-      <link>https://www.skidrowreloaded.com/bookshop-simulator-v1-3-1270-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/bookshop-simulator-v1-3-1270-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2025/09/Bookshop-Simulator-pc-free-download.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2025/09/Bookshop-Simulator-pc-free-download.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
