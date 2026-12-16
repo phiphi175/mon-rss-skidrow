@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-16T02:45:42+00:00",
-  "last_success_at": "2026-12-16T02:45:42+00:00",
+  "checked_at": "2026-12-16T02:50:41+00:00",
+  "last_success_at": "2026-12-16T02:50:41+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -43,6 +43,14 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Ascension.png",
       "image_checked_at": "",
       "first_seen": "2026-12-16T02:10:41+00:00"
+    },
+    {
+      "title": "Coral Island v1.4.1251-TENOKE",
+      "url": "https://www.skidrowreloaded.com/coral-island-v1-4-1251-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2022/10/Coral-Island-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-16T02:50:41+00:00"
     },
     {
       "title": "Satisfactory v1.2.5.3-P2P",
@@ -1443,14 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Winter-Resort-Simulator-3.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-10T21:30:58+00:00"
-    },
-    {
-      "title": "Theatre of War Rearmed-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/theatre-of-war-rearmed-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Theatre-of-War-Rearmed.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-10T20:01:05+00:00"
     }
   ]
 }
