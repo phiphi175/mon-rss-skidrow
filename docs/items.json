@@ -1,18 +1,49 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-16T02:05:38+00:00",
-  "last_success_at": "2026-12-16T01:55:30+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-16T02:10:41+00:00",
+  "last_success_at": "2026-12-16T02:10:41+00:00",
+  "status": "ok",
+  "source_type": "Page d'accueil HTML",
+  "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/?feed=rss2",
-    "HTML non interrogé (robots.txt : HTTP 415)"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Perfectly Folded-TENOKE",
+      "url": "https://www.skidrowreloaded.com/perfectly-folded-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Perfectly-Folded.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-16T02:10:41+00:00"
+    },
+    {
+      "title": "Creature Kitchen v1.1.7b-TENOKE",
+      "url": "https://www.skidrowreloaded.com/creature-kitchen-v1-1-7b-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/02/Creature-Kitchen-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-16T02:10:41+00:00"
+    },
+    {
+      "title": "Jiahao Zihan Character Pack-TENOKE",
+      "url": "https://www.skidrowreloaded.com/jiahao-zihan-character-pack-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Jiahao.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-16T02:10:41+00:00"
+    },
+    {
+      "title": "Ascension Promo Pack 8-TENOKE",
+      "url": "https://www.skidrowreloaded.com/ascension-promo-pack-8-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Ascension.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-16T02:10:41+00:00"
+    },
     {
       "title": "Satisfactory v1.2.5.3-P2P",
       "url": "https://www.skidrowreloaded.com/satisfactory-v1-2-5-3-p2p/",
@@ -1420,38 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Theatre-of-War-Rearmed.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-10T20:01:05+00:00"
-    },
-    {
-      "title": "Metaphor ReFantazio-VOICES38",
-      "url": "https://www.skidrowreloaded.com/metaphor-refantazio-voices38/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/10/Metaphor-ReFantazio-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-10T18:25:37+00:00"
-    },
-    {
-      "title": "Abyssal Lapidary-P2P",
-      "url": "https://www.skidrowreloaded.com/abyssal-lapidary-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Abyssal-Lapidary.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-10T18:25:37+00:00"
-    },
-    {
-      "title": "OPEN UP ITS ME-P2P",
-      "url": "https://www.skidrowreloaded.com/open-up-its-me-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/OPEN-UP-ITS-ME.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-10T18:25:37+00:00"
-    },
-    {
-      "title": "Warhammer 40000 Gladius Relics of War Decimation-RUNE",
-      "url": "https://www.skidrowreloaded.com/warhammer-40000-gladius-relics-of-war-decimation-pack-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/12/Warhammer-40000-Gladius-Relics-of-War-pc-free-download.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-10T16:10:46+00:00"
     }
   ]
 }
