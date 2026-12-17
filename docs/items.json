@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-17T16:40:45+00:00",
-  "last_success_at": "2026-12-17T16:40:45+00:00",
+  "checked_at": "2026-12-17T16:45:46+00:00",
+  "last_success_at": "2026-12-17T16:45:46+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -21,10 +21,10 @@
       "first_seen": "2026-12-17T16:40:45+00:00"
     },
     {
-      "title": "Ghost. Master Resurrection Frightful Night-RUNE",
+      "title": "Ghost Master Resurrection Frightful Night-RUNE",
       "url": "https://www.skidrowreloaded.com/ghost-master-resurrection-frightful-night-rune/",
       "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Ghost-Master-Resurrection.jpg",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Ghost-Master-Resurrection.png",
       "image_checked_at": "",
       "first_seen": "2026-12-17T16:40:45+00:00"
     },
