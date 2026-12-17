@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-17T01:25:37+00:00",
-  "last_success_at": "2026-12-17T01:25:37+00:00",
+  "checked_at": "2026-12-17T01:30:59+00:00",
+  "last_success_at": "2026-12-17T01:30:59+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Nioh 3 v3.00.01-P2P",
+      "url": "https://www.skidrowreloaded.com/nioh-3-v3-00-01-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Nioh-3.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-17T01:30:59+00:00"
+    },
     {
       "title": "Marvels Midnight Suns-RUNE",
       "url": "https://www.skidrowreloaded.com/marvels-midnight-suns-rune/",
@@ -29,18 +37,18 @@
       "first_seen": "2026-12-17T01:01:11+00:00"
     },
     {
-      "title": "Phoenix Point v1.35-P2P",
-      "url": "https://www.skidrowreloaded.com/phoenix-point-v1-35-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/12/Phoenix-Point.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-17T01:01:11+00:00"
-    },
-    {
       "title": "The Blood of Dawnwalker v1.2.1-P2P",
       "url": "https://www.skidrowreloaded.com/the-blood-of-dawnwalker-v1-2-1-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/The-Blood-of-Dawnwalker-pc-download.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-17T01:01:11+00:00"
+    },
+    {
+      "title": "Phoenix Point v1.35-P2P",
+      "url": "https://www.skidrowreloaded.com/phoenix-point-v1-35-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/12/Phoenix-Point.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-17T01:01:11+00:00"
     },
@@ -1441,14 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/shadow-of-the-beast-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Shadow-of-the-Beast.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-11T01:50:43+00:00"
-    },
-    {
-      "title": "Catherine Full Body-P2P",
-      "url": "https://www.skidrowreloaded.com/catherine-full-body-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Catherine-Full-Body.png",
       "image_checked_at": "",
       "first_seen": "2026-12-11T01:50:43+00:00"
     }
