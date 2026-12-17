@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-17T16:35:35+00:00",
-  "last_success_at": "2026-12-17T16:35:35+00:00",
+  "checked_at": "2026-12-17T16:40:45+00:00",
+  "last_success_at": "2026-12-17T16:40:45+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,22 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "KLETKA GASTRONOM-RUNE",
+      "url": "https://www.skidrowreloaded.com/kletka-gastronom-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/02/KLETKA-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-17T16:40:45+00:00"
+    },
+    {
+      "title": "Ghost. Master Resurrection Frightful Night-RUNE",
+      "url": "https://www.skidrowreloaded.com/ghost-master-resurrection-frightful-night-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Ghost-Master-Resurrection.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-17T16:40:45+00:00"
+    },
     {
       "title": "Ship Graveyard Simulator 2 Carriers-RUNE",
       "url": "https://www.skidrowreloaded.com/ship-graveyard-simulator-2-carriers-rune/",
@@ -1435,22 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Shattered-Realm-Rebirth.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-11T18:40:50+00:00"
-    },
-    {
-      "title": "DataCenter Tycoon-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/datacenter-tycoon-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Data-Center-Tycoon.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-11T13:35:34+00:00"
-    },
-    {
-      "title": "Dustronauts-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/dustronauts-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Dustronauts.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-11T13:35:34+00:00"
     }
   ]
 }
