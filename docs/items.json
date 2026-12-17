@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-17T16:55:33+00:00",
-  "last_success_at": "2026-12-17T16:55:33+00:00",
+  "checked_at": "2026-12-17T17:01:13+00:00",
+  "last_success_at": "2026-12-17T17:01:13+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Sakura no Uta To Dance Over the Cherry Blossoms-P2P",
+      "url": "https://www.skidrowreloaded.com/sakura-no-uta-to-dance-over-the-cherry-blossoms-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Sakura-no-Uta-To-Dance-Over-the-Cherry-Blossoms.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-17T17:01:13+00:00"
+    },
     {
       "title": "KLETKA GASTRONOM-RUNE",
       "url": "https://www.skidrowreloaded.com/kletka-gastronom-rune/",
@@ -1443,14 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Hollow-Knight-Silksong.png",
       "image_checked_at": "",
       "first_seen": "2026-12-11T18:55:33+00:00"
-    },
-    {
-      "title": "Shattered Realm Rebirth-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/shattered-realm-rebirth-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Shattered-Realm-Rebirth.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-11T18:40:50+00:00"
     }
   ]
 }
