@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-17T22:20:42+00:00",
-  "last_success_at": "2026-12-17T22:20:42+00:00",
+  "checked_at": "2026-12-17T22:25:32+00:00",
+  "last_success_at": "2026-12-17T22:25:32+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "PBA Pro Bowling 2027-RUNE",
+      "url": "https://www.skidrowreloaded.com/pba-pro-bowling-2027-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/PBA-Pro-Bowling-2027.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-17T22:25:32+00:00"
+    },
     {
       "title": "CarX Street Beyond the Limits-RUNE",
       "url": "https://www.skidrowreloaded.com/carx-street-beyond-the-limits-rune/",
@@ -1443,14 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/03/The-Artisan-of-Glimmith.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-12T01:25:30+00:00"
-    },
-    {
-      "title": "Touhou Makuka Sai Fantastic Danmaku Festival Part III v20261208-P2P",
-      "url": "https://www.skidrowreloaded.com/touhou-makuka-sai-fantastic-danmaku-festival-part-iii-v20261208-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/09/Touhou-Makuka-Sai-Fantastic-Danmaku-Festival-Part-III.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-12T01:20:53+00:00"
     }
   ]
 }
