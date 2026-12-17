@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-17T15:50:55+00:00",
-  "last_success_at": "2026-12-17T15:50:55+00:00",
+  "checked_at": "2026-12-17T15:55:35+00:00",
+  "last_success_at": "2026-12-17T15:55:35+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Ship Graveyard Simulator 2 Carriers-RUNE",
+      "url": "https://www.skidrowreloaded.com/ship-graveyard-simulator-2-carriers-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/12/Ship-Graveyard-Simulator-2-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-17T15:55:35+00:00"
+    },
     {
       "title": "Pirates Rogues Fortune-RUNE",
       "url": "https://www.skidrowreloaded.com/pirates-rogues-fortune-rune/",
@@ -1443,14 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Dustronauts.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-11T13:35:34+00:00"
-    },
-    {
-      "title": "Silent Still 3-TENOKE",
-      "url": "https://www.skidrowreloaded.com/silent-still-3-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Silent-Still-3.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-11T09:50:43+00:00"
     }
   ]
 }
