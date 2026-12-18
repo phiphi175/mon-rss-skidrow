@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-18T08:55:34+00:00",
-  "last_success_at": "2026-12-18T08:55:34+00:00",
+  "checked_at": "2026-12-18T09:01:13+00:00",
+  "last_success_at": "2026-12-18T09:01:13+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,70 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "A Place for Hue-TENOKE",
+      "url": "https://www.skidrowreloaded.com/a-place-for-hue-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/A-Place-for-Hue.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-18T09:01:13+00:00"
+    },
+    {
+      "title": "777 HERO The One Who Defies Time-TENOKE",
+      "url": "https://www.skidrowreloaded.com/777-hero-the-one-who-defies-time-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/777-HERO-The-One-Who-Defies-Time.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-18T09:01:13+00:00"
+    },
+    {
+      "title": "Taiko no Tatsujin Rhythm Festival Anime Songs Collection Vol 3-TENOKE",
+      "url": "https://www.skidrowreloaded.com/taiko-no-tatsujin-rhythm-festival-anime-songs-collection-vol-3-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/11/Taiko-no-Tatsujin-Rhythm-Festival-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-18T09:01:13+00:00"
+    },
+    {
+      "title": "A Shelter Full of Cats v1.0.8-TENOKE",
+      "url": "https://www.skidrowreloaded.com/a-shelter-full-of-cats-v1-0-8-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/12/A-Shelter-Full-of-Cats-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-18T09:01:13+00:00"
+    },
+    {
+      "title": "Farmers Life Time to Celebrate DLC-TENOKE",
+      "url": "https://www.skidrowreloaded.com/farmers-life-time-to-celebrate-dlc-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/10/Farmers-Life-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-18T09:01:13+00:00"
+    },
+    {
+      "title": "Witchs Apocalyptic Journey Witch The Final Journey Depersonalization Collab Expansion-TENOKE",
+      "url": "https://www.skidrowreloaded.com/witchs-apocalyptic-journey-witch-the-final-journey-depersonalization-collab-expansion-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/06/Witchs-Apocalyptic-Journey.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-18T09:01:13+00:00"
+    },
+    {
+      "title": "Fish Game Plant Cryptocoryne Pack-TENOKE",
+      "url": "https://www.skidrowreloaded.com/fish-game-plant-cryptocoryne-pack-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/05/Fish-Game-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-18T09:01:13+00:00"
+    },
+    {
+      "title": "R.I.P Reincarnation Insurance Program Swarm Commander Melissa-TENOKE",
+      "url": "https://www.skidrowreloaded.com/r-i-p-reincarnation-insurance-program-swarm-commander-melissa-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Reincarnation-Insurance-Program.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-18T09:01:13+00:00"
+    },
     {
       "title": "Pioneers of Pagonia v1.5.5-P2P",
       "url": "https://www.skidrowreloaded.com/pioneers-of-pagonia-v1-5-5-p2p/",
@@ -1387,70 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/007-First-Light.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-12T03:31:02+00:00"
-    },
-    {
-      "title": "Persona 4 Golden MULTi9-Natsue",
-      "url": "https://www.skidrowreloaded.com/persona-4-golden-multi9-natsue/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2020/06/Persona-4-Golden-free-download-pc.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-12T01:35:38+00:00"
-    },
-    {
-      "title": "Lords of the Fallen v2.5.669-P2P",
-      "url": "https://www.skidrowreloaded.com/lords-of-the-fallen-v2-5-669-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/02/Lords-of-the-Fallen-pc-free-download.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-12T01:30:51+00:00"
-    },
-    {
-      "title": "Wartales v1.0.49946-P2P",
-      "url": "https://www.skidrowreloaded.com/wartales-v1-0-49946-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/12/Wartales-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-12T01:30:51+00:00"
-    },
-    {
-      "title": "Warhammer 40000 Dawn of War IV v20261210-P2P",
-      "url": "https://www.skidrowreloaded.com/warhammer-40000-dawn-of-war-iv-v20261210-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Warhammer-40000-Dawn-of-War-IV.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-12T01:30:51+00:00"
-    },
-    {
-      "title": "Dying Light 2 Stay Human v1.31.0-P2P",
-      "url": "https://www.skidrowreloaded.com/dying-light-2-stay-human-v1-31-0-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/11/Dying-Light-2-Stay-Human.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-12T01:30:51+00:00"
-    },
-    {
-      "title": "Escape Simulator Museum-RUNE",
-      "url": "https://www.skidrowreloaded.com/escape-simulator-museum-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Escape-Simulator-Museum.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-12T01:30:51+00:00"
-    },
-    {
-      "title": "STAR WARS Battlefront II v1.1.8.16426-Razor1911",
-      "url": "https://www.skidrowreloaded.com/star-wars-battlefront-ii-v1-1-8-16426-razor1911/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/STAR-WARS-Battlefront-II.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-12T01:35:38+00:00"
-    },
-    {
-      "title": "STAR WARS Battlefront-Razor1911",
-      "url": "https://www.skidrowreloaded.com/star-wars-battlefront-razor1911/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/STAR-WARS-Battlefront.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-12T01:30:51+00:00"
     }
   ]
 }
