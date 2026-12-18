@@ -1,18 +1,25 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-18T12:35:56+00:00",
-  "last_success_at": "2026-12-18T12:31:02+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-18T12:40:44+00:00",
+  "last_success_at": "2026-12-18T12:40:44+00:00",
+  "status": "ok",
+  "source_type": "Page d'accueil HTML",
+  "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/?feed=rss2",
-    "HTML : 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Battlefield 4 v20261210-P2P",
+      "url": "https://www.skidrowreloaded.com/battlefield-4-v20261210-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Battlefield-4.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-18T12:40:44+00:00"
+    },
     {
       "title": "Aqua Factory Simulator Early Access",
       "url": "https://www.skidrowreloaded.com/aqua-factory-simulator-early-access/",
@@ -1442,14 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/pubes-tenoke/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Pubes.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-12T11:50:41+00:00"
-    },
-    {
-      "title": "Seven Nights Ghost 2-TENOKE",
-      "url": "https://www.skidrowreloaded.com/seven-nights-ghost-2-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Seven-Nights-Ghost-2.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-12T11:50:41+00:00"
     }
