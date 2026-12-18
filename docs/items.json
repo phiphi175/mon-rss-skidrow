@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-18T07:50:43+00:00",
-  "last_success_at": "2026-12-18T07:50:43+00:00",
+  "checked_at": "2026-12-18T07:55:37+00:00",
+  "last_success_at": "2026-12-18T07:55:37+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Pioneers of Pagonia v1.5.5-P2P",
+      "url": "https://www.skidrowreloaded.com/pioneers-of-pagonia-v1-5-5-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/12/Pioneers-of-Pagonia-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-18T07:55:37+00:00"
+    },
     {
       "title": "FATAL FURY City of the Wolves v3.5.3-P2P",
       "url": "https://www.skidrowreloaded.com/fatal-fury-city-of-the-wolves-v3-5-3-p2p/",
@@ -1443,14 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/STAR-WARS-Battlefront.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-12T01:30:51+00:00"
-    },
-    {
-      "title": "Grand Theft Auto VI Recomp Americas Launcher v3.0.5-P2P",
-      "url": "https://www.skidrowreloaded.com/grand-theft-auto-vi-recomp-americas-launcher-v3-0-5-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Grand-Theft-Auto-VI.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-12T04:15:38+00:00"
     }
   ]
 }
