@@ -1,18 +1,49 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-18T11:50:42+00:00",
-  "last_success_at": "2026-12-18T11:46:03+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-18T11:55:40+00:00",
+  "last_success_at": "2026-12-18T11:55:40+00:00",
+  "status": "ok",
+  "source_type": "Page d'accueil HTML",
+  "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: HTTPSConnectionPool(host='www.skidrowreloaded.com', port=443): Read timed out. (read timeout=16)",
-    "HTML non interrogé (robots.txt inaccessible : ReadTimeout)"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Aqua Factory Simulator Early Access",
+      "url": "https://www.skidrowreloaded.com/aqua-factory-simulator-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Aqua-Factory-Simulator.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-18T11:55:40+00:00"
+    },
+    {
+      "title": "School Owner Simulator Early Access",
+      "url": "https://www.skidrowreloaded.com/school-owner-simulator-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/School-Owner-Simulator.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-18T11:55:40+00:00"
+    },
+    {
+      "title": "Hoodies Squad Alcoholypse-P2P",
+      "url": "https://www.skidrowreloaded.com/hoodies-squad-alcoholypse-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Hoodies-Squad-Alcoholypse.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-18T11:55:40+00:00"
+    },
+    {
+      "title": "Starfall Samurai-P2P",
+      "url": "https://www.skidrowreloaded.com/starfall-samurai-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Starfall-Samurai.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-18T11:55:40+00:00"
+    },
     {
       "title": "A Place for Hue-TENOKE",
       "url": "https://www.skidrowreloaded.com/a-place-for-hue-tenoke/",
@@ -1420,38 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Seven-Nights-Ghost-2.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-12T11:50:41+00:00"
-    },
-    {
-      "title": "A Wasteland Full of Cats-TENOKE",
-      "url": "https://www.skidrowreloaded.com/a-wasteland-full-of-cats-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/A-Wasteland-Full-of-Cats.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-12T06:01:05+00:00"
-    },
-    {
-      "title": "Hotel 13-TENOKE",
-      "url": "https://www.skidrowreloaded.com/hotel-13-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Hotel-13.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-12T06:01:05+00:00"
-    },
-    {
-      "title": "Placid Plastic Duck Simulator The Final Ducks-TENOKE",
-      "url": "https://www.skidrowreloaded.com/placid-plastic-duck-simulator-the-final-ducks-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Placid-Plastic-Duck-Simulator-The-Final-Ducks.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-12T06:01:05+00:00"
-    },
-    {
-      "title": "007 First Light v1.4.0-P2P",
-      "url": "https://www.skidrowreloaded.com/007-first-light-v1-4-0-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/007-First-Light.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-12T03:31:02+00:00"
     }
   ]
 }
