@@ -1,18 +1,89 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-18T01:01:24+00:00",
-  "last_success_at": "2026-12-18T00:55:35+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-18T01:05:37+00:00",
+  "last_success_at": "2026-12-18T01:05:37+00:00",
+  "status": "ok",
+  "source_type": "Page d'accueil HTML",
+  "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/?feed=rss2",
-    "HTML : 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "DragonSword Awakening v1.2.0-P2P",
+      "url": "https://www.skidrowreloaded.com/dragonsword-awakening-v1-2-0-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/DragonSword-Awakening.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-18T01:05:37+00:00"
+    },
+    {
+      "title": "Le Mans Ultimate v1.5.0.2-P2P",
+      "url": "https://www.skidrowreloaded.com/le-mans-ultimate-v1-5-0-2-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/07/Le-Mans-Ultimate-pc-free-download-1.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-18T01:05:37+00:00"
+    },
+    {
+      "title": "007 First Light v1.4.1-P2P",
+      "url": "https://www.skidrowreloaded.com/007-first-light-v1-4-1-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/007-First-Light.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-18T01:05:37+00:00"
+    },
+    {
+      "title": "Project Motor Racing v2.4.0.1-P2P",
+      "url": "https://www.skidrowreloaded.com/project-motor-racing-v2-4-0-1-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/11/Project-Motor-Racing.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-18T01:05:37+00:00"
+    },
+    {
+      "title": "RIDE 6 v1913756-P2P",
+      "url": "https://www.skidrowreloaded.com/ride-6-v1913756-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/02/RIDE-6.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-18T01:05:37+00:00"
+    },
+    {
+      "title": "John Carpenters Toxic Commando v4.1-P2P",
+      "url": "https://www.skidrowreloaded.com/john-carpenters-toxic-commando-v4-1-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/John-Carpenters-Toxic-Commando.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-18T01:05:37+00:00"
+    },
+    {
+      "title": "Ashes of the Singularity II v1.1.0.6-P2P",
+      "url": "https://www.skidrowreloaded.com/ashes-of-the-singularity-ii-v1-1-0-6-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Ashes-of-the-Singularity-II.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-18T01:05:37+00:00"
+    },
+    {
+      "title": "Vampires Bloodlord Rising v1.9.0.23490 Early Access",
+      "url": "https://www.skidrowreloaded.com/vampires-bloodlord-rising-v1-9-0-23490-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/01/Vampires-Bloodlord-Rising.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-18T01:05:37+00:00"
+    },
+    {
+      "title": "Forever Skies v1.3.2.46999-P2P",
+      "url": "https://www.skidrowreloaded.com/forever-skies-v1-3-2-46999-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/12/Forever-Skies.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-18T01:05:37+00:00"
+    },
     {
       "title": "PBA Pro Bowling 2027-RUNE",
       "url": "https://www.skidrowreloaded.com/pba-pro-bowling-2027-rune/",
@@ -1380,78 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Dragonkin-The-Banished.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-12T01:30:51+00:00"
-    },
-    {
-      "title": "Soulmask v1.1.11-P2P",
-      "url": "https://www.skidrowreloaded.com/soulmask-v1-1-11-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/04/Soulmask.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-12T01:30:51+00:00"
-    },
-    {
-      "title": "Last Epoch v1.5.6-P2P",
-      "url": "https://www.skidrowreloaded.com/last-epoch-v1-5-6-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/02/Last-Epoch-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-12T01:30:51+00:00"
-    },
-    {
-      "title": "Trailmakers v261.520.717.0-P2P",
-      "url": "https://www.skidrowreloaded.com/trailmakers-v261-520-717-0-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/12/Trailmakers-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-12T01:25:30+00:00"
-    },
-    {
-      "title": "Garfield Escape from Monday v1.02.15-P2P",
-      "url": "https://www.skidrowreloaded.com/garfield-escape-from-monday-v1-02-15-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Garfield-Escape-from-Monday.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-12T01:25:30+00:00"
-    },
-    {
-      "title": "Snufkin Melody of Moominvalley v20261205-P2P",
-      "url": "https://www.skidrowreloaded.com/snufkin-melody-of-moominvalley-v20261205-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/03/Snufkin-Melody-of-Moominvalley-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-12T01:25:30+00:00"
-    },
-    {
-      "title": "Menherarium v20261210-P2P",
-      "url": "https://www.skidrowreloaded.com/menherarium-v20261210-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/02/Menherarium-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-12T01:25:30+00:00"
-    },
-    {
-      "title": "Kona v3.2.6-P2P",
-      "url": "https://www.skidrowreloaded.com/kona-v3-2-6-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Kona.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-12T01:25:30+00:00"
-    },
-    {
-      "title": "Backpack Jianghu v1.1.15.1-P2P",
-      "url": "https://www.skidrowreloaded.com/backpack-jianghu-v1-1-15-1-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/04/Backpack-Jianghu.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-12T01:25:30+00:00"
-    },
-    {
-      "title": "The Artisan of Glimmith v20260930-P2P",
-      "url": "https://www.skidrowreloaded.com/the-artisan-of-glimmith-v20260930-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/03/The-Artisan-of-Glimmith.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-12T01:25:30+00:00"
     }
   ]
 }
