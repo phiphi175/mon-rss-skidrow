@@ -1,18 +1,25 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-18T14:05:40+00:00",
-  "last_success_at": "2026-12-18T14:01:09+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-18T14:10:46+00:00",
+  "last_success_at": "2026-12-18T14:10:46+00:00",
+  "status": "ok",
+  "source_type": "Page d'accueil HTML",
+  "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/?feed=rss2",
-    "HTML : 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Shin Megami Tensei V Vengeance v1.0.3a-Natsue",
+      "url": "https://www.skidrowreloaded.com/shin-megami-tensei-v-vengeance-v1-0-3a-natsue/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Shin-Megami-Tensei-V-Vengeance.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-18T14:10:46+00:00"
+    },
     {
       "title": "Battlefield 4 v20261210-P2P",
       "url": "https://www.skidrowreloaded.com/battlefield-4-v20261210-p2p/",
@@ -1442,14 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/ember-express-tenoke/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Ember-Express.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-12T11:50:41+00:00"
-    },
-    {
-      "title": "Pubes-TENOKE",
-      "url": "https://www.skidrowreloaded.com/pubes-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Pubes.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-12T11:50:41+00:00"
     }
