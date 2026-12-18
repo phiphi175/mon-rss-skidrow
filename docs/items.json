@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-18T21:20:45+00:00",
-  "last_success_at": "2026-12-18T21:20:45+00:00",
+  "checked_at": "2026-12-18T21:25:38+00:00",
+  "last_success_at": "2026-12-18T21:25:38+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "ACE COMBAT 8 WINGS OF THEVE-VOICES38",
+      "url": "https://www.skidrowreloaded.com/ace-combat-8-wings-of-theve-voices38/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/ACE-COMBAT-8-WINGS-OF-THEVE.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-18T21:25:38+00:00"
+    },
     {
       "title": "Hatsune Miku Project DIVA Mega Mix Plus-Natsue",
       "url": "https://www.skidrowreloaded.com/hatsune-miku-project-diva-mega-mix-plus-natsue/",
@@ -1443,14 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Quickdrive.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-12T13:25:37+00:00"
-    },
-    {
-      "title": "Wonderfall-RUNE",
-      "url": "https://www.skidrowreloaded.com/wonderfall-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Wonderfall.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-12T12:25:40+00:00"
     }
   ]
 }
