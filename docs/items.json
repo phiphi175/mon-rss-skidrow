@@ -1,18 +1,25 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-18T02:21:02+00:00",
-  "last_success_at": "2026-12-18T02:10:54+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-18T02:25:39+00:00",
+  "last_success_at": "2026-12-18T02:25:39+00:00",
+  "status": "ok",
+  "source_type": "Page d'accueil HTML",
+  "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/?feed=rss2",
-    "HTML non interrogé (robots.txt : HTTP 415)"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "FATAL FURY City of the Wolves v3.5.3-P2P",
+      "url": "https://www.skidrowreloaded.com/fatal-fury-city-of-the-wolves-v3-5-3-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/08/FATAL-FURY-City-of-the-Wolves-pc-free-download.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-18T02:25:39+00:00"
+    },
     {
       "title": "DragonSword Awakening v1.2.0-P2P",
       "url": "https://www.skidrowreloaded.com/dragonsword-awakening-v1-2-0-p2p/",
@@ -70,18 +77,18 @@
       "first_seen": "2026-12-18T01:05:37+00:00"
     },
     {
-      "title": "Forever Skies v1.3.2.46999-P2P",
-      "url": "https://www.skidrowreloaded.com/forever-skies-v1-3-2-46999-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/12/Forever-Skies.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-18T01:05:37+00:00"
-    },
-    {
       "title": "Vampires Bloodlord Rising v1.9.0.23490 Early Access",
       "url": "https://www.skidrowreloaded.com/vampires-bloodlord-rising-v1-9-0-23490-early-access/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/01/Vampires-Bloodlord-Rising.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-18T01:05:37+00:00"
+    },
+    {
+      "title": "Forever Skies v1.3.2.46999-P2P",
+      "url": "https://www.skidrowreloaded.com/forever-skies-v1-3-2-46999-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/12/Forever-Skies.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-18T01:05:37+00:00"
     },
@@ -1444,14 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Grand-Theft-Auto-VI.png",
       "image_checked_at": "",
       "first_seen": "2026-12-12T04:15:38+00:00"
-    },
-    {
-      "title": "Dragonkin The Banished v1.8.80-P2P",
-      "url": "https://www.skidrowreloaded.com/dragonkin-the-banished-v1-8-80-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Dragonkin-The-Banished.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-12T01:30:51+00:00"
     }
   ]
 }
