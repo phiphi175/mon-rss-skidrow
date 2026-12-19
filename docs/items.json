@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-19T01:15:48+00:00",
-  "last_success_at": "2026-12-19T01:15:48+00:00",
+  "checked_at": "2026-12-19T01:20:45+00:00",
+  "last_success_at": "2026-12-19T01:20:45+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,78 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Cooking Simulator v7.8.0-P2P",
+      "url": "https://www.skidrowreloaded.com/cooking-simulator-v7-8-0-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/06/Cooking-Simulator-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-19T01:20:45+00:00"
+    },
+    {
+      "title": "Graveyard Keeper 2 v1.014-P2P",
+      "url": "https://www.skidrowreloaded.com/graveyard-keeper-2-v1-014-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Graveyard-Keeper-2.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-19T01:20:45+00:00"
+    },
+    {
+      "title": "Warhammer 40000 Dawn of War IV v20261217-P2P",
+      "url": "https://www.skidrowreloaded.com/warhammer-40000-dawn-of-war-iv-v20261217-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Warhammer-40000-Dawn-of-War-IV.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-19T01:20:45+00:00"
+    },
+    {
+      "title": "Bo Path of the Teal Lotus v1.3.0-P2P",
+      "url": "https://www.skidrowreloaded.com/bo-path-of-the-teal-lotus-v1-3-0-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/07/Bo-Path-of-the-Teal-Lotus-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-19T01:20:45+00:00"
+    },
+    {
+      "title": "No Im not a Human v1.4.8-P2P",
+      "url": "https://www.skidrowreloaded.com/no-im-not-a-human-v1-4-8-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/09/No-Im-not-a-Human-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-19T01:20:45+00:00"
+    },
+    {
+      "title": "Silver Pines v20261217-P2P",
+      "url": "https://www.skidrowreloaded.com/silver-pines-v20261217-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Silver-Pines.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-19T01:20:45+00:00"
+    },
+    {
+      "title": "Forsaken Realms Vahrins Call v1.2.1-P2P",
+      "url": "https://www.skidrowreloaded.com/forsaken-realms-vahrins-call-v1-2-1-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Forsaken-Realms-Vahrins-Call.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-19T01:20:45+00:00"
+    },
+    {
+      "title": "Astral Ascent v2.8.0-P2P",
+      "url": "https://www.skidrowreloaded.com/astral-ascent-v2-8-0-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/11/Astral-Ascent-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-19T01:20:45+00:00"
+    },
+    {
+      "title": "Foundation v1.12.0.20-P2P",
+      "url": "https://www.skidrowreloaded.com/foundation-v1-12-0-20-p2p-2/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/01/Foundation-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-19T01:20:45+00:00"
+    },
     {
       "title": "ACE COMBAT 8 WINGS OF THEVE-VOICES38",
       "url": "https://www.skidrowreloaded.com/ace-combat-8-wings-of-theve-voices38/",
@@ -1379,78 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/12/Warhammer-40000-Rogue-Trader-download-pc-free.png",
       "image_checked_at": "",
       "first_seen": "2026-12-13T01:40:46+00:00"
-    },
-    {
-      "title": "Hela of Mice and Magic v1.3.0-P2P",
-      "url": "https://www.skidrowreloaded.com/hela-of-mice-and-magic-v1-3-0-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Hela-of-Mice-and-Magic.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-13T01:40:46+00:00"
-    },
-    {
-      "title": "Wrap House Simulator v1.15-P2P",
-      "url": "https://www.skidrowreloaded.com/wrap-house-simulator-v1-15-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/06/Wrap-House-Simulator-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-13T01:40:46+00:00"
-    },
-    {
-      "title": "A-Train 9 PRIME LINE-P2P",
-      "url": "https://www.skidrowreloaded.com/a-train-9-prime-line-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/A-Train-9-PRIME-LINE.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-12T18:10:39+00:00"
-    },
-    {
-      "title": "SNOWBALLZ-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/snowballz-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/SNOWBALLZ.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-12T18:10:39+00:00"
-    },
-    {
-      "title": "Carpet Daddy-P2P",
-      "url": "https://www.skidrowreloaded.com/carpet-daddy-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Carpet-Daddy.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-12T13:25:37+00:00"
-    },
-    {
-      "title": "PAPERWORKS Early Access",
-      "url": "https://www.skidrowreloaded.com/paperworks-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/PAPERWORKS.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-12T13:25:37+00:00"
-    },
-    {
-      "title": "Meltdown Crew-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/meltdown-crew-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Meltdown-Crew.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-12T13:25:37+00:00"
-    },
-    {
-      "title": "Not My Dad-P2P",
-      "url": "https://www.skidrowreloaded.com/not-my-dad-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Not-My-Dad.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-12T13:25:37+00:00"
-    },
-    {
-      "title": "Quickdrive-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/quickdrive-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Quickdrive.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-12T13:25:37+00:00"
     }
   ]
 }
