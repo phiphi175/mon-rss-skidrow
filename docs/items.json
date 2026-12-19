@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-19T03:10:44+00:00",
-  "last_success_at": "2026-12-19T03:10:44+00:00",
+  "checked_at": "2026-12-19T03:15:45+00:00",
+  "last_success_at": "2026-12-19T03:15:45+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,22 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "iRacing Studios NASCAR 26 Gold Edition-RUNE",
+      "url": "https://www.skidrowreloaded.com/iracing-studios-nascar-26-gold-edition-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/NASCAR-26.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-19T03:15:45+00:00"
+    },
+    {
+      "title": "Broken Arrow War on Air-RUNE",
+      "url": "https://www.skidrowreloaded.com/broken-arrow-war-on-air-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/06/Broken-Arrow-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-19T03:15:45+00:00"
+    },
     {
       "title": "Transport Fever 3 v40464-P2P",
       "url": "https://www.skidrowreloaded.com/transport-fever-3-v40464-p2p/",
@@ -1433,22 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/bioshock-2-legacy-edition-v20261211-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/BioShock-2-Legacy-Edition.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-13T01:40:46+00:00"
-    },
-    {
-      "title": "BioShock Legacy Edition v20261211-P2P",
-      "url": "https://www.skidrowreloaded.com/bioshock-legacy-edition-v20261211-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/BioShock-Legacy-Edition.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-13T01:40:46+00:00"
-    },
-    {
-      "title": "Roots of Pacha v1.3.2-P2P",
-      "url": "https://www.skidrowreloaded.com/roots-of-pacha-v1-3-2-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/04/Roots-of-Pacha-pc-free-download.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-13T01:40:46+00:00"
     }

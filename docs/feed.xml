@@ -5,9 +5,23 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Sat, 19 Dec 2026 03:10:44 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 03:15:45 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>iRacing Studios NASCAR 26 Gold Edition-RUNE</title>
+      <link>https://www.skidrowreloaded.com/iracing-studios-nascar-26-gold-edition-rune/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/iracing-studios-nascar-26-gold-edition-rune/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/NASCAR-26.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/NASCAR-26.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Broken Arrow War on Air-RUNE</title>
+      <link>https://www.skidrowreloaded.com/broken-arrow-war-on-air-rune/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/broken-arrow-war-on-air-rune/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2025/06/Broken-Arrow-pc-free-download.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2025/06/Broken-Arrow-pc-free-download.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Transport Fever 3 v40464-P2P</title>
       <link>https://www.skidrowreloaded.com/transport-fever-3-v40464-p2p/</link>
@@ -1253,20 +1267,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/bioshock-2-legacy-edition-v20261211-p2p/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/BioShock-2-Legacy-Edition.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/BioShock-2-Legacy-Edition.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>BioShock Legacy Edition v20261211-P2P</title>
-      <link>https://www.skidrowreloaded.com/bioshock-legacy-edition-v20261211-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/bioshock-legacy-edition-v20261211-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/BioShock-Legacy-Edition.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/BioShock-Legacy-Edition.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Roots of Pacha v1.3.2-P2P</title>
-      <link>https://www.skidrowreloaded.com/roots-of-pacha-v1-3-2-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/roots-of-pacha-v1-3-2-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2023/04/Roots-of-Pacha-pc-free-download.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2023/04/Roots-of-Pacha-pc-free-download.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
