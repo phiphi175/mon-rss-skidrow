@@ -1,17 +1,33 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-19T09:35:53+00:00",
-  "last_success_at": "2026-12-19T09:35:53+00:00",
+  "checked_at": "2026-12-19T09:40:45+00:00",
+  "last_success_at": "2026-12-19T09:40:45+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: HTTPSConnectionPool(host='www.skidrowreloaded.com', port=443): Read timed out. (read timeout=16)"
   ],
   "items": [
+    {
+      "title": "Hardpack Rally Early Access",
+      "url": "https://www.skidrowreloaded.com/hardpack-rally-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Hardpack-Rally.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-19T09:40:45+00:00"
+    },
+    {
+      "title": "Deforest a Planet-P2P",
+      "url": "https://www.skidrowreloaded.com/deforest-a-planet-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Deforest-a-Planet.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-19T09:40:45+00:00"
+    },
     {
       "title": "Hakoniwa Base Ball-TENOKE",
       "url": "https://www.skidrowreloaded.com/hakoniwa-base-ball-tenoke/",
@@ -1435,22 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/GEARSMITH.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-13T11:15:41+00:00"
-    },
-    {
-      "title": "KOMMUNALKA-P2P",
-      "url": "https://www.skidrowreloaded.com/kommunalka-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/KOMMUNALKA.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-13T11:15:41+00:00"
-    },
-    {
-      "title": "Riders Republic v1.34.0-P2P",
-      "url": "https://www.skidrowreloaded.com/riders-republic-v1-34-0-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/02/Riders-Republic-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-13T10:05:38+00:00"
     }
   ]
 }

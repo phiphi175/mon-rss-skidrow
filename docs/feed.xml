@@ -5,9 +5,23 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Sat, 19 Dec 2026 09:35:53 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 09:40:45 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hardpack Rally Early Access</title>
+      <link>https://www.skidrowreloaded.com/hardpack-rally-early-access/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/hardpack-rally-early-access/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Hardpack-Rally.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Hardpack-Rally.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Deforest a Planet-P2P</title>
+      <link>https://www.skidrowreloaded.com/deforest-a-planet-p2p/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/deforest-a-planet-p2p/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Deforest-a-Planet.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Deforest-a-Planet.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Hakoniwa Base Ball-TENOKE</title>
       <link>https://www.skidrowreloaded.com/hakoniwa-base-ball-tenoke/</link>
@@ -1253,20 +1267,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/gearsmith-p2p/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/GEARSMITH.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/GEARSMITH.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>KOMMUNALKA-P2P</title>
-      <link>https://www.skidrowreloaded.com/kommunalka-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/kommunalka-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/KOMMUNALKA.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/KOMMUNALKA.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Riders Republic v1.34.0-P2P</title>
-      <link>https://www.skidrowreloaded.com/riders-republic-v1-34-0-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/riders-republic-v1-34-0-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2025/02/Riders-Republic-pc-free-download.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2025/02/Riders-Republic-pc-free-download.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
