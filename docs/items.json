@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-20T01:25:34+00:00",
-  "last_success_at": "2026-12-20T01:25:34+00:00",
+  "checked_at": "2026-12-20T01:30:59+00:00",
+  "last_success_at": "2026-12-20T01:30:59+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Caribbean Legend v2.0.2-P2P",
+      "url": "https://www.skidrowreloaded.com/caribbean-legend-v2-0-2-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/02/Caribbean-Legend-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-20T01:30:59+00:00"
+    },
     {
       "title": "Mycopunk v2.0.7-P2P",
       "url": "https://www.skidrowreloaded.com/mycopunk-v2-0-7-p2p/",
@@ -1441,14 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/alchemy-factory-v1-1-5035-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Alchemy-Factory.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-14T00:45:45+00:00"
-    },
-    {
-      "title": "Decktamer v1.11.8-P2P",
-      "url": "https://www.skidrowreloaded.com/decktamer-v1-11-8-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/10/Decktamer-pc-free-download.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-14T00:45:45+00:00"
     }
