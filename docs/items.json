@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-20T00:50:53+00:00",
-  "last_success_at": "2026-12-20T00:50:53+00:00",
+  "checked_at": "2026-12-20T00:55:39+00:00",
+  "last_success_at": "2026-12-20T00:55:39+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,78 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "ContractVille v1.9.5-P2P",
+      "url": "https://www.skidrowreloaded.com/contractville-v1-9-5-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/05/ContractVille-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-20T00:55:39+00:00"
+    },
+    {
+      "title": "GRIME Definitive Edition v1.3.5-P2P",
+      "url": "https://www.skidrowreloaded.com/grime-definitive-edition-v1-3-5-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/09/GRIME-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-20T00:55:39+00:00"
+    },
+    {
+      "title": "Yet Another Zombie Survivors v1.0.2-P2P",
+      "url": "https://www.skidrowreloaded.com/yet-another-zombie-survivors-v1-0-2-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/04/Yet-Another-Zombie-Survivors-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-20T00:55:39+00:00"
+    },
+    {
+      "title": "Star Trek Outposts Unknown v2.0.1-P2P",
+      "url": "https://www.skidrowreloaded.com/star-trek-outposts-unknown-v2-0-1-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Star-Trek-Outposts-Unknown.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-20T00:55:39+00:00"
+    },
+    {
+      "title": "Solarpunk v1.4.2.308919-P2P",
+      "url": "https://www.skidrowreloaded.com/solarpunk-v1-4-2-308919-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/06/Solarpunk.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-20T00:55:39+00:00"
+    },
+    {
+      "title": "The Coin Game v1.0.12-P2P",
+      "url": "https://www.skidrowreloaded.com/the-coin-game-v1-0-12-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/03/The-Coin-Game.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-20T00:55:39+00:00"
+    },
+    {
+      "title": "I Am Your Beast v2026.47.B-P2P",
+      "url": "https://www.skidrowreloaded.com/i-am-your-beast-v2026-47-b-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/09/I-Am-Your-Beast-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-20T00:55:39+00:00"
+    },
+    {
+      "title": "Puni the Florist v2.0-P2P",
+      "url": "https://www.skidrowreloaded.com/puni-the-florist-v2-0-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/06/Puni-the-Florist.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-20T00:55:39+00:00"
+    },
+    {
+      "title": "Meltopia v20261219-P2P",
+      "url": "https://www.skidrowreloaded.com/meltopia-v20261219-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/05/Meltopia.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-20T00:55:39+00:00"
+    },
     {
       "title": "Grand Theft Auto VI Recomp Americas Launcher v3.5.0-P2P",
       "url": "https://www.skidrowreloaded.com/grand-theft-auto-vi-recomp-americas-launcher-v3-5-0-p2p/",
@@ -1379,78 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/06/Squeakross-Home-Squeak-Home.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-14T00:45:45+00:00"
-    },
-    {
-      "title": "Parcel Simulator v20261209-P2P",
-      "url": "https://www.skidrowreloaded.com/parcel-simulator-v20261209-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/06/Parcel-Simulator-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-14T00:45:45+00:00"
-    },
-    {
-      "title": "FPV Military Kamikaze Drone Simulator Early Access",
-      "url": "https://www.skidrowreloaded.com/fpv-military-kamikaze-drone-simulator-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/FPV-Military-Kamikaze-Drone-Simulator.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-13T18:01:05+00:00"
-    },
-    {
-      "title": "Dumpster Diving Simulator-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/dumpster-diving-simulator-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Dumpster-Diving-Simulator.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-13T18:01:05+00:00"
-    },
-    {
-      "title": "Dear Passengers Airline Chaos-P2P",
-      "url": "https://www.skidrowreloaded.com/dear-passengers-airline-chaos-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Dear-Passengers-Airline-Chaos.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-13T11:15:41+00:00"
-    },
-    {
-      "title": "Market Manager Simulator Early Access",
-      "url": "https://www.skidrowreloaded.com/market-manager-simulator-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Market-Manager-Simulator.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-13T11:15:41+00:00"
-    },
-    {
-      "title": "International Football Manager 27-P2P",
-      "url": "https://www.skidrowreloaded.com/international-football-manager-27-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/International-Football-Manager-27.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-13T11:15:41+00:00"
-    },
-    {
-      "title": "Flightline Airline Sim Early Access",
-      "url": "https://www.skidrowreloaded.com/flightline-airline-sim-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Flightline-Airline-Sim.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-13T11:15:41+00:00"
-    },
-    {
-      "title": "Dune Mechanic Survive The Steampunk Era Early Access",
-      "url": "https://www.skidrowreloaded.com/dune-mechanic-survive-the-steampunk-era-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Dune-Mechanic-Survive-The-Steampunk-Era.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-13T11:15:41+00:00"
-    },
-    {
-      "title": "Torii Beyond The Gates Early Access",
-      "url": "https://www.skidrowreloaded.com/torii-beyond-the-gates-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Torii-Beyond-The-Gates.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-13T11:15:41+00:00"
     }
   ]
 }
