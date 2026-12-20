@@ -1,18 +1,33 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-20T13:50:44+00:00",
-  "last_success_at": "2026-12-20T13:40:48+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-20T13:55:39+00:00",
+  "last_success_at": "2026-12-20T13:55:39+00:00",
+  "status": "ok",
+  "source_type": "Page d'accueil HTML",
+  "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/?feed=rss2",
-    "HTML : 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: HTTPSConnectionPool(host='www.skidrowreloaded.com', port=443): Read timed out. (read timeout=16)"
   ],
   "items": [
+    {
+      "title": "NEOVERSE 2 Companion Star Early Access",
+      "url": "https://www.skidrowreloaded.com/neoverse-2-companion-star-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/NEOVERSE-2-Companion-Star.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-20T13:55:39+00:00"
+    },
+    {
+      "title": "Welcome to Doll Town Madame Bobines Treasure-TENOKE",
+      "url": "https://www.skidrowreloaded.com/welcome-to-doll-town-madame-bobines-treasure-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/02/Welcome-to-Doll-Town-pc.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-20T13:55:39+00:00"
+    },
     {
       "title": "Galaxy Unwritten-TENOKE",
       "url": "https://www.skidrowreloaded.com/galaxy-unwritten-tenoke/",
@@ -1436,22 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/ICARUS.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-14T02:50:39+00:00"
-    },
-    {
-      "title": "POSTAL 2 v5100-P2P",
-      "url": "https://www.skidrowreloaded.com/postal-2-v5100-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/POSTAL-2.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-14T00:55:30+00:00"
-    },
-    {
-      "title": "Fire Emblem Engage-P2P",
-      "url": "https://www.skidrowreloaded.com/fire-emblem-engage-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Fire-Emblem-Engage.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-14T00:55:30+00:00"
     }
   ]
 }
