@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-20T01:35:38+00:00",
-  "last_success_at": "2026-12-20T01:35:38+00:00",
+  "checked_at": "2026-12-20T01:40:47+00:00",
+  "last_success_at": "2026-12-20T01:40:47+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "The Long Dark v2.61-P2P",
+      "url": "https://www.skidrowreloaded.com/the-long-dark-v2-61-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/The-Long-Dark.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-20T01:40:47+00:00"
+    },
     {
       "title": "Caribbean Legend v2.0.2-P2P",
       "url": "https://www.skidrowreloaded.com/caribbean-legend-v2-0-2-p2p/",
@@ -1441,14 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/heart-of-the-machine-v2-009-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Heart-of-the-Machine.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-14T00:45:45+00:00"
-    },
-    {
-      "title": "Alchemy Factory v1.1.5035-P2P",
-      "url": "https://www.skidrowreloaded.com/alchemy-factory-v1-1-5035-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Alchemy-Factory.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-14T00:45:45+00:00"
     }
