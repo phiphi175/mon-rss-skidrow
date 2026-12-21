@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-21T04:25:35+00:00",
-  "last_success_at": "2026-12-21T04:25:35+00:00",
+  "checked_at": "2026-12-21T04:31:00+00:00",
+  "last_success_at": "2026-12-21T04:31:00+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Diablo II Resurrected Infernal Edition v3.4.95032-P2P",
+      "url": "https://www.skidrowreloaded.com/diablo-ii-resurrected-infernal-edition-v3-4-95032-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/02/Diablo-II-Resurrected-Infernal-Edition.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-21T04:31:00+00:00"
+    },
     {
       "title": "BEYBLADE X EVOBATTLE Super Ultimate Edition-RUNE",
       "url": "https://www.skidrowreloaded.com/beyblade-x-evobattle-super-ultimate-edition-rune/",
@@ -1441,14 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/tank-mechanic-simulator-matilda-mk-ii-rune/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Tank-Mechanic-Simulator-Matilda.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-14T12:20:42+00:00"
-    },
-    {
-      "title": "DIEATHLON-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/dieathlon-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/DIEATHLON.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-14T12:20:42+00:00"
     }
