@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-21T13:50:55+00:00",
-  "last_success_at": "2026-12-21T13:50:55+00:00",
+  "checked_at": "2026-12-21T13:55:41+00:00",
+  "last_success_at": "2026-12-21T13:55:41+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,46 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Slavlands Tribes at War Early Access",
+      "url": "https://www.skidrowreloaded.com/slavlands-tribes-at-war-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Slavlands-Tribes-at-War.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-21T13:55:41+00:00"
+    },
+    {
+      "title": "Train Station Staff Simulator-P2P",
+      "url": "https://www.skidrowreloaded.com/train-station-staff-simulator-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Train-Station-Staff-Simulator.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-21T13:55:41+00:00"
+    },
+    {
+      "title": "Netherwyn Early Access",
+      "url": "https://www.skidrowreloaded.com/netherwyn-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Netherwyn.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-21T13:55:41+00:00"
+    },
+    {
+      "title": "Drunken Hog Early Access",
+      "url": "https://www.skidrowreloaded.com/drunken-hog-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Drunken-Hog.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-21T13:55:41+00:00"
+    },
+    {
+      "title": "HAIGLA-P2P",
+      "url": "https://www.skidrowreloaded.com/haigla-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/HAIGLA.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-21T13:55:41+00:00"
+    },
     {
       "title": "The Thing That Happened v1.04-P2P",
       "url": "https://www.skidrowreloaded.com/the-thing-that-happened-v1-04-p2p/",
@@ -1411,46 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Probably-Stolen-Cyberpunk-Shopkeeper-Sim.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-15T00:40:38+00:00"
-    },
-    {
-      "title": "Another Eden Begins v1.1.5-P2P",
-      "url": "https://www.skidrowreloaded.com/another-eden-begins-v1-1-5-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Another-Eden-Begins.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-15T00:40:38+00:00"
-    },
-    {
-      "title": "Foundation v1.12.0.20-P2P",
-      "url": "https://www.skidrowreloaded.com/foundation-v1-12-0-20-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/01/Foundation-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-15T00:40:38+00:00"
-    },
-    {
-      "title": "Grand Theft Auto VI Recomp Americas Launcher v3.3.0-P2P",
-      "url": "https://www.skidrowreloaded.com/grand-theft-auto-vi-recomp-americas-launcher-v3-3-0-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Grand-Theft-Auto-VI.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-14T22:05:35+00:00"
-    },
-    {
-      "title": "Frostpunk 2 The Surge-RUNE",
-      "url": "https://www.skidrowreloaded.com/frostpunk-2-the-surge-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Frostpunk-2-The-Surge.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-14T18:05:34+00:00"
-    },
-    {
-      "title": "Punch Upon a Time-P2P",
-      "url": "https://www.skidrowreloaded.com/punch-upon-a-time-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Punch-Upon-a-Time.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-14T14:01:12+00:00"
     }
   ]
 }
