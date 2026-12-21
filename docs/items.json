@@ -1,18 +1,25 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-21T05:46:02+00:00",
-  "last_success_at": "2026-12-21T05:35:34+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-21T05:50:44+00:00",
+  "last_success_at": "2026-12-21T05:50:44+00:00",
+  "status": "ok",
+  "source_type": "Page d'accueil HTML",
+  "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/?feed=rss2",
-    "HTML non interrogé (robots.txt : HTTP 415)"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Car Dealer Simulator v20261220-P2P",
+      "url": "https://www.skidrowreloaded.com/car-dealer-simulator-v20261220-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/05/Car-Dealer-Simulator-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-21T05:50:44+00:00"
+    },
     {
       "title": "Diablo II Resurrected Infernal Edition v3.4.95032-P2P",
       "url": "https://www.skidrowreloaded.com/diablo-ii-resurrected-infernal-edition-v3-4-95032-p2p/",
@@ -1444,14 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Persona-4-Arena-Ultimax.png",
       "image_checked_at": "",
       "first_seen": "2026-12-14T13:10:41+00:00"
-    },
-    {
-      "title": "Tank Mechanic Simulator Matilda Mk II-RUNE",
-      "url": "https://www.skidrowreloaded.com/tank-mechanic-simulator-matilda-mk-ii-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Tank-Mechanic-Simulator-Matilda.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-14T12:20:42+00:00"
     }
   ]
 }

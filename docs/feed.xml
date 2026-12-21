@@ -5,9 +5,16 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Mon, 21 Dec 2026 05:46:02 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:50:44 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Car Dealer Simulator v20261220-P2P</title>
+      <link>https://www.skidrowreloaded.com/car-dealer-simulator-v20261220-p2p/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/car-dealer-simulator-v20261220-p2p/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2025/05/Car-Dealer-Simulator-pc-free-download.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2025/05/Car-Dealer-Simulator-pc-free-download.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Diablo II Resurrected Infernal Edition v3.4.95032-P2P</title>
       <link>https://www.skidrowreloaded.com/diablo-ii-resurrected-infernal-edition-v3-4-95032-p2p/</link>
@@ -1260,13 +1267,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/persona-4-arena-ultimax-natsue/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Persona-4-Arena-Ultimax.png" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Persona-4-Arena-Ultimax.png" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Tank Mechanic Simulator Matilda Mk II-RUNE</title>
-      <link>https://www.skidrowreloaded.com/tank-mechanic-simulator-matilda-mk-ii-rune/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/tank-mechanic-simulator-matilda-mk-ii-rune/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Tank-Mechanic-Simulator-Matilda.png" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Tank-Mechanic-Simulator-Matilda.png" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
