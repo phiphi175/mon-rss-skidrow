@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-21T01:35:37+00:00",
-  "last_success_at": "2026-12-21T01:35:37+00:00",
+  "checked_at": "2026-12-21T01:40:50+00:00",
+  "last_success_at": "2026-12-21T01:40:50+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,78 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "BEYBLADE X EVOBATTLE Super Ultimate Edition-RUNE",
+      "url": "https://www.skidrowreloaded.com/beyblade-x-evobattle-super-ultimate-edition-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/11/BEYBLADE-X-EVOBATTLE.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-21T01:40:50+00:00"
+    },
+    {
+      "title": "Boxing Tycoon-TENOKE",
+      "url": "https://www.skidrowreloaded.com/boxing-tycoon-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Boxing-Tycoon.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-21T01:40:50+00:00"
+    },
+    {
+      "title": "International Football Manager 27-TENOKE",
+      "url": "https://www.skidrowreloaded.com/international-football-manager-27-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/International-Football-Manager-27.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-21T01:40:50+00:00"
+    },
+    {
+      "title": "Kiosco Simulator-TENOKE",
+      "url": "https://www.skidrowreloaded.com/kiosco-simulator-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Kiosco-Simulator.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-21T01:40:50+00:00"
+    },
+    {
+      "title": "The Story of Mikagoyama-TENOKE",
+      "url": "https://www.skidrowreloaded.com/the-story-of-mikagoyama-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/The-Story-of-Mikagoyama.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-21T01:40:50+00:00"
+    },
+    {
+      "title": "Nioh 3 v3.00.02-P2P",
+      "url": "https://www.skidrowreloaded.com/nioh-3-v3-00-02-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Nioh-3.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-21T01:40:50+00:00"
+    },
+    {
+      "title": "Gear Club Unlimited 3 v1.3-P2P",
+      "url": "https://www.skidrowreloaded.com/gear-club-unlimited-3-v1-3-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Gear-Club-Unlimited-3.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-21T01:40:50+00:00"
+    },
+    {
+      "title": "Tour de France 2026 v1.9.5.1519-P2P",
+      "url": "https://www.skidrowreloaded.com/tour-de-france-2026-v1-9-5-1519-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/06/Tour-de-France-2026.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-21T01:40:50+00:00"
+    },
+    {
+      "title": "Scrap Mechanic v1.1.0-P2P",
+      "url": "https://www.skidrowreloaded.com/scrap-mechanic-v1-1-0-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Scrap-Mechanic.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-21T01:40:50+00:00"
+    },
     {
       "title": "NEOVERSE 2 Companion Star Early Access",
       "url": "https://www.skidrowreloaded.com/neoverse-2-companion-star-early-access/",
@@ -1379,78 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/DIEATHLON.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-14T12:20:42+00:00"
-    },
-    {
-      "title": "GUILTY GEAR STRIVE Ragna the Bloodedge-TENOKE",
-      "url": "https://www.skidrowreloaded.com/guilty-gear-strive-ragna-the-bloodedge-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/01/GUILTY-GEAR-STRIVE-pc-free-download.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-14T05:50:41+00:00"
-    },
-    {
-      "title": "Juufuutei Radens Guide for Pixel Museum-TENOKE",
-      "url": "https://www.skidrowreloaded.com/juufuutei-radens-guide-for-pixel-museum-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/06/Juufuutei-Radens-Guide-for-Pixel-Museum-pc-free-download-1.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-14T05:40:40+00:00"
-    },
-    {
-      "title": "Dawnsbury Days-TENOKE",
-      "url": "https://www.skidrowreloaded.com/dawnsbury-days-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/04/Dawnsbury-Days-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-14T05:40:40+00:00"
-    },
-    {
-      "title": "Craft The World Primal Craft-TENOKE",
-      "url": "https://www.skidrowreloaded.com/craft-the-world-primal-craft-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/12/Craft-The-World-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-14T05:30:53+00:00"
-    },
-    {
-      "title": "Hubert v1.0.4.0-RUNE",
-      "url": "https://www.skidrowreloaded.com/hubert-v1-0-4-0-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Hubert.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-14T03:01:07+00:00"
-    },
-    {
-      "title": "Quarantine Zone The Last Check v2.1.6.2804-RUNE",
-      "url": "https://www.skidrowreloaded.com/quarantine-zone-the-last-check-v2-1-6-2804-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Quarantine-Zone-The-Last-Check.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-14T03:01:07+00:00"
-    },
-    {
-      "title": "Baldurs Gate 3 v4.1.1.7854485-P2P",
-      "url": "https://www.skidrowreloaded.com/baldurs-gate-3-v4-1-1-7854485-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/04/Baldurs-Gate-3-pc-free-download.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-14T03:01:07+00:00"
-    },
-    {
-      "title": "Assetto Corsa EVO v0.10.1 Early Access",
-      "url": "https://www.skidrowreloaded.com/assetto-corsa-evo-v0-10-1-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Assetto-Corsa-EVO.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-14T03:01:07+00:00"
-    },
-    {
-      "title": "ICARUS v3.1.0.161510-P2P",
-      "url": "https://www.skidrowreloaded.com/icarus-v3-1-0-161510-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/ICARUS.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-14T02:50:39+00:00"
     }
   ]
 }
