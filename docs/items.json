@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-22T02:05:40+00:00",
-  "last_success_at": "2026-12-22T02:05:40+00:00",
+  "checked_at": "2026-12-22T02:10:52+00:00",
+  "last_success_at": "2026-12-22T02:10:52+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,22 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "ICARUS v3.1.1.161784-P2P",
+      "url": "https://www.skidrowreloaded.com/icarus-v3-1-1-161784-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/ICARUS.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-22T02:10:52+00:00"
+    },
+    {
+      "title": "Ship Graveyard Simulator 2 v13911-P2P",
+      "url": "https://www.skidrowreloaded.com/ship-graveyard-simulator-2-v13911-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/12/Ship-Graveyard-Simulator-2-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-22T02:10:52+00:00"
+    },
     {
       "title": "Palworld v1.1.1.106792-P2P",
       "url": "https://www.skidrowreloaded.com/palworld-v1-1-1-106792-p2p/",
@@ -1433,22 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/ea-sports-college-football-27-v1-0-141-55564-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/EA-SPORTS-College-Football-27.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-15T00:45:44+00:00"
-    },
-    {
-      "title": "R-Type Tactics I and II Cosmos v1.0.7-P2P",
-      "url": "https://www.skidrowreloaded.com/r-type-tactics-i-and-ii-cosmos-v1-0-7-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/06/R-Type-Tactics-I-and-II-Cosmos.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-15T00:45:44+00:00"
-    },
-    {
-      "title": "Used Cars Simulator v20261014-P2P",
-      "url": "https://www.skidrowreloaded.com/used-cars-simulator-v20261014-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/04/Used-Cars-Simulator-pc-free-download.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-15T00:45:44+00:00"
     }
