@@ -5,9 +5,16 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:10:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:15:50 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Age of Water-RUNE</title>
+      <link>https://www.skidrowreloaded.com/age-of-water-rune/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/age-of-water-rune/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Age-of-Water.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Age-of-Water.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Car Mechanic Simulator 2021 Cabrio-RUNE</title>
       <link>https://www.skidrowreloaded.com/car-mechanic-simulator-2021-cabrio-rune/</link>
@@ -1260,13 +1267,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/disney-pixar-toy-story-retro-roundup-v1-03-rune/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Disney-Pixar-Toy-Story-Retro-Roundup.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Disney-Pixar-Toy-Story-Retro-Roundup.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>DROPNAUTS-GoldBerg</title>
-      <link>https://www.skidrowreloaded.com/dropnauts-goldberg/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/dropnauts-goldberg/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/DROPNAUTS.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/DROPNAUTS.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
