@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-22T15:10:50+00:00",
-  "last_success_at": "2026-12-22T15:10:50+00:00",
+  "checked_at": "2026-12-22T15:15:56+00:00",
+  "last_success_at": "2026-12-22T15:15:56+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Pathologic 3 v64163-RUNE",
+      "url": "https://www.skidrowreloaded.com/pathologic-3-v64163-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/01/Pathologic-3-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-22T15:15:56+00:00"
+    },
     {
       "title": "Fearwoods Early Access",
       "url": "https://www.skidrowreloaded.com/fearwoods-early-access/",
@@ -1443,14 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Riders-Republic.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-15T12:01:11+00:00"
-    },
-    {
-      "title": "Yooka Laylee & the Impossible Lair Definitive Edition-RUNE",
-      "url": "https://www.skidrowreloaded.com/yooka-laylee-and-the-impossible-lair-definitive-edition-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Yooka-Laylee-and-the-Impossible-Lair.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-15T11:45:41+00:00"
     }
   ]
 }
