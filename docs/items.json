@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-22T00:40:46+00:00",
-  "last_success_at": "2026-12-22T00:40:46+00:00",
+  "checked_at": "2026-12-22T00:45:49+00:00",
+  "last_success_at": "2026-12-22T00:45:49+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,78 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Palworld v1.1.1.106792-P2P",
+      "url": "https://www.skidrowreloaded.com/palworld-v1-1-1-106792-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/01/Palworld-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-22T00:45:49+00:00"
+    },
+    {
+      "title": "inZOI v0.12.3 Early Access",
+      "url": "https://www.skidrowreloaded.com/inzoi-v0-12-3-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/03/inZOI-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-22T00:45:49+00:00"
+    },
+    {
+      "title": "Olympius v1.0.20f1-P2P",
+      "url": "https://www.skidrowreloaded.com/olympius-v1-0-20f1-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Olympius.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-22T00:45:49+00:00"
+    },
+    {
+      "title": "Quarantine Zone The Last Check v2.1.3064-P2P",
+      "url": "https://www.skidrowreloaded.com/quarantine-zone-the-last-check-v2-1-3064-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/01/Quarantine-Zone-The-Last-Check-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-22T00:45:49+00:00"
+    },
+    {
+      "title": "Warhammer 40000 Rogue Trader v1.7.2.2442-P2P",
+      "url": "https://www.skidrowreloaded.com/warhammer-40000-rogue-trader-v1-7-2-2442-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/12/Warhammer-40000-Rogue-Trader-download-pc-free.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-22T00:45:49+00:00"
+    },
+    {
+      "title": "Dune Awakening v1.6.05.1.2207598-P2P",
+      "url": "https://www.skidrowreloaded.com/dune-awakening-v1-6-05-1-2207598-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Dune-Awakening-pc.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-22T00:45:49+00:00"
+    },
+    {
+      "title": "Quasimorph v1.1.624s-P2P",
+      "url": "https://www.skidrowreloaded.com/quasimorph-v1-1-624s-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Quasimorph.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-22T00:45:49+00:00"
+    },
+    {
+      "title": "Occupy Mars The Game v1.2.16-P2P",
+      "url": "https://www.skidrowreloaded.com/occupy-mars-the-game-v1-2-16-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/01/Occupy-Mars-The-Game.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-22T00:45:49+00:00"
+    },
+    {
+      "title": "Serious Sam Shatterverse v1.0.5-P2P",
+      "url": "https://www.skidrowreloaded.com/serious-sam-shatterverse-v1-0-5-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/08/Serious-Sam-Shatterverse.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-22T00:45:49+00:00"
+    },
     {
       "title": "Mightmancer-P2P",
       "url": "https://www.skidrowreloaded.com/mightmancer-p2p/",
@@ -1379,78 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/04/Used-Cars-Simulator-pc-free-download.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-15T00:45:44+00:00"
-    },
-    {
-      "title": "Deer and Boy v1.2.07-P2P",
-      "url": "https://www.skidrowreloaded.com/deer-and-boy-v1-2-07-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/06/Deer-and-Boy.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-15T00:45:44+00:00"
-    },
-    {
-      "title": "Denshattack v1.4.1.1g-P2P",
-      "url": "https://www.skidrowreloaded.com/denshattack-v1-4-1-1g-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Denshattack.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-15T00:45:44+00:00"
-    },
-    {
-      "title": "Light Up The Town v1.2.0-P2P",
-      "url": "https://www.skidrowreloaded.com/light-up-the-town-v1-2-0-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/12/Light-Up-The-Town-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-15T00:45:44+00:00"
-    },
-    {
-      "title": "Besiege v1.91-P2P",
-      "url": "https://www.skidrowreloaded.com/besiege-v1-91-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2022/05/Besiege-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-15T00:40:38+00:00"
-    },
-    {
-      "title": "Lightyear Frontier v1.0.2642-P2P",
-      "url": "https://www.skidrowreloaded.com/lightyear-frontier-v1-0-2642-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Lightyear-Frontier.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-15T00:40:38+00:00"
-    },
-    {
-      "title": "Queens Domain v1.01.08-P2P",
-      "url": "https://www.skidrowreloaded.com/queens-domain-v1-01-08-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Queens-Domain.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-15T00:40:38+00:00"
-    },
-    {
-      "title": "Tales and Tactics v2.2.1-P2P",
-      "url": "https://www.skidrowreloaded.com/tales-and-tactics-v2-2-1-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/08/Tales-and-Tactics-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-15T00:40:38+00:00"
-    },
-    {
-      "title": "The Last Gas Station v1.3.4.238-P2P",
-      "url": "https://www.skidrowreloaded.com/the-last-gas-station-v1-3-4-238-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/04/The-Last-Gas-Station.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-15T00:40:38+00:00"
-    },
-    {
-      "title": "Fell And Sell v1.10.1-P2P",
-      "url": "https://www.skidrowreloaded.com/fell-and-sell-v1-10-1-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/08/Fell-and-Sell.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-15T00:40:38+00:00"
     }
   ]
 }
