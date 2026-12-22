@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-22T16:10:51+00:00",
-  "last_success_at": "2026-12-22T16:10:51+00:00",
+  "checked_at": "2026-12-22T16:15:52+00:00",
+  "last_success_at": "2026-12-22T16:15:52+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "FortressCraft Phoenix Early Access",
+      "url": "https://www.skidrowreloaded.com/fortresscraft-phoenix-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/FortressCraft-Phoenix.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-22T16:15:52+00:00"
+    },
     {
       "title": "Pathologic 3 v64163-RUNE",
       "url": "https://www.skidrowreloaded.com/pathologic-3-v64163-rune/",
@@ -1443,14 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Palworld.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-15T12:10:38+00:00"
-    },
-    {
-      "title": "Riders Republic-RUNE",
-      "url": "https://www.skidrowreloaded.com/riders-republic-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Riders-Republic.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-15T12:01:11+00:00"
     }
   ]
 }
