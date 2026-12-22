@@ -1,18 +1,89 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-22T11:05:55+00:00",
-  "last_success_at": "2026-12-22T11:01:17+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-22T11:10:50+00:00",
+  "last_success_at": "2026-12-22T11:10:50+00:00",
+  "status": "ok",
+  "source_type": "Page d'accueil HTML",
+  "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/?feed=rss2",
-    "HTML : 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Car Mechanic Simulator 2021 Cabrio-RUNE",
+      "url": "https://www.skidrowreloaded.com/car-mechanic-simulator-2021-cabrio-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/03/Car-Mechanic-Simulator-2021-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-22T11:10:50+00:00"
+    },
+    {
+      "title": "Avatar Legends The Fighting Game Tagah-RUNE",
+      "url": "https://www.skidrowreloaded.com/avatar-legends-the-fighting-game-tagah-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2018/06/logoo.png",
+      "image_checked_at": "2026-12-22T11:10:50+00:00",
+      "first_seen": "2026-12-22T11:10:50+00:00"
+    },
+    {
+      "title": "Oomis Nook-TENOKE",
+      "url": "https://www.skidrowreloaded.com/oomis-nook-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Oomis-Nook.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-22T11:10:50+00:00"
+    },
+    {
+      "title": "Cash And Stash A Vaultkeeper Story-TENOKE",
+      "url": "https://www.skidrowreloaded.com/cash-and-stash-a-vaultkeeper-story-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Cash-and-Stash-A-Vaultkeeper-Story.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-22T11:10:50+00:00"
+    },
+    {
+      "title": "Just Place It Tidy Up the Cozy House-TENOKE",
+      "url": "https://www.skidrowreloaded.com/just-place-it-tidy-up-the-cozy-house-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Just-Place-It-Tidy-Up-the-Cozy-House.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-22T11:10:50+00:00"
+    },
+    {
+      "title": "Dimhaven The Lost Source Extended Edition-RUNE",
+      "url": "https://www.skidrowreloaded.com/dimhaven-the-lost-source-extended-edition-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/06/Dimhaven-The-Lost-Source.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-22T11:10:50+00:00"
+    },
+    {
+      "title": "ICBM Escalation Assassins Mace-SKIDROW",
+      "url": "https://www.skidrowreloaded.com/icbm-escalation-assassins-mace-skidrow/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/ICBM-Escalation-Assassins-Mace.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-22T11:10:50+00:00"
+    },
+    {
+      "title": "Assetto Corsa EVO v0.10.2 Early Access",
+      "url": "https://www.skidrowreloaded.com/assetto-corsa-evo-v0-10-2-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Assetto-Corsa-EVO.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-22T11:10:50+00:00"
+    },
+    {
+      "title": "Wreckfest 2 v0.385103 Early Access",
+      "url": "https://www.skidrowreloaded.com/wreckfest-2-v0-385103-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/03/Wreckfest-2-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-22T11:10:50+00:00"
+    },
     {
       "title": "Age of Reforging The Freelands v1.40b-P2P",
       "url": "https://www.skidrowreloaded.com/age-of-reforging-the-freelands-v1-40b-p2p/",
@@ -1380,78 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/DROPNAUTS.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-15T12:01:11+00:00"
-    },
-    {
-      "title": "Fire Up the Stadium-P2P",
-      "url": "https://www.skidrowreloaded.com/fire-up-the-stadium-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Fire-Up-the-Stadium.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-15T12:01:11+00:00"
-    },
-    {
-      "title": "S.T.A.L.K.E.R 2 Heart of Chornobyl v2.1.1-P2P",
-      "url": "https://www.skidrowreloaded.com/s-t-a-l-k-e-r-2-heart-of-chornobyl-v2-1-1-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/11/STALKER-2-pc-crack.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-15T10:40:39+00:00"
-    },
-    {
-      "title": "Chrono Ark v1.2.10-TENOKE",
-      "url": "https://www.skidrowreloaded.com/chrono-ark-v1-2-10-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/05/Chrono-Ark-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-15T10:35:42+00:00"
-    },
-    {
-      "title": "Ledgerbound-TENOKE",
-      "url": "https://www.skidrowreloaded.com/ledgerbound-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/08/Ledgerbound.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-15T10:35:42+00:00"
-    },
-    {
-      "title": "TROUBLESHOOTER Abandoned Children v20261208-TENOKE",
-      "url": "https://www.skidrowreloaded.com/troubleshooter-abandoned-children-v20261208-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/04/TROUBLESHOOTER-Abandoned-Children-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-15T10:35:42+00:00"
-    },
-    {
-      "title": "Godzilla The Game-P2P",
-      "url": "https://www.skidrowreloaded.com/godzilla-the-game-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Godzilla-The-Game.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-15T10:25:32+00:00"
-    },
-    {
-      "title": "Deception IV The Nightmare Princess-P2P",
-      "url": "https://www.skidrowreloaded.com/deception-iv-the-nightmare-princess-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Deception-IV-The-Nightmare-Princess.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-15T10:25:32+00:00"
-    },
-    {
-      "title": "Guitar Hero Live-P2P",
-      "url": "https://www.skidrowreloaded.com/guitar-hero-live-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Guitar-Hero-Live.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-15T10:25:32+00:00"
-    },
-    {
-      "title": "Thief Simulator Private Collection-RUNE",
-      "url": "https://www.skidrowreloaded.com/thief-simulator-private-collection-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2022/07/Thief-Simulator-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-15T00:50:49+00:00"
     }
   ]
 }
