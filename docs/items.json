@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-23T01:20:50+00:00",
-  "last_success_at": "2026-12-23T01:20:50+00:00",
+  "checked_at": "2026-12-23T01:25:41+00:00",
+  "last_success_at": "2026-12-23T01:25:41+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,78 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Decisive Campaigns Twilight In The East-SKIDROW",
+      "url": "https://www.skidrowreloaded.com/decisive-campaigns-twilight-in-the-east-skidrow/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Decisive-Campaigns-Twilight-In-The-East.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-23T01:25:41+00:00"
+    },
+    {
+      "title": "Tape to Tape v1.0.0.14091-P2P",
+      "url": "https://www.skidrowreloaded.com/tape-to-tape-v1-0-0-14091-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/05/Tape-to-Tape-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-23T01:25:41+00:00"
+    },
+    {
+      "title": "JDM Japanese Drift Master v1.4.353.1-P2P",
+      "url": "https://www.skidrowreloaded.com/jdm-japanese-drift-master-v1-4-353-1-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/05/JDM-Japanese-Drift-Master-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-23T01:25:41+00:00"
+    },
+    {
+      "title": "Spin Rhythm XD v20261218-P2P",
+      "url": "https://www.skidrowreloaded.com/spin-rhythm-xd-v20261218-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/03/Spin-Rhythm-XD-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-23T01:25:41+00:00"
+    },
+    {
+      "title": "Warrior Cats Clans of the Forest v1.3-P2P",
+      "url": "https://www.skidrowreloaded.com/warrior-cats-clans-of-the-forest-v1-3-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Warrior-Cats-Clans-of-the-Forest.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-23T01:25:41+00:00"
+    },
+    {
+      "title": "Pluto v1.1.1.5-P2P",
+      "url": "https://www.skidrowreloaded.com/pluto-v1-1-1-5-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Pluto.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-23T01:25:41+00:00"
+    },
+    {
+      "title": "Door Kickers 2 v1.16-P2P",
+      "url": "https://www.skidrowreloaded.com/door-kickers-2-v1-16-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/02/Door-Kickers-2-Task-Force-North.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-23T01:25:41+00:00"
+    },
+    {
+      "title": "BRIGANDINE ABYSS v20261218-P2P",
+      "url": "https://www.skidrowreloaded.com/brigandine-abyss-v20261218-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/08/BRIGANDINE-ABYSS.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-23T01:25:41+00:00"
+    },
+    {
+      "title": "Diplomacy is Not an Option v1.0.225-P2P",
+      "url": "https://www.skidrowreloaded.com/diplomacy-is-not-an-option-v1-0-225-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/10/Diplomacy-is-Not-an-Option-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-23T01:25:41+00:00"
+    },
     {
       "title": "FortressCraft Phoenix Early Access",
       "url": "https://www.skidrowreloaded.com/fortresscraft-phoenix-early-access/",
@@ -1379,78 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Wartales.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-16T00:45:41+00:00"
-    },
-    {
-      "title": "Knights of Honor II Sovereign v1.9.0-P2P",
-      "url": "https://www.skidrowreloaded.com/knights-of-honor-ii-sovereign-v1-9-0-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2022/12/Knights-of-Honor-II-Sovereign-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-16T00:45:41+00:00"
-    },
-    {
-      "title": "Warhammer 40000 Rogue Trader v1.7.1.5-P2P",
-      "url": "https://www.skidrowreloaded.com/warhammer-40000-rogue-trader-v1-7-1-5-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/12/Warhammer-40000-Rogue-Trader-download-pc-free.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-16T00:45:41+00:00"
-    },
-    {
-      "title": "Frostpunk 2 v1.7.0-P2P",
-      "url": "https://www.skidrowreloaded.com/frostpunk-2-v1-7-0-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/09/Frostpunk-2-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-16T00:45:41+00:00"
-    },
-    {
-      "title": "Norse Oath of Blood v1.0.8-P2P",
-      "url": "https://www.skidrowreloaded.com/norse-oath-of-blood-v1-0-8-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/02/NORSE-Oath-of-Blood-pc.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-16T00:45:41+00:00"
-    },
-    {
-      "title": "Tainted Grail The Fall of Avalon v1.32-P2P",
-      "url": "https://www.skidrowreloaded.com/tainted-grail-the-fall-of-avalon-v1-32-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Tainted-Grail-The-Fall-of-Avalon.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-16T00:45:41+00:00"
-    },
-    {
-      "title": "Sanitarium Enhanced-FCKDRM",
-      "url": "https://www.skidrowreloaded.com/sanitarium-enhanced-fckdrm/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Sanitarium-Enhanced.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-15T20:25:31+00:00"
-    },
-    {
-      "title": "Defilade Early Access",
-      "url": "https://www.skidrowreloaded.com/defilade-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Defilade.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-15T18:30:58+00:00"
-    },
-    {
-      "title": "REANIMAL Red Flags-RUNE",
-      "url": "https://www.skidrowreloaded.com/reanimal-red-flags-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/REANIMAL-Red-Flags.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-15T17:30:55+00:00"
-    },
-    {
-      "title": "Palworld v1.1.0-P2P",
-      "url": "https://www.skidrowreloaded.com/palworld-v1-1-0-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Palworld.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-15T12:10:38+00:00"
     }
   ]
 }
