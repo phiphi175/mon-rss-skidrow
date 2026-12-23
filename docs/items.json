@@ -1,18 +1,25 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-23T15:15:54+00:00",
-  "last_success_at": "2026-12-23T15:10:47+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-23T15:20:53+00:00",
+  "last_success_at": "2026-12-23T15:20:53+00:00",
+  "status": "ok",
+  "source_type": "Page d'accueil HTML",
+  "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: HTTPSConnectionPool(host='www.skidrowreloaded.com', port=443): Read timed out. (read timeout=16)",
-    "HTML non interrogé (robots.txt inaccessible : ReadTimeout)"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: HTTPSConnectionPool(host='www.skidrowreloaded.com', port=443): Read timed out. (read timeout=16)"
   ],
   "items": [
+    {
+      "title": "Scary Trucker-P2P",
+      "url": "https://www.skidrowreloaded.com/scary-trucker-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Scary-Trucker.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-23T15:20:53+00:00"
+    },
     {
       "title": "Resident Evil Requiem-RUNE",
       "url": "https://www.skidrowreloaded.com/resident-evil-requiem-rune/",
@@ -1442,14 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/american-truck-simulator-v1-62-3-2-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/07/American-Truck-Simulator.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-16T09:01:09+00:00"
-    },
-    {
-      "title": "Euro Truck Simulator 2 v1.62.4.2-P2P",
-      "url": "https://www.skidrowreloaded.com/euro-truck-simulator-2-v1-62-4-2-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/12/Euro-Truck-Simulator-2-pc-free-download.png",
       "image_checked_at": "",
       "first_seen": "2026-12-16T09:01:09+00:00"
     }
