@@ -5,9 +5,23 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 23 Dec 2026 06:10:52 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:15:46 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Attack on Titan 3 v20261222-P2P</title>
+      <link>https://www.skidrowreloaded.com/attack-on-titan-3-v20261222-p2p/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/attack-on-titan-3-v20261222-p2p/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Attack-on-Titan-3.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Attack-on-Titan-3.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Sudden Strike 5 v1.11.29728-P2P</title>
+      <link>https://www.skidrowreloaded.com/sudden-strike-5-v1-11-29728-p2p/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/sudden-strike-5-v1-11-29728-p2p/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/04/Sudden-Strike-5.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/04/Sudden-Strike-5.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Mud and Blood-TENOKE</title>
       <link>https://www.skidrowreloaded.com/mud-and-blood-tenoke/</link>
@@ -1253,20 +1267,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/perfectly-folded-tenoke/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Perfectly-Folded.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Perfectly-Folded.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Creature Kitchen v1.1.7b-TENOKE</title>
-      <link>https://www.skidrowreloaded.com/creature-kitchen-v1-1-7b-tenoke/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/creature-kitchen-v1-1-7b-tenoke/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/02/Creature-Kitchen-pc-free-download.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/02/Creature-Kitchen-pc-free-download.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Jiahao Zihan Character Pack-TENOKE</title>
-      <link>https://www.skidrowreloaded.com/jiahao-zihan-character-pack-tenoke/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/jiahao-zihan-character-pack-tenoke/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Jiahao.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Jiahao.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
