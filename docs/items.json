@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-23T07:45:53+00:00",
-  "last_success_at": "2026-12-23T07:45:53+00:00",
+  "checked_at": "2026-12-23T07:50:51+00:00",
+  "last_success_at": "2026-12-23T07:50:51+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Resident Evil Requiem-RUNE",
+      "url": "https://www.skidrowreloaded.com/resident-evil-requiem-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Resident-Evil-Requiem.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-23T07:50:51+00:00"
+    },
     {
       "title": "Attack on Titan 3 v20261222-P2P",
       "url": "https://www.skidrowreloaded.com/attack-on-titan-3-v20261222-p2p/",
@@ -1443,14 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/12/Euro-Truck-Simulator-2-pc-free-download.png",
       "image_checked_at": "",
       "first_seen": "2026-12-16T09:01:09+00:00"
-    },
-    {
-      "title": "Perfectly Folded-TENOKE",
-      "url": "https://www.skidrowreloaded.com/perfectly-folded-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Perfectly-Folded.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-16T02:10:41+00:00"
     }
   ]
 }
