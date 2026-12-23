@@ -1,18 +1,65 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-23T02:55:54+00:00",
-  "last_success_at": "2026-12-23T02:50:49+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-23T03:01:22+00:00",
+  "last_success_at": "2026-12-23T03:01:22+00:00",
+  "status": "ok",
+  "source_type": "Page d'accueil HTML",
+  "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/?feed=rss2",
-    "HTML : 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Mud and Blood-TENOKE",
+      "url": "https://www.skidrowreloaded.com/mud-and-blood-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Mud-and-Blood.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-23T03:01:22+00:00"
+    },
+    {
+      "title": "FIND ALL 10 Greece-TENOKE",
+      "url": "https://www.skidrowreloaded.com/find-all-10-greece-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/FIND-ALL-10-Greece.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-23T03:01:22+00:00"
+    },
+    {
+      "title": "Lost and Found Co v1.2.3-TENOKE",
+      "url": "https://www.skidrowreloaded.com/lost-and-found-co-v1-2-3-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Lost-and-Found-Co.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-23T03:01:22+00:00"
+    },
+    {
+      "title": "Mr Sleepy Man Fan Pak-TENOKE",
+      "url": "https://www.skidrowreloaded.com/mr-sleepy-man-fan-pak-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Mr-Sleepy-Man.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-23T03:01:22+00:00"
+    },
+    {
+      "title": "The Seance of Blake Manor v1.1.221.646r-TENOKE",
+      "url": "https://www.skidrowreloaded.com/the-seance-of-blake-manor-v1-1-221-646r-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/10/The-Seance-of-Blake-Manor.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-23T03:01:22+00:00"
+    },
+    {
+      "title": "Onirism v20261222-P2P",
+      "url": "https://www.skidrowreloaded.com/onirism-v20261222-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/10/Onirism-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-23T03:01:22+00:00"
+    },
     {
       "title": "Decisive Campaigns Twilight In The East-SKIDROW",
       "url": "https://www.skidrowreloaded.com/decisive-campaigns-twilight-in-the-east-skidrow/",
@@ -1404,54 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Jiahao.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-16T02:10:41+00:00"
-    },
-    {
-      "title": "Ascension Promo Pack 8-TENOKE",
-      "url": "https://www.skidrowreloaded.com/ascension-promo-pack-8-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Ascension.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-16T02:10:41+00:00"
-    },
-    {
-      "title": "Coral Island v1.4.1251-TENOKE",
-      "url": "https://www.skidrowreloaded.com/coral-island-v1-4-1251-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2022/10/Coral-Island-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-16T02:50:41+00:00"
-    },
-    {
-      "title": "Satisfactory v1.2.5.3-P2P",
-      "url": "https://www.skidrowreloaded.com/satisfactory-v1-2-5-3-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/09/Satisfactory-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-16T00:45:41+00:00"
-    },
-    {
-      "title": "SILENT HILL Townfall v1.6.157328-P2P",
-      "url": "https://www.skidrowreloaded.com/silent-hill-townfall-v1-6-157328-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/SILENT-HILL-Townfall.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-16T00:45:41+00:00"
-    },
-    {
-      "title": "Crusader Kings III v1.21.2-P2P",
-      "url": "https://www.skidrowreloaded.com/crusader-kings-iii-v1-21-2-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2022/09/Crusader-Kings-III-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-16T00:45:41+00:00"
-    },
-    {
-      "title": "Wartales v1.0.49997-P2P",
-      "url": "https://www.skidrowreloaded.com/wartales-v1-0-49997-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Wartales.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-16T00:45:41+00:00"
     }
   ]
 }
