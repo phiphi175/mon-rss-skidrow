@@ -1,18 +1,89 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-24T01:01:31+00:00",
-  "last_success_at": "2026-12-24T00:50:46+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-24T01:05:42+00:00",
+  "last_success_at": "2026-12-24T01:05:42+00:00",
+  "status": "ok",
+  "source_type": "Page d'accueil HTML",
+  "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/?feed=rss2",
-    "HTML non interrogé (robots.txt : HTTP 415)"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Star Valor v2.2.5f-P2P",
+      "url": "https://www.skidrowreloaded.com/star-valor-v2-2-5f-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2022/04/Star-Valor-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-24T01:05:42+00:00"
+    },
+    {
+      "title": "Supercar Collection Simulator v20261220-P2P",
+      "url": "https://www.skidrowreloaded.com/supercar-collection-simulator-v20261220-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/09/Supercar-Collection-Simulator-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-24T01:05:42+00:00"
+    },
+    {
+      "title": "ReStory Chill Electronics Repairs v1.0.050r-P2P",
+      "url": "https://www.skidrowreloaded.com/restory-chill-electronics-repairs-v1-0-050r-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/08/ReStory-Chill-Electronics-Repairs.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-24T01:05:42+00:00"
+    },
+    {
+      "title": "Shipping Store Simulator 2037 v1.0.8-P2P",
+      "url": "https://www.skidrowreloaded.com/shipping-store-simulator-2037-v1-0-8-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Shipping-Store-Simulator-2037.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-24T01:05:42+00:00"
+    },
+    {
+      "title": "FROGGY HATES SNOW v1.2.14-P2P",
+      "url": "https://www.skidrowreloaded.com/froggy-hates-snow-v1-2-14-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/05/FROGGY-HATES-SNOW-1.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-24T01:05:42+00:00"
+    },
+    {
+      "title": "Ship Graveyard Simulator 2 v13924-P2P",
+      "url": "https://www.skidrowreloaded.com/ship-graveyard-simulator-2-v13924-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/12/Ship-Graveyard-Simulator-2-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-24T01:05:42+00:00"
+    },
+    {
+      "title": "Star Fox v1.2.0-P2P",
+      "url": "https://www.skidrowreloaded.com/star-fox-v1-2-0-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Star-Fox.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-24T01:05:42+00:00"
+    },
+    {
+      "title": "Donkey Kong Country Returns HD v1.1.0-P2P",
+      "url": "https://www.skidrowreloaded.com/donkey-kong-country-returns-hd-v1-1-0-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Donkey-Kong-Country-Returns-HD.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-24T01:05:42+00:00"
+    },
+    {
+      "title": "Mario Rabbids Kingdom Battle-P2P",
+      "url": "https://www.skidrowreloaded.com/mario-rabbids-kingdom-battle-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Mario-Rabbids-Kingdom-Battle.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-24T01:05:42+00:00"
+    },
     {
       "title": "Project Hunt Arctic-RUNE",
       "url": "https://www.skidrowreloaded.com/project-hunt-arctic-rune/",
@@ -1380,78 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/The-Blood-of-Dawnwalker-pc-download.png",
       "image_checked_at": "",
       "first_seen": "2026-12-17T01:01:11+00:00"
-    },
-    {
-      "title": "Little Sim World v1.3.0-P2P",
-      "url": "https://www.skidrowreloaded.com/little-sim-world-v1-3-0-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/05/Little-Sim-World-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-17T01:01:11+00:00"
-    },
-    {
-      "title": "ASTRONEER v1.47.12.0-P2P",
-      "url": "https://www.skidrowreloaded.com/astroneer-v1-47-12-0-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/03/ASTRONEER-pc-free-download.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-17T01:01:11+00:00"
-    },
-    {
-      "title": "Rune Dice v1.4.1-P2P",
-      "url": "https://www.skidrowreloaded.com/rune-dice-v1-4-1-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/05/Rune-Dice.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-17T01:01:11+00:00"
-    },
-    {
-      "title": "Vampire Crawlers v1.7.1-P2P",
-      "url": "https://www.skidrowreloaded.com/vampire-crawlers-v1-7-1-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/04/Vampire-Crawlers.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-17T01:01:11+00:00"
-    },
-    {
-      "title": "Over the Hill v20261124-P2P",
-      "url": "https://www.skidrowreloaded.com/over-the-hill-v20261124-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/over-the-hill.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-17T01:01:11+00:00"
-    },
-    {
-      "title": "The Tram Early Access",
-      "url": "https://www.skidrowreloaded.com/the-tram-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/The-Tram.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-16T17:20:49+00:00"
-    },
-    {
-      "title": "Slimetopia-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/slimetopia-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Slimetopia.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-16T10:50:39+00:00"
-    },
-    {
-      "title": "Sandcastle-P2P",
-      "url": "https://www.skidrowreloaded.com/sandcastle-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Sandcastle.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-16T10:50:39+00:00"
-    },
-    {
-      "title": "Express Rider Simulator-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/express-rider-simulator-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/08/Express-Rider-Simulator.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-16T10:50:39+00:00"
     }
   ]
 }
