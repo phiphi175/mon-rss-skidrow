@@ -1,17 +1,57 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-24T15:20:51+00:00",
-  "last_success_at": "2026-12-24T15:20:51+00:00",
+  "checked_at": "2026-12-24T15:25:41+00:00",
+  "last_success_at": "2026-12-24T15:25:41+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: HTTPSConnectionPool(host='www.skidrowreloaded.com', port=443): Read timed out. (read timeout=16)"
   ],
   "items": [
+    {
+      "title": "Breeder Protocol-GoldBerg",
+      "url": "https://www.skidrowreloaded.com/breeder-protocol-goldberg/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Breeder-Protocol.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-24T15:25:41+00:00"
+    },
+    {
+      "title": "Skyfleet War-GoldBerg",
+      "url": "https://www.skidrowreloaded.com/skyfleet-war-goldberg/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Skyfleet-War.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-24T15:25:41+00:00"
+    },
+    {
+      "title": "Cinder Vigil-P2P",
+      "url": "https://www.skidrowreloaded.com/cinder-vigil-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Cinder-Vigil.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-24T15:25:41+00:00"
+    },
+    {
+      "title": "ROOM 307-P2P",
+      "url": "https://www.skidrowreloaded.com/room-307-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/ROOM-307.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-24T15:25:41+00:00"
+    },
+    {
+      "title": "JUST SHOVEL IT-GoldBerg",
+      "url": "https://www.skidrowreloaded.com/just-shovel-it-goldberg/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/JUST-SHOVEL-IT.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-24T15:25:41+00:00"
+    },
     {
       "title": "Xenoblade Chronicles 3-P2P",
       "url": "https://www.skidrowreloaded.com/xenoblade-chronicles-3-p2p/",
@@ -1411,46 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/STAR-WARS-Squadrons.png",
       "image_checked_at": "",
       "first_seen": "2026-12-17T10:40:45+00:00"
-    },
-    {
-      "title": "The Hong Kong Massacre The Reaper-RUNE",
-      "url": "https://www.skidrowreloaded.com/the-hong-kong-massacre-the-reaper-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/The-Hong-Kong-Massacre-The-Reaper.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-17T10:35:43+00:00"
-    },
-    {
-      "title": "HOT WHEELS Infinite Rush Ferrari-RUNE",
-      "url": "https://www.skidrowreloaded.com/hot-wheels-infinite-rush-ferrari-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/HOT-WHEELS-Infinite-Rush.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-17T10:35:43+00:00"
-    },
-    {
-      "title": "Gallows Tide-P2P",
-      "url": "https://www.skidrowreloaded.com/gallows-tide-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Gallows-Tide.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-17T10:35:43+00:00"
-    },
-    {
-      "title": "The Outer Worlds 2 v2.1.0.1-P2P",
-      "url": "https://www.skidrowreloaded.com/the-outer-worlds-2-v2-1-0-1-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/10/The-Outer-Worlds-2.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-17T10:05:34+00:00"
-    },
-    {
-      "title": "The Crimson Hunt v20261216-P2P",
-      "url": "https://www.skidrowreloaded.com/the-crimson-hunt-v20261216-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/The-Crimson-Hunt.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-17T10:05:34+00:00"
     }
   ]
 }
