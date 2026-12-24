@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-24T01:05:42+00:00",
-  "last_success_at": "2026-12-24T01:05:42+00:00",
+  "checked_at": "2026-12-24T01:10:47+00:00",
+  "last_success_at": "2026-12-24T01:10:47+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,46 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "DragonSword Awakening v1.2.1-P2P",
+      "url": "https://www.skidrowreloaded.com/dragonsword-awakening-v1-2-1-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/DragonSword-Awakening.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-24T01:10:47+00:00"
+    },
+    {
+      "title": "Enshrouded v1326332-P2P",
+      "url": "https://www.skidrowreloaded.com/enshrouded-v-1326332-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Enshrouded.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-24T01:10:47+00:00"
+    },
+    {
+      "title": "Godzilla Destroy AM Melee Remastered v20261223-P2P",
+      "url": "https://www.skidrowreloaded.com/godzilla-destroy-all-monsters-melee-remastered-v20261223-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Godzilla-Destroy-All-Monsters-Melee-Remastered.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-24T01:10:47+00:00"
+    },
+    {
+      "title": "Permafrost v0.46.3.5005 Early Access",
+      "url": "https://www.skidrowreloaded.com/permafrost-v0-46-3-5005-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Permafrost.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-24T01:10:47+00:00"
+    },
+    {
+      "title": "Warhammer 40000 Rogue Trader v1.7.2.2549-P2P",
+      "url": "https://www.skidrowreloaded.com/warhammer-40000-rogue-trader-v1-7-2-2549-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/12/Warhammer-40000-Rogue-Trader-download-pc-free.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-24T01:10:47+00:00"
+    },
     {
       "title": "Star Valor v2.2.5f-P2P",
       "url": "https://www.skidrowreloaded.com/star-valor-v2-2-5f-p2p/",
@@ -1411,46 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/02/A-Game-About-Digging-A-Hole-pc-free-download.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-17T06:15:45+00:00"
-    },
-    {
-      "title": "Laika Aged Through Blood v1.0.14-TENOKE",
-      "url": "https://www.skidrowreloaded.com/laika-aged-through-blood-v1-0-14-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/10/Laika-Aged-Through-Blood-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-17T06:15:45+00:00"
-    },
-    {
-      "title": "Nioh 3 v3.00.01-P2P",
-      "url": "https://www.skidrowreloaded.com/nioh-3-v3-00-01-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Nioh-3.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-17T01:30:59+00:00"
-    },
-    {
-      "title": "Enshrouded v1326332-P2P",
-      "url": "https://www.skidrowreloaded.com/enshrouded-v1326332-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Enshrouded.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-17T01:01:11+00:00"
-    },
-    {
-      "title": "Phoenix Point v1.35-P2P",
-      "url": "https://www.skidrowreloaded.com/phoenix-point-v1-35-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/12/Phoenix-Point.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-17T01:01:11+00:00"
-    },
-    {
-      "title": "The Blood of Dawnwalker v1.2.1-P2P",
-      "url": "https://www.skidrowreloaded.com/the-blood-of-dawnwalker-v1-2-1-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/The-Blood-of-Dawnwalker-pc-download.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-17T01:01:11+00:00"
     }
   ]
 }
