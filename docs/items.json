@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-25T04:20:49+00:00",
-  "last_success_at": "2026-12-25T04:20:49+00:00",
+  "checked_at": "2026-12-25T04:25:39+00:00",
+  "last_success_at": "2026-12-25T04:25:39+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,46 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Starlit Archive Idle Collector-TENOKE",
+      "url": "https://www.skidrowreloaded.com/starlit-archive-idle-collector-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Starlit-Archive-Idle-Collector.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-25T04:25:39+00:00"
+    },
+    {
+      "title": "Grape Stomper-TENOKE",
+      "url": "https://www.skidrowreloaded.com/grape-stomper-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/04/Grind-Stormer-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-25T04:25:39+00:00"
+    },
+    {
+      "title": "Slimetopia-TENOKE",
+      "url": "https://www.skidrowreloaded.com/slimetopia-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Slimetopia.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-25T04:25:39+00:00"
+    },
+    {
+      "title": "Virtual Cottage 2 v1.2.12-TENOKE",
+      "url": "https://www.skidrowreloaded.com/virtual-cottage-2-v1-2-12-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Virtual-Cottage-2.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-25T04:25:39+00:00"
+    },
+    {
+      "title": "Piece and Quiet A Stained Glass Restoration-TENOKE",
+      "url": "https://www.skidrowreloaded.com/piece-and-quiet-a-stained-glass-restoration-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Piece-and-Quiet-A-Stained-Glass-Restoration.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-25T04:25:39+00:00"
+    },
     {
       "title": "HYPNOS v20261223-P2P",
       "url": "https://www.skidrowreloaded.com/hypnos-v20261223-p2p/",
@@ -1411,46 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/05/Fish-Game-pc-free-download.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-18T09:01:13+00:00"
-    },
-    {
-      "title": "RIP Swarm Commander Melissa-TENOKE",
-      "url": "https://www.skidrowreloaded.com/r-i-p-reincarnation-insurance-program-swarm-commander-melissa-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Reincarnation-Insurance-Program.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-18T09:01:13+00:00"
-    },
-    {
-      "title": "Pioneers of Pagonia v1.5.5-P2P",
-      "url": "https://www.skidrowreloaded.com/pioneers-of-pagonia-v1-5-5-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/12/Pioneers-of-Pagonia-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-18T07:55:37+00:00"
-    },
-    {
-      "title": "FATAL FURY City of the Wolves v3.5.3-P2P",
-      "url": "https://www.skidrowreloaded.com/fatal-fury-city-of-the-wolves-v3-5-3-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/08/FATAL-FURY-City-of-the-Wolves-pc-free-download.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-18T02:25:39+00:00"
-    },
-    {
-      "title": "DragonSword Awakening v1.2.0-P2P",
-      "url": "https://www.skidrowreloaded.com/dragonsword-awakening-v1-2-0-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/DragonSword-Awakening.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-18T01:05:37+00:00"
-    },
-    {
-      "title": "Le Mans Ultimate v1.5.0.2-P2P",
-      "url": "https://www.skidrowreloaded.com/le-mans-ultimate-v1-5-0-2-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/07/Le-Mans-Ultimate-pc-free-download-1.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-18T01:05:37+00:00"
     }
   ]
 }
