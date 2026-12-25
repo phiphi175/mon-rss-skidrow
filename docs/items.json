@@ -1,18 +1,49 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-25T02:55:54+00:00",
-  "last_success_at": "2026-12-25T02:45:51+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-25T03:01:14+00:00",
+  "last_success_at": "2026-12-25T03:01:14+00:00",
+  "status": "ok",
+  "source_type": "Page d'accueil HTML",
+  "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/?feed=rss2",
-    "HTML non interrogé (robots.txt : HTTP 415)"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "HYPNOS v20261223-P2P",
+      "url": "https://www.skidrowreloaded.com/hypnos-v20261223-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/HYPNOS.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-25T03:01:14+00:00"
+    },
+    {
+      "title": "Millennium Dream v20261220-P2P",
+      "url": "https://www.skidrowreloaded.com/millennium-dream-v20261220-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/01/Millennium-Dream.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-25T03:01:14+00:00"
+    },
+    {
+      "title": "Age of Empires II Definitive Edition Build 188329-P2P",
+      "url": "https://www.skidrowreloaded.com/age-of-empires-ii-definitive-edition-build-188329-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/02/Age-of-Empires-II-The-Last-Chieftains.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-25T03:01:14+00:00"
+    },
+    {
+      "title": "The Binding of Isaac Rebirth v1.9.7.21-P2P",
+      "url": "https://www.skidrowreloaded.com/the-binding-of-isaac-rebirth-v1-9-7-21-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/11/The-Binding-of-Isaac-pc.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-25T03:01:14+00:00"
+    },
     {
       "title": "REKA v1.1.5-P2P",
       "url": "https://www.skidrowreloaded.com/reka-v1-1-5-p2p/",
@@ -1418,38 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/le-mans-ultimate-v1-5-0-2-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/07/Le-Mans-Ultimate-pc-free-download-1.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-18T01:05:37+00:00"
-    },
-    {
-      "title": "007 First Light v1.4.1-P2P",
-      "url": "https://www.skidrowreloaded.com/007-first-light-v1-4-1-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/007-First-Light.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-18T01:05:37+00:00"
-    },
-    {
-      "title": "Project Motor Racing v2.4.0.1-P2P",
-      "url": "https://www.skidrowreloaded.com/project-motor-racing-v2-4-0-1-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/11/Project-Motor-Racing.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-18T01:05:37+00:00"
-    },
-    {
-      "title": "RIDE 6 v1913756-P2P",
-      "url": "https://www.skidrowreloaded.com/ride-6-v1913756-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/02/RIDE-6.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-18T01:05:37+00:00"
-    },
-    {
-      "title": "John Carpenters Toxic Commando v4.1-P2P",
-      "url": "https://www.skidrowreloaded.com/john-carpenters-toxic-commando-v4-1-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/John-Carpenters-Toxic-Commando.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-18T01:05:37+00:00"
     }
