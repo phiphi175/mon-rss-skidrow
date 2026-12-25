@@ -1,18 +1,33 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-25T14:16:07+00:00",
-  "last_success_at": "2026-12-25T14:05:50+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-25T14:20:47+00:00",
+  "last_success_at": "2026-12-25T14:20:47+00:00",
+  "status": "ok",
+  "source_type": "Page d'accueil HTML",
+  "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/?feed=rss2",
-    "HTML non interrogé (robots.txt : HTTP 415)"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "NOBET-GoldBerg",
+      "url": "https://www.skidrowreloaded.com/nobet-goldberg/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/NOBET.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-25T14:20:47+00:00"
+    },
+    {
+      "title": "La Revolution Simulator-GoldBerg",
+      "url": "https://www.skidrowreloaded.com/la-revolution-simulator-goldberg/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/La-Revolution-Simulator.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-25T14:20:47+00:00"
+    },
     {
       "title": "ICARUS v3.1.2.161811-P2P",
       "url": "https://www.skidrowreloaded.com/icarus-v3-1-2-161811-p2p/",
@@ -1434,22 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/taiko-no-tatsujin-rhythm-festival-anime-songs-collection-vol-3-tenoke/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/11/Taiko-no-Tatsujin-Rhythm-Festival-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-18T09:01:13+00:00"
-    },
-    {
-      "title": "A Shelter Full of Cats v1.0.8-TENOKE",
-      "url": "https://www.skidrowreloaded.com/a-shelter-full-of-cats-v1-0-8-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/12/A-Shelter-Full-of-Cats-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-18T09:01:13+00:00"
-    },
-    {
-      "title": "Farmers Life Time to Celebrate DLC-TENOKE",
-      "url": "https://www.skidrowreloaded.com/farmers-life-time-to-celebrate-dlc-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/10/Farmers-Life-pc-free-download.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-18T09:01:13+00:00"
     }
