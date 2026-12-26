@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-26T00:50:46+00:00",
-  "last_success_at": "2026-12-26T00:50:46+00:00",
+  "checked_at": "2026-12-26T00:55:41+00:00",
+  "last_success_at": "2026-12-26T00:55:41+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,78 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Neon Abyss 2 v20261224-P2P",
+      "url": "https://www.skidrowreloaded.com/neon-abyss-2-v20261224-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Neon-Abyss-2.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-26T00:55:41+00:00"
+    },
+    {
+      "title": "Cop Bastard v1.00d3-P2P",
+      "url": "https://www.skidrowreloaded.com/cop-bastard-v1-00d3-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/COP-BASTARD.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-26T00:55:41+00:00"
+    },
+    {
+      "title": "Woman Simulator v1.1.1-P2P",
+      "url": "https://www.skidrowreloaded.com/woman-simulator-v1-1-1-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Woman-Simulator.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-26T00:55:41+00:00"
+    },
+    {
+      "title": "Game Keeper Somebody Messed Up My Shop v2.0-P2P",
+      "url": "https://www.skidrowreloaded.com/game-keeper-somebody-messed-up-my-shop-v2-0-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Game-Keeper-Somebody-Messed-Up-My-Shop.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-26T00:55:41+00:00"
+    },
+    {
+      "title": "Mixed Spirits Bartender v1.0.6-P2P",
+      "url": "https://www.skidrowreloaded.com/mixed-spirits-bartender-v1-0-6-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Mixed-Spirits-Bartender.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-26T00:55:41+00:00"
+    },
+    {
+      "title": "Machine Mind v1.5.0-P2P",
+      "url": "https://www.skidrowreloaded.com/machine-mind-v1-5-0-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Machine-Mind.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-26T00:55:41+00:00"
+    },
+    {
+      "title": "Quasimorph v1.1.625s-P2P",
+      "url": "https://www.skidrowreloaded.com/quasimorph-v1-1-625s-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/10/Quasimorph-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-26T00:55:41+00:00"
+    },
+    {
+      "title": "The King is Watching v1.4.3-P2P",
+      "url": "https://www.skidrowreloaded.com/the-king-is-watching-v1-4-3-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/07/The-King-is-Watching-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-26T00:55:41+00:00"
+    },
+    {
+      "title": "Poveglia The Island of Non Return v20261224 Early Access",
+      "url": "https://www.skidrowreloaded.com/poveglia-the-island-of-non-return-v20261224-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/10/Poveglia.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-26T00:55:41+00:00"
+    },
     {
       "title": "Blood Rails Early Access",
       "url": "https://www.skidrowreloaded.com/blood-rails-early-access/",
@@ -1379,78 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Forsaken-Realms-Vahrins-Call.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-19T01:20:45+00:00"
-    },
-    {
-      "title": "Astral Ascent v2.8.0-P2P",
-      "url": "https://www.skidrowreloaded.com/astral-ascent-v2-8-0-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/11/Astral-Ascent-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-19T01:20:45+00:00"
-    },
-    {
-      "title": "Foundation v1.12.0.20-P2P",
-      "url": "https://www.skidrowreloaded.com/foundation-v1-12-0-20-p2p-2/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/01/Foundation-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-19T01:20:45+00:00"
-    },
-    {
-      "title": "Hatsune Miku Project DIVA Mega Mix Plus-Natsue",
-      "url": "https://www.skidrowreloaded.com/hatsune-miku-project-diva-mega-mix-plus-natsue/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Hatsune-Miku-Project-DIVA-Mega-Mix.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-18T14:15:47+00:00"
-    },
-    {
-      "title": "Shin Megami Tensei V Vengeance v1.0.3a-Natsue",
-      "url": "https://www.skidrowreloaded.com/shin-megami-tensei-v-vengeance-v1-0-3a-natsue/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Shin-Megami-Tensei-V-Vengeance.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-18T14:10:46+00:00"
-    },
-    {
-      "title": "Battlefield 4 v20261210-P2P",
-      "url": "https://www.skidrowreloaded.com/battlefield-4-v20261210-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Battlefield-4.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-18T12:40:44+00:00"
-    },
-    {
-      "title": "Aqua Factory Simulator Early Access",
-      "url": "https://www.skidrowreloaded.com/aqua-factory-simulator-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Aqua-Factory-Simulator.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-18T11:55:40+00:00"
-    },
-    {
-      "title": "School Owner Simulator Early Access",
-      "url": "https://www.skidrowreloaded.com/school-owner-simulator-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/School-Owner-Simulator.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-18T11:55:40+00:00"
-    },
-    {
-      "title": "Hoodies Squad Alcoholypse-P2P",
-      "url": "https://www.skidrowreloaded.com/hoodies-squad-alcoholypse-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Hoodies-Squad-Alcoholypse.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-18T11:55:40+00:00"
-    },
-    {
-      "title": "Starfall Samurai-P2P",
-      "url": "https://www.skidrowreloaded.com/starfall-samurai-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Starfall-Samurai.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-18T11:55:40+00:00"
     }
   ]
 }
