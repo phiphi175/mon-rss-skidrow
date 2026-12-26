@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-26T00:55:41+00:00",
-  "last_success_at": "2026-12-26T00:55:41+00:00",
+  "checked_at": "2026-12-26T01:01:18+00:00",
+  "last_success_at": "2026-12-26T01:01:18+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,62 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "RimWorld v1.7.5041-P2P",
+      "url": "https://www.skidrowreloaded.com/rimworld-v1-7-5041-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/12/RimWorld-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-26T01:01:18+00:00"
+    },
+    {
+      "title": "Gunfire Reborn v20261225-P2P",
+      "url": "https://www.skidrowreloaded.com/gunfire-reborn-v20261225-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/12/Gunfire-Reborn-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-26T01:01:18+00:00"
+    },
+    {
+      "title": "MISERY v20261224-P2P",
+      "url": "https://www.skidrowreloaded.com/misery-v20261224-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/10/MISERY.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-26T01:01:18+00:00"
+    },
+    {
+      "title": "The Binding of Isaac Rebirth v1.9.7.22-P2P",
+      "url": "https://www.skidrowreloaded.com/the-binding-of-isaac-rebirth-v1-9-7-22-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/11/The-Binding-of-Isaac-pc.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-26T01:01:18+00:00"
+    },
+    {
+      "title": "Revenge of the Mage v20261225-P2P",
+      "url": "https://www.skidrowreloaded.com/revenge-of-the-mage-v20261225-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/02/Revenge-of-the-Mage-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-26T01:01:18+00:00"
+    },
+    {
+      "title": "Demons Souls Remake v1.007-P2P",
+      "url": "https://www.skidrowreloaded.com/demons-souls-remake-v1-007-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Demons-Souls.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-26T01:01:18+00:00"
+    },
+    {
+      "title": "KILLZONE 2 v1.1.0-P2P",
+      "url": "https://www.skidrowreloaded.com/killzone-2-v1-1-0-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/KILLZONE-2.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-26T01:01:18+00:00"
+    },
     {
       "title": "Neon Abyss 2 v20261224-P2P",
       "url": "https://www.skidrowreloaded.com/neon-abyss-2-v20261224-p2p/",
@@ -1395,62 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/ACE-COMBAT-8-WINGS-OF-THEVE.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-18T21:25:38+00:00"
-    },
-    {
-      "title": "Cooking Simulator v7.8.0-P2P",
-      "url": "https://www.skidrowreloaded.com/cooking-simulator-v7-8-0-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/06/Cooking-Simulator-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-19T01:20:45+00:00"
-    },
-    {
-      "title": "Graveyard Keeper 2 v1.014-P2P",
-      "url": "https://www.skidrowreloaded.com/graveyard-keeper-2-v1-014-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Graveyard-Keeper-2.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-19T01:20:45+00:00"
-    },
-    {
-      "title": "Warhammer 40000 Dawn of War IV v20261217-P2P",
-      "url": "https://www.skidrowreloaded.com/warhammer-40000-dawn-of-war-iv-v20261217-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Warhammer-40000-Dawn-of-War-IV.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-19T01:20:45+00:00"
-    },
-    {
-      "title": "Bo Path of the Teal Lotus v1.3.0-P2P",
-      "url": "https://www.skidrowreloaded.com/bo-path-of-the-teal-lotus-v1-3-0-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/07/Bo-Path-of-the-Teal-Lotus-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-19T01:20:45+00:00"
-    },
-    {
-      "title": "No Im not a Human v1.4.8-P2P",
-      "url": "https://www.skidrowreloaded.com/no-im-not-a-human-v1-4-8-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/09/No-Im-not-a-Human-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-19T01:20:45+00:00"
-    },
-    {
-      "title": "Silver Pines v20261217-P2P",
-      "url": "https://www.skidrowreloaded.com/silver-pines-v20261217-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Silver-Pines.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-19T01:20:45+00:00"
-    },
-    {
-      "title": "Forsaken Realms Vahrins Call v1.2.1-P2P",
-      "url": "https://www.skidrowreloaded.com/forsaken-realms-vahrins-call-v1-2-1-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Forsaken-Realms-Vahrins-Call.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-19T01:20:45+00:00"
     }
   ]
 }
