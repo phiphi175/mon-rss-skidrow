@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-27T01:35:38+00:00",
-  "last_success_at": "2026-12-27T01:35:38+00:00",
+  "checked_at": "2026-12-27T01:40:47+00:00",
+  "last_success_at": "2026-12-27T01:40:47+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,38 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "HELLDIVERS 2 v01.007.101.19155-P2P",
+      "url": "https://www.skidrowreloaded.com/helldivers-2-v01-007-101-19155-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/02/HELLDIVERS-2-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-27T01:40:47+00:00"
+    },
+    {
+      "title": "Escape from Tarkov v1.3.5.1.48982-P2P",
+      "url": "https://www.skidrowreloaded.com/escape-from-tarkov-v1-3-5-1-48982-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Escape-from-Tarkov.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-27T01:40:47+00:00"
+    },
+    {
+      "title": "Trails in the Sky 2nd Chapter v1.06-P2P",
+      "url": "https://www.skidrowreloaded.com/trails-in-the-sky-2nd-chapter-v1-06-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Trails-in-the-Sky-2nd-Chapter.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-27T01:40:47+00:00"
+    },
+    {
+      "title": "Sword of the Sea v1.6-RUNE",
+      "url": "https://www.skidrowreloaded.com/sword-of-the-sea-v1-6-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/08/Sword-of-the-Sea-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-27T01:40:47+00:00"
+    },
     {
       "title": "Unending Aqua-TENOKE",
       "url": "https://www.skidrowreloaded.com/unending-aqua-tenoke/",
@@ -1417,38 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/solarpunk-v1-4-2-308919-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/06/Solarpunk.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-20T00:55:39+00:00"
-    },
-    {
-      "title": "The Coin Game v1.0.12-P2P",
-      "url": "https://www.skidrowreloaded.com/the-coin-game-v1-0-12-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/03/The-Coin-Game.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-20T00:55:39+00:00"
-    },
-    {
-      "title": "I Am Your Beast v2026.47.B-P2P",
-      "url": "https://www.skidrowreloaded.com/i-am-your-beast-v2026-47-b-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/09/I-Am-Your-Beast-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-20T00:55:39+00:00"
-    },
-    {
-      "title": "Puni the Florist v2.0-P2P",
-      "url": "https://www.skidrowreloaded.com/puni-the-florist-v2-0-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/06/Puni-the-Florist.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-20T00:55:39+00:00"
-    },
-    {
-      "title": "Meltopia v20261219-P2P",
-      "url": "https://www.skidrowreloaded.com/meltopia-v20261219-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/05/Meltopia.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-20T00:55:39+00:00"
     }
