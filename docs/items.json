@@ -1,18 +1,89 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-27T01:31:10+00:00",
-  "last_success_at": "2026-12-27T01:20:50+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-27T01:35:38+00:00",
+  "last_success_at": "2026-12-27T01:35:38+00:00",
+  "status": "ok",
+  "source_type": "Page d'accueil HTML",
+  "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/?feed=rss2",
-    "HTML : 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Unending Aqua-TENOKE",
+      "url": "https://www.skidrowreloaded.com/unending-aqua-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Unending-Aqua.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-27T01:35:38+00:00"
+    },
+    {
+      "title": "Duckload-TENOKE",
+      "url": "https://www.skidrowreloaded.com/duckload-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Duckload.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-27T01:35:38+00:00"
+    },
+    {
+      "title": "Little Fighter 2 Remastered v2.31-TENOKE",
+      "url": "https://www.skidrowreloaded.com/little-fighter-2-remastered-v2-31-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/07/Little-Fighter-2-Remastered-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-27T01:35:38+00:00"
+    },
+    {
+      "title": "Caribbean Legend Age of Pirates v1.2.5-P2P",
+      "url": "https://www.skidrowreloaded.com/caribbean-legend-age-of-pirates-v1-2-5-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Caribbean-Legend-Age-of-Pirates.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-27T01:35:38+00:00"
+    },
+    {
+      "title": "Mist Survival v0.7.0.28b Early Access",
+      "url": "https://www.skidrowreloaded.com/mist-survival-v0-7-0-28b-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Mist-Survival.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-27T01:35:38+00:00"
+    },
+    {
+      "title": "Legend of Defenders v1.1.8-P2P",
+      "url": "https://www.skidrowreloaded.com/legend-of-defenders-v1-1-8-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Legend-of-Defenders.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-27T01:35:38+00:00"
+    },
+    {
+      "title": "Meat Engine v1.061-P2P",
+      "url": "https://www.skidrowreloaded.com/meat-engine-v1-061-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Meat-Engine.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-27T01:35:38+00:00"
+    },
+    {
+      "title": "Turbo Dismount 2 v2.0.3319.17325-P2P",
+      "url": "https://www.skidrowreloaded.com/turbo-dismount-2-v2-0-3319-17325-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Turbo-Dismount-2.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-27T01:35:38+00:00"
+    },
+    {
+      "title": "The Wandering Village v1.1.6-P2P",
+      "url": "https://www.skidrowreloaded.com/the-wandering-village-v1-1-6-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/07/The-Wandering-Village-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-27T01:35:38+00:00"
+    },
     {
       "title": "Crimson Desert Charting the Unknown-VOICES38",
       "url": "https://www.skidrowreloaded.com/crimson-desert-enhanced-charting-the-unknown-voices38/",
@@ -1380,78 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/05/Meltopia.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-20T00:55:39+00:00"
-    },
-    {
-      "title": "Grand Theft Auto VI Recomp Americas Launcher v3.5.0-P2P",
-      "url": "https://www.skidrowreloaded.com/grand-theft-auto-vi-recomp-americas-launcher-v3-5-0-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Grand-Theft-Auto-VI.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-19T14:01:14+00:00"
-    },
-    {
-      "title": "Motocross The Game Early Access",
-      "url": "https://www.skidrowreloaded.com/motocross-the-game-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Motocross-The-Game.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-19T13:20:47+00:00"
-    },
-    {
-      "title": "Hardpack Rally Early Access",
-      "url": "https://www.skidrowreloaded.com/hardpack-rally-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Hardpack-Rally.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-19T09:40:45+00:00"
-    },
-    {
-      "title": "Deforest a Planet-P2P",
-      "url": "https://www.skidrowreloaded.com/deforest-a-planet-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Deforest-a-Planet.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-19T09:40:45+00:00"
-    },
-    {
-      "title": "Hakoniwa Base Ball-TENOKE",
-      "url": "https://www.skidrowreloaded.com/hakoniwa-base-ball-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Hakoniwa-Base-Ball.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-19T08:55:41+00:00"
-    },
-    {
-      "title": "Fakutori-TENOKE",
-      "url": "https://www.skidrowreloaded.com/fakutori-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Fakutori.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-19T08:55:41+00:00"
-    },
-    {
-      "title": "Dragons Treasure Tidy Up-TENOKE",
-      "url": "https://www.skidrowreloaded.com/dragons-treasure-tidy-up-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Dragons-Treasure-Tidy-Up.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-19T08:55:41+00:00"
-    },
-    {
-      "title": "PROHIBEAST v1.1.0-RUNE",
-      "url": "https://www.skidrowreloaded.com/prohibeast-v1-1-0-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/06/PROHIBEAST.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-19T08:55:41+00:00"
-    },
-    {
-      "title": "WolfQuest Anniversary Edition Tower Fall v3.0.1q-RUNE",
-      "url": "https://www.skidrowreloaded.com/wolfquest-anniversary-edition-tower-fall-v3-0-1q-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/08/WolfQuest-Anniversary-Edition.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-19T08:55:41+00:00"
     }
   ]
 }
