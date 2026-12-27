@@ -1,18 +1,41 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-27T02:25:50+00:00",
-  "last_success_at": "2026-12-27T02:15:52+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-27T02:31:01+00:00",
+  "last_success_at": "2026-12-27T02:31:01+00:00",
+  "status": "ok",
+  "source_type": "Page d'accueil HTML",
+  "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/?feed=rss2",
-    "HTML non interrogé (robots.txt : HTTP 415)"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Sker Ritual Inferno Edition-RUNE",
+      "url": "https://www.skidrowreloaded.com/sker-ritual-inferno-edition-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Sker-Ritual.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-27T02:31:01+00:00"
+    },
+    {
+      "title": "Dumpster Diving Simulator-TENOKE",
+      "url": "https://www.skidrowreloaded.com/dumpster-diving-simulator-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Dumpster-Diving-Simulator.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-27T02:31:01+00:00"
+    },
+    {
+      "title": "Tidy Up the Christmas Market-TENOKE",
+      "url": "https://www.skidrowreloaded.com/tidy-up-the-christmas-market-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Tidy-Up-the-Christmas-Market.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-27T02:31:01+00:00"
+    },
     {
       "title": "HELLDIVERS 2 v01.007.101.19155-P2P",
       "url": "https://www.skidrowreloaded.com/helldivers-2-v01-007-101-19155-p2p/",
@@ -1426,30 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/grime-definitive-edition-v1-3-5-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/09/GRIME-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-20T00:55:39+00:00"
-    },
-    {
-      "title": "Yet Another Zombie Survivors v1.0.2-P2P",
-      "url": "https://www.skidrowreloaded.com/yet-another-zombie-survivors-v1-0-2-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/04/Yet-Another-Zombie-Survivors-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-20T00:55:39+00:00"
-    },
-    {
-      "title": "Star Trek Outposts Unknown v2.0.1-P2P",
-      "url": "https://www.skidrowreloaded.com/star-trek-outposts-unknown-v2-0-1-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Star-Trek-Outposts-Unknown.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-20T00:55:39+00:00"
-    },
-    {
-      "title": "Solarpunk v1.4.2.308919-P2P",
-      "url": "https://www.skidrowreloaded.com/solarpunk-v1-4-2-308919-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/06/Solarpunk.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-20T00:55:39+00:00"
     }
