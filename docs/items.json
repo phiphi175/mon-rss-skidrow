@@ -1,18 +1,33 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-28T15:10:52+00:00",
-  "last_success_at": "2026-12-28T15:01:19+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-28T15:15:54+00:00",
+  "last_success_at": "2026-12-28T15:15:54+00:00",
+  "status": "ok",
+  "source_type": "Page d'accueil HTML",
+  "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/?feed=rss2",
-    "HTML : 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Dawn of the Abyss-RUNE",
+      "url": "https://www.skidrowreloaded.com/dawn-of-the-abyss-rune/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Dawn-of-the-Abyss.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-28T15:15:54+00:00"
+    },
+    {
+      "title": "City Bus Manager v2.7.13-P2P",
+      "url": "https://www.skidrowreloaded.com/city-bus-manager-v2-7-13-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/06/City-Bus-Manager-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-28T15:15:54+00:00"
+    },
     {
       "title": "Stay Live Ghost Viewers-TENOKE",
       "url": "https://www.skidrowreloaded.com/stay-live-ghost-viewers-tenoke/",
@@ -1434,22 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/gear-club-unlimited-3-v1-3-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Gear-Club-Unlimited-3.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-21T01:40:50+00:00"
-    },
-    {
-      "title": "Tour de France 2026 v1.9.5.1519-P2P",
-      "url": "https://www.skidrowreloaded.com/tour-de-france-2026-v1-9-5-1519-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/06/Tour-de-France-2026.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-21T01:40:50+00:00"
-    },
-    {
-      "title": "Scrap Mechanic v1.1.0-P2P",
-      "url": "https://www.skidrowreloaded.com/scrap-mechanic-v1-1-0-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Scrap-Mechanic.png",
       "image_checked_at": "",
       "first_seen": "2026-12-21T01:40:50+00:00"
     }
