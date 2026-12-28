@@ -1,18 +1,33 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-28T03:01:12+00:00",
-  "last_success_at": "2026-12-28T02:20:57+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-28T03:05:41+00:00",
+  "last_success_at": "2026-12-28T03:05:41+00:00",
+  "status": "ok",
+  "source_type": "Page d'accueil HTML",
+  "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
     "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/?feed=rss2",
-    "HTML : 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/"
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "The Chronicles Of Myrtana Archolos v2.0.2-P2P",
+      "url": "https://www.skidrowreloaded.com/the-chronicles-of-myrtana-archolos-v2-0-2-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/The-Chronicles-of-Myrtana-Archolos.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-28T03:05:41+00:00"
+    },
+    {
+      "title": "Silent Authority Blood and Bourbon Early Access",
+      "url": "https://www.skidrowreloaded.com/silent-authority-blood-and-bourbon-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Silent-Authority-Blood-and-Bourbon-1.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-28T03:05:41+00:00"
+    },
     {
       "title": "Mixtape v1.2-P2P",
       "url": "https://www.skidrowreloaded.com/mixtape-v1-2-p2p/",
@@ -30,18 +45,18 @@
       "first_seen": "2026-12-28T02:15:52+00:00"
     },
     {
-      "title": "Valheim v1.0.32-P2P",
-      "url": "https://www.skidrowreloaded.com/valheim-v1-0-32-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/09/Valheim-pc-free-download.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-28T02:15:52+00:00"
-    },
-    {
       "title": "Police Chief Simulator v5027-P2P",
       "url": "https://www.skidrowreloaded.com/police-chief-simulator-v5027-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Police-Chief-Simulator.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-28T02:15:52+00:00"
+    },
+    {
+      "title": "Valheim v1.0.32-P2P",
+      "url": "https://www.skidrowreloaded.com/valheim-v1-0-32-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/09/Valheim-pc-free-download.png",
       "image_checked_at": "",
       "first_seen": "2026-12-28T02:15:52+00:00"
     },
@@ -1436,22 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/10/Dispatch-pc-free-download.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-20T04:35:35+00:00"
-    },
-    {
-      "title": "HumanitZ v1.1Z-RUNE",
-      "url": "https://www.skidrowreloaded.com/humanitz-v1-1z-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/02/HumanitZ.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-20T04:31:03+00:00"
-    },
-    {
-      "title": "Age of Empires III Definitive Edition v19.18806-P2P",
-      "url": "https://www.skidrowreloaded.com/age-of-empires-iii-de-v19-18806-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Age-of-Empires-III-Definitive-Edition.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-20T03:35:39+00:00"
     }
   ]
 }
