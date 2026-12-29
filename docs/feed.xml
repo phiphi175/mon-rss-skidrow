@@ -5,9 +5,16 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Tue, 29 Dec 2026 04:40:49 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:45:52 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ghost of Tsushima DIRECTORS CUT v1053.9.1110.1020-RUNE</title>
+      <link>https://www.skidrowreloaded.com/ghost-of-tsushima-directors-cut-v1053-9-1110-1020-rune/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/ghost-of-tsushima-directors-cut-v1053-9-1110-1020-rune/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Ghost-of-Tsushima-Directors-Cut.png" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Ghost-of-Tsushima-Directors-Cut.png" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Watch Dogs 2 v1.017-P2P</title>
       <link>https://www.skidrowreloaded.com/watch-dogs-2-v1-017-p2p/</link>
@@ -1260,13 +1267,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/occupy-mars-the-game-v1-2-16-p2p/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/01/Occupy-Mars-The-Game.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/01/Occupy-Mars-The-Game.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Serious Sam Shatterverse v1.0.5-P2P</title>
-      <link>https://www.skidrowreloaded.com/serious-sam-shatterverse-v1-0-5-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/serious-sam-shatterverse-v1-0-5-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/08/Serious-Sam-Shatterverse.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/08/Serious-Sam-Shatterverse.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
