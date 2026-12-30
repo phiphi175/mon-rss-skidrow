@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-30T00:31:07+00:00",
-  "last_success_at": "2026-12-30T00:31:07+00:00",
+  "checked_at": "2026-12-30T00:35:43+00:00",
+  "last_success_at": "2026-12-30T00:35:43+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,70 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Tiny Eden v1.1.4-P2P",
+      "url": "https://www.skidrowreloaded.com/tiny-eden-v1-1-4-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Tiny-Eden.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T00:35:43+00:00"
+    },
+    {
+      "title": "Cairn v1.1.638-P2P",
+      "url": "https://www.skidrowreloaded.com/cairn-v1-1-638-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Cairn.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T00:35:43+00:00"
+    },
+    {
+      "title": "Terrible Lizards v1.0.45-P2P",
+      "url": "https://www.skidrowreloaded.com/terrible-lizards-v1-0-45-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Terrible-Lizards.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T00:35:43+00:00"
+    },
+    {
+      "title": "Fell And Sell v1.10.6-P2P",
+      "url": "https://www.skidrowreloaded.com/fell-and-sell-v1-10-6-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/08/Fell-and-Sell.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T00:35:43+00:00"
+    },
+    {
+      "title": "Polylithic v1.0.6-P2P",
+      "url": "https://www.skidrowreloaded.com/polylithic-v1-0-6-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/08/Polylithic.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T00:35:43+00:00"
+    },
+    {
+      "title": "ANOMALITH v20261223-P2P",
+      "url": "https://www.skidrowreloaded.com/anomalith-v20261223-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/ANOMALITH.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T00:35:43+00:00"
+    },
+    {
+      "title": "ASYLUM v1.6.0-P2P",
+      "url": "https://www.skidrowreloaded.com/asylum-v1-6-0-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/03/ASYLUM-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T00:35:43+00:00"
+    },
+    {
+      "title": "CAPTAIN TSUBASA 2 WORLD FIGHTERS v1.06-P2P",
+      "url": "https://www.skidrowreloaded.com/captain-tsubasa-2-world-fighters-v106-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/08/CAPTAIN-TSUBASA-2-WORLD-FIGHTERS.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T00:35:43+00:00"
+    },
     {
       "title": "Dungeon Defenders Awakened Act 6-RUNE",
       "url": "https://www.skidrowreloaded.com/dungeon-defenders-awakened-act-6-rune/",
@@ -1387,70 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/ICARUS.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-22T02:10:52+00:00"
-    },
-    {
-      "title": "Ship Graveyard Simulator 2 v13911-P2P",
-      "url": "https://www.skidrowreloaded.com/ship-graveyard-simulator-2-v13911-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/12/Ship-Graveyard-Simulator-2-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-22T02:10:52+00:00"
-    },
-    {
-      "title": "Palworld v1.1.1.106792-P2P",
-      "url": "https://www.skidrowreloaded.com/palworld-v1-1-1-106792-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/01/Palworld-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-22T00:45:49+00:00"
-    },
-    {
-      "title": "inZOI v0.12.3 Early Access",
-      "url": "https://www.skidrowreloaded.com/inzoi-v0-12-3-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/03/inZOI-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-22T00:45:49+00:00"
-    },
-    {
-      "title": "Olympius v1.0.20f1-P2P",
-      "url": "https://www.skidrowreloaded.com/olympius-v1-0-20f1-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Olympius.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-22T00:45:49+00:00"
-    },
-    {
-      "title": "Quarantine Zone The Last Check v2.1.3064-P2P",
-      "url": "https://www.skidrowreloaded.com/quarantine-zone-the-last-check-v2-1-3064-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/01/Quarantine-Zone-The-Last-Check-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-22T00:45:49+00:00"
-    },
-    {
-      "title": "Warhammer 40000 Rogue Trader v1.7.2.2442-P2P",
-      "url": "https://www.skidrowreloaded.com/warhammer-40000-rogue-trader-v1-7-2-2442-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/12/Warhammer-40000-Rogue-Trader-download-pc-free.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-22T00:45:49+00:00"
-    },
-    {
-      "title": "Dune Awakening v1.6.05.1.2207598-P2P",
-      "url": "https://www.skidrowreloaded.com/dune-awakening-v1-6-05-1-2207598-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Dune-Awakening-pc.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-22T00:45:49+00:00"
-    },
-    {
-      "title": "Quasimorph v1.1.624s-P2P",
-      "url": "https://www.skidrowreloaded.com/quasimorph-v1-1-624s-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Quasimorph.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-22T00:45:49+00:00"
     }
   ]
 }
