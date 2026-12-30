@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-30T00:35:43+00:00",
-  "last_success_at": "2026-12-30T00:35:43+00:00",
+  "checked_at": "2026-12-30T00:40:47+00:00",
+  "last_success_at": "2026-12-30T00:40:47+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,70 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Kitchen Tidy-TENOKE",
+      "url": "https://www.skidrowreloaded.com/kitchen-tidy-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Kitchen-Tidy.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T00:40:47+00:00"
+    },
+    {
+      "title": "Path of Damned-TENOKE",
+      "url": "https://www.skidrowreloaded.com/path-of-damned-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Path-of-Damned.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T00:40:47+00:00"
+    },
+    {
+      "title": "AFTERMATH Bunker Trader-TENOKE",
+      "url": "https://www.skidrowreloaded.com/aftermath-bunker-trader-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/AFTERMATH-Bunker-Trader.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T00:40:47+00:00"
+    },
+    {
+      "title": "Pick All the Cotton-TENOKE",
+      "url": "https://www.skidrowreloaded.com/pick-all-the-cotton-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Pick-All-the-Cotton.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T00:40:47+00:00"
+    },
+    {
+      "title": "Not My Dad-TENOKE",
+      "url": "https://www.skidrowreloaded.com/not-my-dad-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Not-My-Dad.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T00:40:47+00:00"
+    },
+    {
+      "title": "Tales of Eternia Remastered v2.2.0-P2P",
+      "url": "https://www.skidrowreloaded.com/tales-of-eternia-remastered-v2-2-0-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Tales-of-Eternia-Remastered.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T00:40:47+00:00"
+    },
+    {
+      "title": "Cohen 1939 v1.0.2-P2P",
+      "url": "https://www.skidrowreloaded.com/cohen-1939-v1-0-2-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Cohen-1939.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T00:40:47+00:00"
+    },
+    {
+      "title": "Mirthwood v1.2.14-P2P",
+      "url": "https://www.skidrowreloaded.com/mirthwood-v1-2-14-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Mirthwood.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T00:40:47+00:00"
+    },
     {
       "title": "Tiny Eden v1.1.4-P2P",
       "url": "https://www.skidrowreloaded.com/tiny-eden-v1-1-4-p2p/",
@@ -1387,70 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/ICBM-Escalation-Assassins-Mace.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-22T11:10:50+00:00"
-    },
-    {
-      "title": "Assetto Corsa EVO v0.10.2 Early Access",
-      "url": "https://www.skidrowreloaded.com/assetto-corsa-evo-v0-10-2-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Assetto-Corsa-EVO.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-22T11:10:50+00:00"
-    },
-    {
-      "title": "Wreckfest 2 v0.385103 Early Access",
-      "url": "https://www.skidrowreloaded.com/wreckfest-2-v0-385103-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/03/Wreckfest-2-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-22T11:10:50+00:00"
-    },
-    {
-      "title": "Age of Reforging The Freelands v1.40b-P2P",
-      "url": "https://www.skidrowreloaded.com/age-of-reforging-the-freelands-v1-40b-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/04/Age-of-Reforging-The-Freelands-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-22T03:31:04+00:00"
-    },
-    {
-      "title": "Pokemon Legends Z-A v2.0.2-P2P",
-      "url": "https://www.skidrowreloaded.com/pokemon-legends-z-a-v2-0-2-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Pokemon-Legends-Z-A.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-22T03:31:04+00:00"
-    },
-    {
-      "title": "Luigis Mansion 3 v1.4.0-P2P",
-      "url": "https://www.skidrowreloaded.com/luigis-mansion-3-v1-4-0-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Luigis-Mansion-3.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-22T03:31:04+00:00"
-    },
-    {
-      "title": "Donkey Kong Country Tropical Freeze v1.0.2-P2P",
-      "url": "https://www.skidrowreloaded.com/donkey-kong-country-tropical-freeze-v1-0-2-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Donkey-Kong-Country-Tropical-Freeze.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-22T03:31:04+00:00"
-    },
-    {
-      "title": "Mario Kart World v1.9.0-P2P",
-      "url": "https://www.skidrowreloaded.com/mario-kart-world-v1-9-0-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Mario-Kart-World.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-22T03:31:04+00:00"
-    },
-    {
-      "title": "ICARUS v3.1.1.161784-P2P",
-      "url": "https://www.skidrowreloaded.com/icarus-v3-1-1-161784-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/ICARUS.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-22T02:10:52+00:00"
     }
   ]
 }
