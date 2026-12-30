@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-30T23:35:43+00:00",
-  "last_success_at": "2026-12-30T23:35:43+00:00",
+  "checked_at": "2026-12-30T23:40:55+00:00",
+  "last_success_at": "2026-12-30T23:40:55+00:00",
   "status": "ok",
   "source_type": "RSS : https://www.skidrowreloaded.com/feed/",
   "message": "10 articles trouvés ; 180 conservés.",
@@ -10,6 +10,14 @@
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée"
   ],
   "items": [
+    {
+      "title": "Watch Dogs Complete Edition v1.06.329-Repack",
+      "url": "https://www.skidrowreloaded.com/watch-dogs-complete-edition-v1-06-329-repack/",
+      "published": "2026-12-30T23:36:23+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/04/Watch-Dogs-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T23:40:55+00:00"
+    },
     {
       "title": "The Backrooms Threshold v0.11.0",
       "url": "https://www.skidrowreloaded.com/the-backrooms-threshold-v0-11-0/",
@@ -1441,14 +1449,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Mario-Rabbids-Kingdom-Battle.png",
       "image_checked_at": "",
       "first_seen": "2026-12-24T01:05:42+00:00"
-    },
-    {
-      "title": "Project Hunt Arctic-RUNE",
-      "url": "https://www.skidrowreloaded.com/project-hunt-arctic-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Project-Hunt-Arctic.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-23T18:31:06+00:00"
     }
   ]
 }
