@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-30T00:40:47+00:00",
-  "last_success_at": "2026-12-30T00:40:47+00:00",
+  "checked_at": "2026-12-30T00:45:50+00:00",
+  "last_success_at": "2026-12-30T00:45:50+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,22 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
   ],
   "items": [
+    {
+      "title": "Watch Dogs Legion v1.6.3-MDT",
+      "url": "https://www.skidrowreloaded.com/watch-dogs-legion-v1-6-3-mdt/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Watch-Dogs-Legion.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T00:45:50+00:00"
+    },
+    {
+      "title": "South Park The Fractured But Whole-MDT",
+      "url": "https://www.skidrowreloaded.com/south-park-the-fractured-but-whole-mdt/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/South-Park-The-Fractured-But-Whole.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T00:45:50+00:00"
+    },
     {
       "title": "Kitchen Tidy-TENOKE",
       "url": "https://www.skidrowreloaded.com/kitchen-tidy-tenoke/",
@@ -1433,22 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/just-place-it-tidy-up-the-cozy-house-tenoke/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Just-Place-It-Tidy-Up-the-Cozy-House.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-22T11:10:50+00:00"
-    },
-    {
-      "title": "Dimhaven The Lost Source Extended Edition-RUNE",
-      "url": "https://www.skidrowreloaded.com/dimhaven-the-lost-source-extended-edition-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/06/Dimhaven-The-Lost-Source.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-22T11:10:50+00:00"
-    },
-    {
-      "title": "ICBM Escalation Assassins Mace-SKIDROW",
-      "url": "https://www.skidrowreloaded.com/icbm-escalation-assassins-mace-skidrow/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/ICBM-Escalation-Assassins-Mace.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-22T11:10:50+00:00"
     }

@@ -5,9 +5,23 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:40:47 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:45:50 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Watch Dogs Legion v1.6.3-MDT</title>
+      <link>https://www.skidrowreloaded.com/watch-dogs-legion-v1-6-3-mdt/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/watch-dogs-legion-v1-6-3-mdt/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Watch-Dogs-Legion.png" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Watch-Dogs-Legion.png" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>South Park The Fractured But Whole-MDT</title>
+      <link>https://www.skidrowreloaded.com/south-park-the-fractured-but-whole-mdt/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/south-park-the-fractured-but-whole-mdt/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/South-Park-The-Fractured-But-Whole.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/South-Park-The-Fractured-But-Whole.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Kitchen Tidy-TENOKE</title>
       <link>https://www.skidrowreloaded.com/kitchen-tidy-tenoke/</link>
@@ -1253,20 +1267,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/just-place-it-tidy-up-the-cozy-house-tenoke/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Just-Place-It-Tidy-Up-the-Cozy-House.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Just-Place-It-Tidy-Up-the-Cozy-House.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Dimhaven The Lost Source Extended Edition-RUNE</title>
-      <link>https://www.skidrowreloaded.com/dimhaven-the-lost-source-extended-edition-rune/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/dimhaven-the-lost-source-extended-edition-rune/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/06/Dimhaven-The-Lost-Source.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/06/Dimhaven-The-Lost-Source.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ICBM Escalation Assassins Mace-SKIDROW</title>
-      <link>https://www.skidrowreloaded.com/icbm-escalation-assassins-mace-skidrow/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/icbm-escalation-assassins-mace-skidrow/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/ICBM-Escalation-Assassins-Mace.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/ICBM-Escalation-Assassins-Mace.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
