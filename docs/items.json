@@ -1,16 +1,13 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-30T20:01:29+00:00",
-  "last_success_at": "2026-12-30T19:55:43+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-30T20:05:43+00:00",
+  "last_success_at": "2026-12-30T20:05:43+00:00",
+  "status": "ok",
+  "source_type": "RSS : https://www.skidrowreloaded.com/feed/",
+  "message": "10 articles trouvés ; 180 conservés.",
   "errors": [
-    "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
-    "RSS https://www.skidrowreloaded.com/feed/: 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/?feed=rss2",
-    "HTML : 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/"
+    "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée"
   ],
   "items": [
     {
