@@ -1,18 +1,95 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-30T12:41:13+00:00",
-  "last_success_at": "2026-12-30T12:35:39+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-30T12:45:53+00:00",
+  "last_success_at": "2026-12-30T12:45:53+00:00",
+  "status": "ok",
+  "source_type": "RSS : https://www.skidrowreloaded.com/feed/",
+  "message": "10 articles trouvés ; 180 conservés.",
   "errors": [
-    "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
-    "RSS https://www.skidrowreloaded.com/feed/: 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/?feed=rss2",
-    "HTML non interrogé (robots.txt : HTTP 415)"
+    "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée"
   ],
   "items": [
+    {
+      "title": "Do the Dishes Tidy Up the Restaurant Build 27765627",
+      "url": "https://www.skidrowreloaded.com/do-the-dishes-tidy-up-the-restaurant-build-27765627/",
+      "published": "2026-12-30T12:39:41+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Do-the-Dishes-Tidy-Up-the-Restaurant.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T12:45:53+00:00"
+    },
+    {
+      "title": "Drain The Pool Build 27761977",
+      "url": "https://www.skidrowreloaded.com/drain-the-pool-build-27761977/",
+      "published": "2026-12-30T12:39:40+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Drain-The-Pool.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T12:45:53+00:00"
+    },
+    {
+      "title": "Night of the Idle Horde Build 27159797",
+      "url": "https://www.skidrowreloaded.com/night-of-the-idle-horde-build-27159797/",
+      "published": "2026-12-30T12:39:37+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Night-of-the-Idle-Horde.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T12:45:53+00:00"
+    },
+    {
+      "title": "That pricing Man Build 27764258",
+      "url": "https://www.skidrowreloaded.com/that-pricing-man-build-27764258/",
+      "published": "2026-12-30T12:39:36+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/That-pricing-Man.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T12:45:53+00:00"
+    },
+    {
+      "title": "10 Billion Mosquitoes Build 27765209",
+      "url": "https://www.skidrowreloaded.com/10-billion-mosquitoes-build-27765209/",
+      "published": "2026-12-30T12:39:35+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/10-Billion-Mosquitoes.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T12:45:53+00:00"
+    },
+    {
+      "title": "Planet Eater Build 27704276",
+      "url": "https://www.skidrowreloaded.com/planet-eater-build-27704276/",
+      "published": "2026-12-30T12:39:35+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Planet-Eater.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T12:45:53+00:00"
+    },
+    {
+      "title": "Unhistorical Warfare v1.0.11",
+      "url": "https://www.skidrowreloaded.com/unhistorical-warfare-v1-0-11/",
+      "published": "2026-12-30T12:39:35+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Unhistorical-Warfare.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T12:45:53+00:00"
+    },
+    {
+      "title": "Sugar Shatter Build 25524756",
+      "url": "https://www.skidrowreloaded.com/sugar-shatter-build-25524756/",
+      "published": "2026-12-30T12:39:35+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Sugar-Shatter.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T12:45:53+00:00"
+    },
+    {
+      "title": "Cloud Town Build 27719459",
+      "url": "https://www.skidrowreloaded.com/cloud-town-build-27719459/",
+      "published": "2026-12-30T12:39:34+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Cloud-Town.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T12:45:53+00:00"
+    },
+    {
+      "title": "LIVORA Build 27709508",
+      "url": "https://www.skidrowreloaded.com/livora-build-27709508/",
+      "published": "2026-12-30T12:39:33+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/LIVORA.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T12:45:53+00:00"
+    },
     {
       "title": "Watch Dogs Legion v1.6.3-MDT",
       "url": "https://www.skidrowreloaded.com/watch-dogs-legion-v1-6-3-mdt/",
@@ -1372,86 +1449,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/08/BRIGANDINE-ABYSS.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-23T01:25:41+00:00"
-    },
-    {
-      "title": "Diplomacy is Not an Option v1.0.225-P2P",
-      "url": "https://www.skidrowreloaded.com/diplomacy-is-not-an-option-v1-0-225-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/10/Diplomacy-is-Not-an-Option-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-23T01:25:41+00:00"
-    },
-    {
-      "title": "FortressCraft Phoenix Early Access",
-      "url": "https://www.skidrowreloaded.com/fortresscraft-phoenix-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/FortressCraft-Phoenix-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-22T16:15:52+00:00"
-    },
-    {
-      "title": "Pathologic 3 v64163-RUNE",
-      "url": "https://www.skidrowreloaded.com/pathologic-3-v64163-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/01/Pathologic-3-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-22T15:15:56+00:00"
-    },
-    {
-      "title": "Fearwoods Early Access",
-      "url": "https://www.skidrowreloaded.com/fearwoods-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Fearwoods.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-22T14:40:47+00:00"
-    },
-    {
-      "title": "Age of Water-RUNE",
-      "url": "https://www.skidrowreloaded.com/age-of-water-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Age-of-Water.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-22T11:15:50+00:00"
-    },
-    {
-      "title": "Car Mechanic Simulator 2021 Cabrio-RUNE",
-      "url": "https://www.skidrowreloaded.com/car-mechanic-simulator-2021-cabrio-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/03/Car-Mechanic-Simulator-2021-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-22T11:10:50+00:00"
-    },
-    {
-      "title": "Avatar Legends The Fighting Game Tagah-RUNE",
-      "url": "https://www.skidrowreloaded.com/avatar-legends-the-fighting-game-tagah-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2018/06/logoo.png",
-      "image_checked_at": "2026-12-22T11:10:50+00:00",
-      "first_seen": "2026-12-22T11:10:50+00:00"
-    },
-    {
-      "title": "Oomis Nook-TENOKE",
-      "url": "https://www.skidrowreloaded.com/oomis-nook-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Oomis-Nook.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-22T11:10:50+00:00"
-    },
-    {
-      "title": "Cash And Stash A Vaultkeeper Story-TENOKE",
-      "url": "https://www.skidrowreloaded.com/cash-and-stash-a-vaultkeeper-story-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Cash-and-Stash-A-Vaultkeeper-Story.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-22T11:10:50+00:00"
-    },
-    {
-      "title": "Just Place It Tidy Up the Cozy House-TENOKE",
-      "url": "https://www.skidrowreloaded.com/just-place-it-tidy-up-the-cozy-house-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Just-Place-It-Tidy-Up-the-Cozy-House.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-22T11:10:50+00:00"
     }
   ]
 }
