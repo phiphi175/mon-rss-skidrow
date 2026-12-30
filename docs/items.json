@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-30T14:50:58+00:00",
-  "last_success_at": "2026-12-30T14:50:58+00:00",
+  "checked_at": "2026-12-30T14:55:41+00:00",
+  "last_success_at": "2026-12-30T14:55:41+00:00",
   "status": "ok",
   "source_type": "RSS : https://www.skidrowreloaded.com/feed/",
   "message": "10 articles trouvés ; 180 conservés.",
@@ -10,6 +10,86 @@
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée"
   ],
   "items": [
+    {
+      "title": "Biathlon Manager 2027 Build 27761601",
+      "url": "https://www.skidrowreloaded.com/biathlon-manager-2027-build-27761601/",
+      "published": "2026-12-30T14:51:18+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Biathlon-Manager-2027.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T14:55:41+00:00"
+    },
+    {
+      "title": "AI Startup Simulator v2.2.9",
+      "url": "https://www.skidrowreloaded.com/ai-startup-simulator-v2-2-9/",
+      "published": "2026-12-30T14:51:17+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/AI-Startup-Simulator.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T14:55:41+00:00"
+    },
+    {
+      "title": "Dumpster Diving Simulator Build 27731326",
+      "url": "https://www.skidrowreloaded.com/dumpster-diving-simulator-build-27731326/",
+      "published": "2026-12-30T14:51:14+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Dumpster-Diving-Simulator.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T14:55:41+00:00"
+    },
+    {
+      "title": "Night Crew Build 27484144",
+      "url": "https://www.skidrowreloaded.com/night-crew-build-27484144/",
+      "published": "2026-12-30T14:51:12+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Night-Crew.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T14:55:41+00:00"
+    },
+    {
+      "title": "Touhou Lost Branch of Legend Build 25866250",
+      "url": "https://www.skidrowreloaded.com/touhou-lost-branch-of-legend-build-25866250/",
+      "published": "2026-12-30T14:51:12+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/12/Touhou-Lost-Branch-of-Legend-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T14:55:41+00:00"
+    },
+    {
+      "title": "Airport Control 27 Build 27761430",
+      "url": "https://www.skidrowreloaded.com/airport-control-27-build-27761430/",
+      "published": "2026-12-30T14:51:11+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Airport-Control-27.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T14:55:41+00:00"
+    },
+    {
+      "title": "Cranked Build 27520390",
+      "url": "https://www.skidrowreloaded.com/cranked-build-27520390/",
+      "published": "2026-12-30T14:51:10+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Cranked.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T14:55:41+00:00"
+    },
+    {
+      "title": "The Guild 2 Renaissance v5.0e-Razor1911",
+      "url": "https://www.skidrowreloaded.com/the-guild-2-renaissance-v5-0e-razor1911/",
+      "published": "2026-12-30T14:51:10+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/07/The-Guild-2-Renaissance-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T14:55:41+00:00"
+    },
+    {
+      "title": "Doujin Shop Simulator Build 27641592",
+      "url": "https://www.skidrowreloaded.com/doujin-shop-simulator-build-27641592/",
+      "published": "2026-12-30T14:51:09+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Doujin-Shop-Simulator.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T14:55:41+00:00"
+    },
+    {
+      "title": "Finnish Cottage Simulator Build 27764050",
+      "url": "https://www.skidrowreloaded.com/finnish-cottage-simulator-build-27764050/",
+      "published": "2026-12-30T14:51:08+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/11/Finnish-Cottage-Simulator-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T14:55:41+00:00"
+    },
     {
       "title": "Do the Dishes Tidy Up the Restaurant Build 27765627",
       "url": "https://www.skidrowreloaded.com/do-the-dishes-tidy-up-the-restaurant-build-27765627/",
@@ -1369,86 +1449,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Mr-Sleepy-Man.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-23T03:01:22+00:00"
-    },
-    {
-      "title": "The Seance of Blake Manor v1.1.221.646r-TENOKE",
-      "url": "https://www.skidrowreloaded.com/the-seance-of-blake-manor-v1-1-221-646r-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/10/The-Seance-of-Blake-Manor.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-23T03:01:22+00:00"
-    },
-    {
-      "title": "Onirism v20261222-P2P",
-      "url": "https://www.skidrowreloaded.com/onirism-v20261222-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/10/Onirism-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-23T03:01:22+00:00"
-    },
-    {
-      "title": "Decisive Campaigns Twilight In The East-SKIDROW",
-      "url": "https://www.skidrowreloaded.com/decisive-campaigns-twilight-in-the-east-skidrow/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Decisive-Campaigns-Twilight-In-The-East.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-23T01:25:41+00:00"
-    },
-    {
-      "title": "Tape to Tape v1.0.0.14091-P2P",
-      "url": "https://www.skidrowreloaded.com/tape-to-tape-v1-0-0-14091-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/05/Tape-to-Tape-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-23T01:25:41+00:00"
-    },
-    {
-      "title": "JDM Japanese Drift Master v1.4.353.1-P2P",
-      "url": "https://www.skidrowreloaded.com/jdm-japanese-drift-master-v1-4-353-1-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/05/JDM-Japanese-Drift-Master-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-23T01:25:41+00:00"
-    },
-    {
-      "title": "Spin Rhythm XD v20261218-P2P",
-      "url": "https://www.skidrowreloaded.com/spin-rhythm-xd-v20261218-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/03/Spin-Rhythm-XD-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-23T01:25:41+00:00"
-    },
-    {
-      "title": "Warrior Cats Clans of the Forest v1.3-P2P",
-      "url": "https://www.skidrowreloaded.com/warrior-cats-clans-of-the-forest-v1-3-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Warrior-Cats-Clans-of-the-Forest.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-23T01:25:41+00:00"
-    },
-    {
-      "title": "Pluto v1.1.1.5-P2P",
-      "url": "https://www.skidrowreloaded.com/pluto-v1-1-1-5-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Pluto.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-23T01:25:41+00:00"
-    },
-    {
-      "title": "Door Kickers 2 v1.16-P2P",
-      "url": "https://www.skidrowreloaded.com/door-kickers-2-v1-16-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/02/Door-Kickers-2-Task-Force-North.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-23T01:25:41+00:00"
-    },
-    {
-      "title": "BRIGANDINE ABYSS v20261218-P2P",
-      "url": "https://www.skidrowreloaded.com/brigandine-abyss-v20261218-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/08/BRIGANDINE-ABYSS.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-23T01:25:41+00:00"
     }
   ]
 }
