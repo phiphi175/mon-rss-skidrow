@@ -1,21 +1,19 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-30T04:25:42+00:00",
-  "last_success_at": "2026-12-30T04:25:42+00:00",
+  "checked_at": "2026-12-30T04:31:06+00:00",
+  "last_success_at": "2026-12-30T04:31:06+00:00",
   "status": "ok",
-  "source_type": "Page d'accueil HTML",
-  "message": "9 articles trouvés ; 180 conservés.",
+  "source_type": "RSS : https://www.skidrowreloaded.com/feed/",
+  "message": "10 articles trouvés ; 180 conservés.",
   "errors": [
-    "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
-    "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/"
+    "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée"
   ],
   "items": [
     {
       "title": "Watch Dogs Legion v1.6.3-MDT",
       "url": "https://www.skidrowreloaded.com/watch-dogs-legion-v1-6-3-mdt/",
-      "published": "",
+      "published": "2026-12-30T00:44:00+00:00",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Watch-Dogs-Legion.png",
       "image_checked_at": "",
       "first_seen": "2026-12-30T00:45:50+00:00"
@@ -23,7 +21,7 @@
     {
       "title": "South Park The Fractured But Whole-MDT",
       "url": "https://www.skidrowreloaded.com/south-park-the-fractured-but-whole-mdt/",
-      "published": "",
+      "published": "2026-12-30T00:42:54+00:00",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/South-Park-The-Fractured-But-Whole.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-30T00:45:50+00:00"
@@ -31,7 +29,7 @@
     {
       "title": "Kitchen Tidy-TENOKE",
       "url": "https://www.skidrowreloaded.com/kitchen-tidy-tenoke/",
-      "published": "",
+      "published": "2026-12-30T00:40:19+00:00",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Kitchen-Tidy.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-30T00:40:47+00:00"
@@ -39,7 +37,7 @@
     {
       "title": "Path of Damned-TENOKE",
       "url": "https://www.skidrowreloaded.com/path-of-damned-tenoke/",
-      "published": "",
+      "published": "2026-12-30T00:40:05+00:00",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Path-of-Damned.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-30T00:40:47+00:00"
@@ -47,7 +45,7 @@
     {
       "title": "AFTERMATH Bunker Trader-TENOKE",
       "url": "https://www.skidrowreloaded.com/aftermath-bunker-trader-tenoke/",
-      "published": "",
+      "published": "2026-12-30T00:39:50+00:00",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/AFTERMATH-Bunker-Trader.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-30T00:40:47+00:00"
@@ -55,7 +53,7 @@
     {
       "title": "Pick All the Cotton-TENOKE",
       "url": "https://www.skidrowreloaded.com/pick-all-the-cotton-tenoke/",
-      "published": "",
+      "published": "2026-12-30T00:39:29+00:00",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Pick-All-the-Cotton.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-30T00:40:47+00:00"
@@ -63,7 +61,7 @@
     {
       "title": "Not My Dad-TENOKE",
       "url": "https://www.skidrowreloaded.com/not-my-dad-tenoke/",
-      "published": "",
+      "published": "2026-12-30T00:39:27+00:00",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Not-My-Dad.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-30T00:40:47+00:00"
@@ -71,7 +69,7 @@
     {
       "title": "Tales of Eternia Remastered v2.2.0-P2P",
       "url": "https://www.skidrowreloaded.com/tales-of-eternia-remastered-v2-2-0-p2p/",
-      "published": "",
+      "published": "2026-12-30T00:38:17+00:00",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Tales-of-Eternia-Remastered.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-30T00:40:47+00:00"
@@ -79,7 +77,7 @@
     {
       "title": "Cohen 1939 v1.0.2-P2P",
       "url": "https://www.skidrowreloaded.com/cohen-1939-v1-0-2-p2p/",
-      "published": "",
+      "published": "2026-12-30T00:36:28+00:00",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Cohen-1939.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-30T00:40:47+00:00"
@@ -87,7 +85,7 @@
     {
       "title": "Mirthwood v1.2.14-P2P",
       "url": "https://www.skidrowreloaded.com/mirthwood-v1-2-14-p2p/",
-      "published": "",
+      "published": "2026-12-30T00:36:19+00:00",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Mirthwood.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-30T00:40:47+00:00"
