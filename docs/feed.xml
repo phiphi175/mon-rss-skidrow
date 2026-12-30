@@ -5,9 +5,17 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 30 Dec 2026 15:05:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:10:51 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Fast Food Simulator Build 27758547</title>
+      <link>https://www.skidrowreloaded.com/fast-food-simulator-build-27758547/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/fast-food-simulator-build-27758547/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2024/12/Fast-Food-Simulator-pc-free-download.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2024/12/Fast-Food-Simulator-pc-free-download.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+      <pubDate>Wed, 30 Dec 2026 15:07:43 +0000</pubDate>
+    </item>
     <item>
       <title>Biathlon Manager 2027 Build 27761601</title>
       <link>https://www.skidrowreloaded.com/biathlon-manager-2027-build-27761601/</link>
@@ -1290,13 +1298,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/lost-and-found-co-v1-2-3-tenoke/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Lost-and-Found-Co.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Lost-and-Found-Co.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Mr Sleepy Man Fan Pak-TENOKE</title>
-      <link>https://www.skidrowreloaded.com/mr-sleepy-man-fan-pak-tenoke/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/mr-sleepy-man-fan-pak-tenoke/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Mr-Sleepy-Man.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Mr-Sleepy-Man.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-30T15:05:44+00:00",
-  "last_success_at": "2026-12-30T15:05:44+00:00",
+  "checked_at": "2026-12-30T15:10:51+00:00",
+  "last_success_at": "2026-12-30T15:10:51+00:00",
   "status": "ok",
   "source_type": "RSS : https://www.skidrowreloaded.com/feed/",
   "message": "10 articles trouvés ; 180 conservés.",
@@ -10,6 +10,14 @@
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée"
   ],
   "items": [
+    {
+      "title": "Fast Food Simulator Build 27758547",
+      "url": "https://www.skidrowreloaded.com/fast-food-simulator-build-27758547/",
+      "published": "2026-12-30T15:07:43+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/12/Fast-Food-Simulator-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T15:10:51+00:00"
+    },
     {
       "title": "Biathlon Manager 2027 Build 27761601",
       "url": "https://www.skidrowreloaded.com/biathlon-manager-2027-build-27761601/",
@@ -1439,14 +1447,6 @@
       "url": "https://www.skidrowreloaded.com/lost-and-found-co-v1-2-3-tenoke/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Lost-and-Found-Co.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-23T03:01:22+00:00"
-    },
-    {
-      "title": "Mr Sleepy Man Fan Pak-TENOKE",
-      "url": "https://www.skidrowreloaded.com/mr-sleepy-man-fan-pak-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Mr-Sleepy-Man.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-23T03:01:22+00:00"
     }
