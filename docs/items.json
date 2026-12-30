@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-30T23:25:42+00:00",
-  "last_success_at": "2026-12-30T23:25:42+00:00",
+  "checked_at": "2026-12-30T23:31:12+00:00",
+  "last_success_at": "2026-12-30T23:31:12+00:00",
   "status": "ok",
   "source_type": "RSS : https://www.skidrowreloaded.com/feed/",
   "message": "10 articles trouvés ; 180 conservés.",
@@ -10,6 +10,62 @@
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée"
   ],
   "items": [
+    {
+      "title": "The Backrooms Threshold v0.11.0",
+      "url": "https://www.skidrowreloaded.com/the-backrooms-threshold-v0-11-0/",
+      "published": "2026-12-30T23:28:43+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/The-Backrooms-Threshold.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T23:31:12+00:00"
+    },
+    {
+      "title": "Reincarnation Insurance Program Build 27727837",
+      "url": "https://www.skidrowreloaded.com/reincarnation-insurance-program-build-27727837/",
+      "published": "2026-12-30T23:28:41+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/01/R.I.P-Reincarnation-Insurance-Program.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T23:31:12+00:00"
+    },
+    {
+      "title": "Magical Girl Witch Trials v1.1.2",
+      "url": "https://www.skidrowreloaded.com/magical-girl-witch-trials-v1-1-2/",
+      "published": "2026-12-30T23:28:40+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/09/Magical-Girl-Witch-Trial.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T23:31:12+00:00"
+    },
+    {
+      "title": "OUTBRK Build 26858774",
+      "url": "https://www.skidrowreloaded.com/outbrk-build-26858774/",
+      "published": "2026-12-30T23:28:40+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/06/OUTBRK-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T23:31:12+00:00"
+    },
+    {
+      "title": "The Red Bells Lament Build 27309996",
+      "url": "https://www.skidrowreloaded.com/the-red-bells-lament-build-27309996/",
+      "published": "2026-12-30T23:28:39+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/The-Red-Bells-Lament.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T23:31:12+00:00"
+    },
+    {
+      "title": "The Tram Build 27761615",
+      "url": "https://www.skidrowreloaded.com/the-tram-build-27761615/",
+      "published": "2026-12-30T23:28:39+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/The-Tram.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T23:31:12+00:00"
+    },
+    {
+      "title": "Total Conflict Resistance Build 27752093",
+      "url": "https://www.skidrowreloaded.com/total-conflict-resistance-build-27752093/",
+      "published": "2026-12-30T23:28:39+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/04/Total-Conflict-Resistance-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-30T23:31:12+00:00"
+    },
     {
       "title": "Fast Food Simulator Build 27758547",
       "url": "https://www.skidrowreloaded.com/fast-food-simulator-build-27758547/",
@@ -1393,62 +1449,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Project-Hunt-Arctic.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-23T18:31:06+00:00"
-    },
-    {
-      "title": "Scary Trucker-P2P",
-      "url": "https://www.skidrowreloaded.com/scary-trucker-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Scary-Trucker.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-23T15:20:53+00:00"
-    },
-    {
-      "title": "Resident Evil Requiem-RUNE",
-      "url": "https://www.skidrowreloaded.com/resident-evil-requiem-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Resident-Evil-Requiem.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-23T07:50:51+00:00"
-    },
-    {
-      "title": "Attack on Titan 3 v20261222-P2P",
-      "url": "https://www.skidrowreloaded.com/attack-on-titan-3-v20261222-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Attack-on-Titan-3.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-23T06:15:46+00:00"
-    },
-    {
-      "title": "Sudden Strike 5 v1.11.29728-P2P",
-      "url": "https://www.skidrowreloaded.com/sudden-strike-5-v1-11-29728-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/04/Sudden-Strike-5.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-23T06:15:46+00:00"
-    },
-    {
-      "title": "Mud and Blood-TENOKE",
-      "url": "https://www.skidrowreloaded.com/mud-and-blood-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Mud-and-Blood.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-23T03:01:22+00:00"
-    },
-    {
-      "title": "FIND ALL 10 Greece-TENOKE",
-      "url": "https://www.skidrowreloaded.com/find-all-10-greece-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/FIND-ALL-10-Greece.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-23T03:01:22+00:00"
-    },
-    {
-      "title": "Lost and Found Co v1.2.3-TENOKE",
-      "url": "https://www.skidrowreloaded.com/lost-and-found-co-v1-2-3-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Lost-and-Found-Co.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-23T03:01:22+00:00"
     }
   ]
 }
