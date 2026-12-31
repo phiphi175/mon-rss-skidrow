@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-31T03:20:50+00:00",
-  "last_success_at": "2026-12-31T03:20:50+00:00",
+  "checked_at": "2026-12-31T03:25:42+00:00",
+  "last_success_at": "2026-12-31T03:25:42+00:00",
   "status": "ok",
   "source_type": "RSS : https://www.skidrowreloaded.com/feed/",
   "message": "10 articles trouvés ; 180 conservés.",
@@ -10,6 +10,14 @@
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée"
   ],
   "items": [
+    {
+      "title": "Soulmask v1.1.15-P2P",
+      "url": "https://www.skidrowreloaded.com/soulmask-v1-1-15-p2p/",
+      "published": "2026-12-31T03:22:46+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/04/Soulmask.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-31T03:25:42+00:00"
+    },
     {
       "title": "Train Station Staff Simulator-TENOKE",
       "url": "https://www.skidrowreloaded.com/train-station-staff-simulator-tenoke/",
@@ -1439,14 +1447,6 @@
       "url": "https://www.skidrowreloaded.com/dragonsword-awakening-v1-2-1-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/DragonSword-Awakening.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-24T01:10:47+00:00"
-    },
-    {
-      "title": "Enshrouded v1326332-P2P",
-      "url": "https://www.skidrowreloaded.com/enshrouded-v-1326332-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Enshrouded.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-24T01:10:47+00:00"
     }
