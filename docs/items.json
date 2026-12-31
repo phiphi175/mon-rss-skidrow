@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-31T21:50:47+00:00",
-  "last_success_at": "2026-12-31T21:50:47+00:00",
+  "checked_at": "2026-12-31T21:55:38+00:00",
+  "last_success_at": "2026-12-31T21:55:38+00:00",
   "status": "ok",
   "source_type": "RSS : https://www.skidrowreloaded.com/feed/",
   "message": "10 articles trouvés ; 180 conservés.",
@@ -10,6 +10,14 @@
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée"
   ],
   "items": [
+    {
+      "title": "Ultimate Hunting Early Access",
+      "url": "https://www.skidrowreloaded.com/ultimate-hunting-early-access/",
+      "published": "2026-12-31T21:54:10+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Ultimate-Hunting.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-31T21:55:38+00:00"
+    },
     {
       "title": "Zaccaria Pinball Build 27117032",
       "url": "https://www.skidrowreloaded.com/zaccaria-pinball-build-27117032/",
@@ -1441,14 +1449,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/ATOM-RPG.png",
       "image_checked_at": "",
       "first_seen": "2026-12-25T01:25:38+00:00"
-    },
-    {
-      "title": "Hollow Knight Silksong v1.1.33502-P2P",
-      "url": "https://www.skidrowreloaded.com/hollow-knight-silksong-v1-1-33502-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Hollow-Knight-Silksong.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-25T01:20:47+00:00"
     }
   ]
 }
