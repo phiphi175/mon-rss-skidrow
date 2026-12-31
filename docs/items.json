@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-31T15:25:40+00:00",
-  "last_success_at": "2026-12-31T15:25:40+00:00",
+  "checked_at": "2026-12-31T15:31:04+00:00",
+  "last_success_at": "2026-12-31T15:31:04+00:00",
   "status": "ok",
   "source_type": "RSS : https://www.skidrowreloaded.com/feed/",
   "message": "10 articles trouvés ; 180 conservés.",
@@ -10,6 +10,14 @@
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée"
   ],
   "items": [
+    {
+      "title": "Grand Theft Auto VI Recomp Americas Launcher v3.7.1-P2P",
+      "url": "https://www.skidrowreloaded.com/grand-theft-auto-vi-recomp-americas-launcher-v3-7-1-p2p/",
+      "published": "2026-12-31T15:29:38+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Grand-Theft-Auto-VI.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-31T15:31:04+00:00"
+    },
     {
       "title": "Onirism v20261230-P2P",
       "url": "https://www.skidrowreloaded.com/onirism-v20261230-p2p/",
@@ -1439,14 +1447,6 @@
       "url": "https://www.skidrowreloaded.com/cinder-vigil-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Cinder-Vigil.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-24T15:25:41+00:00"
-    },
-    {
-      "title": "ROOM 307-P2P",
-      "url": "https://www.skidrowreloaded.com/room-307-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/ROOM-307.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-24T15:25:41+00:00"
     }
