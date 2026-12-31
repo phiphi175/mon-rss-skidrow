@@ -5,9 +5,25 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Thu, 31 Dec 2026 17:25:55 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 17:31:11 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Zaccaria Pinball Build 27117032</title>
+      <link>https://www.skidrowreloaded.com/zaccaria-pinball-build-27117032/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/zaccaria-pinball-build-27117032/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2020/03/Zaccaria-Pinball-pc-free-download.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2020/03/Zaccaria-Pinball-pc-free-download.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+      <pubDate>Thu, 31 Dec 2026 17:30:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>Wicked Island Build 27738404</title>
+      <link>https://www.skidrowreloaded.com/wicked-island-build-27738404/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/wicked-island-build-27738404/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2025/10/Wicked-Island.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2025/10/Wicked-Island.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+      <pubDate>Thu, 31 Dec 2026 17:30:05 +0000</pubDate>
+    </item>
     <item>
       <title>Peeping Office Worker v1.4.1</title>
       <link>https://www.skidrowreloaded.com/peeping-office-worker-v1-4-1/</link>
@@ -1325,20 +1341,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/hollow-knight-silksong-v1-1-33502-p2p/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Hollow-Knight-Silksong.png" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Hollow-Knight-Silksong.png" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>End of Abyss v1.0.1.9-P2P</title>
-      <link>https://www.skidrowreloaded.com/end-of-abyss-v1-0-1-9-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/end-of-abyss-v1-0-1-9-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/10/End-of-Abyss.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/10/End-of-Abyss.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Kristala v1.3.2-P2P</title>
-      <link>https://www.skidrowreloaded.com/kristala-v1-3-2-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/kristala-v1-3-2-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/04/Kristala.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/04/Kristala.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
