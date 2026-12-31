@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-31T01:50:51+00:00",
-  "last_success_at": "2026-12-31T01:50:51+00:00",
+  "checked_at": "2026-12-31T01:55:37+00:00",
+  "last_success_at": "2026-12-31T01:55:37+00:00",
   "status": "ok",
   "source_type": "RSS : https://www.skidrowreloaded.com/feed/",
   "message": "10 articles trouvés ; 180 conservés.",
@@ -10,6 +10,22 @@
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée"
   ],
   "items": [
+    {
+      "title": "Anime Shop Simulator v1.2.4-P2P",
+      "url": "https://www.skidrowreloaded.com/anime-shop-simulator-v1-2-4-p2p/",
+      "published": "2026-12-31T01:55:36+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Anime-Shop-Simulator.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-31T01:55:37+00:00"
+    },
+    {
+      "title": "Crown of Greed v1.3.2-P2P",
+      "url": "https://www.skidrowreloaded.com/crown-of-greed-v1-3-2-p2p/",
+      "published": "2026-12-31T01:55:28+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Crown-of-Greed.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-31T01:55:37+00:00"
+    },
     {
       "title": "Watch Dogs Complete Edition v1.06.329-Repack",
       "url": "https://www.skidrowreloaded.com/watch-dogs-complete-edition-v1-06-329-repack/",
@@ -1431,22 +1447,6 @@
       "url": "https://www.skidrowreloaded.com/star-fox-v1-2-0-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Star-Fox.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-24T01:05:42+00:00"
-    },
-    {
-      "title": "Donkey Kong Country Returns HD v1.1.0-P2P",
-      "url": "https://www.skidrowreloaded.com/donkey-kong-country-returns-hd-v1-1-0-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Donkey-Kong-Country-Returns-HD.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-24T01:05:42+00:00"
-    },
-    {
-      "title": "Mario Rabbids Kingdom Battle-P2P",
-      "url": "https://www.skidrowreloaded.com/mario-rabbids-kingdom-battle-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Mario-Rabbids-Kingdom-Battle.png",
       "image_checked_at": "",
       "first_seen": "2026-12-24T01:05:42+00:00"
     }

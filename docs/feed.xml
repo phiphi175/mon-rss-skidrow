@@ -5,9 +5,25 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Thu, 31 Dec 2026 01:50:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 01:55:37 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Anime Shop Simulator v1.2.4-P2P</title>
+      <link>https://www.skidrowreloaded.com/anime-shop-simulator-v1-2-4-p2p/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/anime-shop-simulator-v1-2-4-p2p/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Anime-Shop-Simulator.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Anime-Shop-Simulator.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+      <pubDate>Thu, 31 Dec 2026 01:55:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>Crown of Greed v1.3.2-P2P</title>
+      <link>https://www.skidrowreloaded.com/crown-of-greed-v1-3-2-p2p/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/crown-of-greed-v1-3-2-p2p/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Crown-of-Greed.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Crown-of-Greed.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+      <pubDate>Thu, 31 Dec 2026 01:55:28 +0000</pubDate>
+    </item>
     <item>
       <title>Watch Dogs Complete Edition v1.06.329-Repack</title>
       <link>https://www.skidrowreloaded.com/watch-dogs-complete-edition-v1-06-329-repack/</link>
@@ -1292,20 +1308,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/star-fox-v1-2-0-p2p/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Star-Fox.png" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Star-Fox.png" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Donkey Kong Country Returns HD v1.1.0-P2P</title>
-      <link>https://www.skidrowreloaded.com/donkey-kong-country-returns-hd-v1-1-0-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/donkey-kong-country-returns-hd-v1-1-0-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Donkey-Kong-Country-Returns-HD.png" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Donkey-Kong-Country-Returns-HD.png" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Mario Rabbids Kingdom Battle-P2P</title>
-      <link>https://www.skidrowreloaded.com/mario-rabbids-kingdom-battle-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/mario-rabbids-kingdom-battle-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Mario-Rabbids-Kingdom-Battle.png" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Mario-Rabbids-Kingdom-Battle.png" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
