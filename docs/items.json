@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-31T01:55:37+00:00",
-  "last_success_at": "2026-12-31T01:55:37+00:00",
+  "checked_at": "2026-12-31T02:01:24+00:00",
+  "last_success_at": "2026-12-31T02:01:24+00:00",
   "status": "ok",
   "source_type": "RSS : https://www.skidrowreloaded.com/feed/",
   "message": "10 articles trouvés ; 180 conservés.",
@@ -10,6 +10,86 @@
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée"
   ],
   "items": [
+    {
+      "title": "Train Station Staff Simulator-TENOKE",
+      "url": "https://www.skidrowreloaded.com/train-station-staff-simulator-tenoke/",
+      "published": "2026-12-31T01:56:42+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Train-Station-Staff-Simulator.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-31T02:01:24+00:00"
+    },
+    {
+      "title": "Snowed In-TENOKE",
+      "url": "https://www.skidrowreloaded.com/snowed-in-tenoke/",
+      "published": "2026-12-31T01:56:18+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Snowed-In.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-31T02:01:24+00:00"
+    },
+    {
+      "title": "Machine Mind v1.5.1-TENOKE",
+      "url": "https://www.skidrowreloaded.com/machine-mind-v1-5-1-tenoke/",
+      "published": "2026-12-31T01:56:11+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Machine-Mind.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-31T02:01:24+00:00"
+    },
+    {
+      "title": "Warhammer 40000 Rogue Trader v1.7.2.2639-P2P",
+      "url": "https://www.skidrowreloaded.com/warhammer-40000-rogue-trader-v1-7-2-2639-p2p/",
+      "published": "2026-12-31T01:56:02+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/12/Warhammer-40000-Rogue-Trader-download-pc-free.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-31T02:01:24+00:00"
+    },
+    {
+      "title": "Expeditions Rome v1.6.1.747.55084-P2P",
+      "url": "https://www.skidrowreloaded.com/expeditions-rome-v1-6-1-747-55084-p2p/",
+      "published": "2026-12-31T01:55:59+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/11/Expeditions-Rome-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-31T02:01:24+00:00"
+    },
+    {
+      "title": "Caribbean Legend v20261230-P2P",
+      "url": "https://www.skidrowreloaded.com/caribbean-legend-v20261230-p2p/",
+      "published": "2026-12-31T01:55:57+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/02/Caribbean-Legend-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-31T02:01:24+00:00"
+    },
+    {
+      "title": "Trainee Death Simulator v20261229-P2P",
+      "url": "https://www.skidrowreloaded.com/trainee-death-simulator-v20261229-p2p/",
+      "published": "2026-12-31T01:55:53+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/11/Trainee-Death-Simulator-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-31T02:01:24+00:00"
+    },
+    {
+      "title": "Internet Survivor Survivors v1.06-P2P",
+      "url": "https://www.skidrowreloaded.com/internet-survivor-survivors-v1-06-p2p/",
+      "published": "2026-12-31T01:55:50+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/08/Internet-Survivor-Survivors.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-31T02:01:24+00:00"
+    },
+    {
+      "title": "Eldara v20261229-P2P",
+      "url": "https://www.skidrowreloaded.com/eldara-v20261229-p2p/",
+      "published": "2026-12-31T01:55:47+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Eldara.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-31T02:01:24+00:00"
+    },
+    {
+      "title": "Card Cultivation v2.4.1.1-P2P",
+      "url": "https://www.skidrowreloaded.com/card-cultivation-v2-4-1-1-p2p/",
+      "published": "2026-12-31T01:55:43+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Card-Cultivation.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-31T02:01:24+00:00"
+    },
     {
       "title": "Anime Shop Simulator v1.2.4-P2P",
       "url": "https://www.skidrowreloaded.com/anime-shop-simulator-v1-2-4-p2p/",
@@ -1369,86 +1449,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Enshrouded.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-24T01:10:47+00:00"
-    },
-    {
-      "title": "Godzilla Destroy AM Melee Remastered v20261223-P2P",
-      "url": "https://www.skidrowreloaded.com/godzilla-destroy-all-monsters-melee-remastered-v20261223-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Godzilla-Destroy-All-Monsters-Melee-Remastered.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-24T01:10:47+00:00"
-    },
-    {
-      "title": "Permafrost v0.46.3.5005 Early Access",
-      "url": "https://www.skidrowreloaded.com/permafrost-v0-46-3-5005-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Permafrost.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-24T01:10:47+00:00"
-    },
-    {
-      "title": "Warhammer 40000 Rogue Trader v1.7.2.2549-P2P",
-      "url": "https://www.skidrowreloaded.com/warhammer-40000-rogue-trader-v1-7-2-2549-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/12/Warhammer-40000-Rogue-Trader-download-pc-free.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-24T01:10:47+00:00"
-    },
-    {
-      "title": "Star Valor v2.2.5f-P2P",
-      "url": "https://www.skidrowreloaded.com/star-valor-v2-2-5f-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2022/04/Star-Valor-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-24T01:05:42+00:00"
-    },
-    {
-      "title": "Supercar Collection Simulator v20261220-P2P",
-      "url": "https://www.skidrowreloaded.com/supercar-collection-simulator-v20261220-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/09/Supercar-Collection-Simulator-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-24T01:05:42+00:00"
-    },
-    {
-      "title": "ReStory Chill Electronics Repairs v1.0.050r-P2P",
-      "url": "https://www.skidrowreloaded.com/restory-chill-electronics-repairs-v1-0-050r-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/08/ReStory-Chill-Electronics-Repairs.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-24T01:05:42+00:00"
-    },
-    {
-      "title": "Shipping Store Simulator 2037 v1.0.8-P2P",
-      "url": "https://www.skidrowreloaded.com/shipping-store-simulator-2037-v1-0-8-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Shipping-Store-Simulator-2037.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-24T01:05:42+00:00"
-    },
-    {
-      "title": "FROGGY HATES SNOW v1.2.14-P2P",
-      "url": "https://www.skidrowreloaded.com/froggy-hates-snow-v1-2-14-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/05/FROGGY-HATES-SNOW-1.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-24T01:05:42+00:00"
-    },
-    {
-      "title": "Ship Graveyard Simulator 2 v13924-P2P",
-      "url": "https://www.skidrowreloaded.com/ship-graveyard-simulator-2-v13924-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/12/Ship-Graveyard-Simulator-2-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-24T01:05:42+00:00"
-    },
-    {
-      "title": "Star Fox v1.2.0-P2P",
-      "url": "https://www.skidrowreloaded.com/star-fox-v1-2-0-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Star-Fox.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-24T01:05:42+00:00"
     }
   ]
 }
