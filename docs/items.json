@@ -1,18 +1,23 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-31T03:55:57+00:00",
-  "last_success_at": "2026-12-31T03:50:50+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-31T04:01:14+00:00",
+  "last_success_at": "2026-12-31T04:01:14+00:00",
+  "status": "ok",
+  "source_type": "RSS : https://www.skidrowreloaded.com/feed/",
+  "message": "10 articles trouvés ; 180 conservés.",
   "errors": [
-    "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
-    "RSS https://www.skidrowreloaded.com/feed/: 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/?feed=rss2",
-    "HTML : 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/"
+    "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée"
   ],
   "items": [
+    {
+      "title": "Unbroken The Awakening v1.0.4-P2P",
+      "url": "https://www.skidrowreloaded.com/unbroken-the-awakening-v1-0-4-p2p/",
+      "published": "2026-12-31T03:53:28+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Unbroken-The-Awakening.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-31T04:01:14+00:00"
+    },
     {
       "title": "Soulmask v1.1.15-P2P",
       "url": "https://www.skidrowreloaded.com/soulmask-v1-1-15-p2p/",
@@ -1444,14 +1449,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/08/Big-Hops-Together.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-24T04:20:49+00:00"
-    },
-    {
-      "title": "DragonSword Awakening v1.2.1-P2P",
-      "url": "https://www.skidrowreloaded.com/dragonsword-awakening-v1-2-1-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/DragonSword-Awakening.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-24T01:10:47+00:00"
     }
   ]
 }
