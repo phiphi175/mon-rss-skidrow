@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-31T23:31:09+00:00",
-  "last_success_at": "2026-12-31T23:31:09+00:00",
+  "checked_at": "2026-12-31T23:35:44+00:00",
+  "last_success_at": "2026-12-31T23:35:44+00:00",
   "status": "ok",
   "source_type": "RSS : https://www.skidrowreloaded.com/feed/",
   "message": "10 articles trouvés ; 180 conservés.",
@@ -10,6 +10,14 @@
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée"
   ],
   "items": [
+    {
+      "title": "Lost Judgment-Natsue",
+      "url": "https://www.skidrowreloaded.com/lost-judgment-natsue/",
+      "published": "2026-12-31T23:33:09+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2022/09/Lost-Judgment-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-31T23:35:44+00:00"
+    },
     {
       "title": "Too Hot to Be True Build 27466564",
       "url": "https://www.skidrowreloaded.com/too-hot-to-be-true-build-27466564/",
@@ -1441,14 +1449,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Piece-and-Quiet-A-Stained-Glass-Restoration.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-25T04:25:39+00:00"
-    },
-    {
-      "title": "HYPNOS v20261223-P2P",
-      "url": "https://www.skidrowreloaded.com/hypnos-v20261223-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/HYPNOS.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-25T03:01:14+00:00"
     }
   ]
 }

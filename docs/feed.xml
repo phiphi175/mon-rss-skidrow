@@ -5,9 +5,17 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Thu, 31 Dec 2026 23:31:09 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 23:35:44 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Lost Judgment-Natsue</title>
+      <link>https://www.skidrowreloaded.com/lost-judgment-natsue/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/lost-judgment-natsue/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2022/09/Lost-Judgment-pc-free-download.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2022/09/Lost-Judgment-pc-free-download.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+      <pubDate>Thu, 31 Dec 2026 23:33:09 +0000</pubDate>
+    </item>
     <item>
       <title>Too Hot to Be True Build 27466564</title>
       <link>https://www.skidrowreloaded.com/too-hot-to-be-true-build-27466564/</link>
@@ -1340,13 +1348,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/piece-and-quiet-a-stained-glass-restoration-tenoke/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Piece-and-Quiet-A-Stained-Glass-Restoration.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Piece-and-Quiet-A-Stained-Glass-Restoration.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>HYPNOS v20261223-P2P</title>
-      <link>https://www.skidrowreloaded.com/hypnos-v20261223-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/hypnos-v20261223-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/10/HYPNOS.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/10/HYPNOS.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
