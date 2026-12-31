@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-31T06:10:47+00:00",
-  "last_success_at": "2026-12-31T06:10:47+00:00",
+  "checked_at": "2026-12-31T06:15:51+00:00",
+  "last_success_at": "2026-12-31T06:15:51+00:00",
   "status": "ok",
   "source_type": "RSS : https://www.skidrowreloaded.com/feed/",
   "message": "10 articles trouvés ; 180 conservés.",
@@ -10,6 +10,38 @@
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée"
   ],
   "items": [
+    {
+      "title": "Automobilista 2 Circuit du Mans 1971-RUNE",
+      "url": "https://www.skidrowreloaded.com/automobilista-2-circuit-du-mans-1971-rune/",
+      "published": "2026-12-31T06:14:51+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/11/Automobilista-2-pc-free-download.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-31T06:15:51+00:00"
+    },
+    {
+      "title": "Mount and Blade II Bannerlord v1.5.8.128017-P2P",
+      "url": "https://www.skidrowreloaded.com/mount-and-blade-ii-bannerlord-v1-5-8-128017-p2p/",
+      "published": "2026-12-31T06:14:35+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/10/Mount-and-Blade-II-Bannerlord-pc-free-download.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-31T06:15:51+00:00"
+    },
+    {
+      "title": "Galaxy Unwritten v1.1.3-P2P",
+      "url": "https://www.skidrowreloaded.com/galaxy-unwritten-v1-1-3-p2p/",
+      "published": "2026-12-31T06:12:36+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Galaxy-Unwritten.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-31T06:15:51+00:00"
+    },
+    {
+      "title": "Dark Envoy v1.9.5.75832-P2P",
+      "url": "https://www.skidrowreloaded.com/dark-envoy-v1-9-5-75832-p2p/",
+      "published": "2026-12-31T06:11:39+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/12/Dark-Envoy-pc-free-download-1.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-31T06:15:51+00:00"
+    },
     {
       "title": "Dispatch Complete Bundle v1.0.19512-Repack",
       "url": "https://www.skidrowreloaded.com/dispatch-complete-bundle-v1-0-19512-repack/",
@@ -1417,38 +1449,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/JUST-SHOVEL-IT.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-24T15:25:41+00:00"
-    },
-    {
-      "title": "Xenoblade Chronicles 3-P2P",
-      "url": "https://www.skidrowreloaded.com/xenoblade-chronicles-3-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Xenoblade-Chronicles-3.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-24T13:05:42+00:00"
-    },
-    {
-      "title": "Xenoblade Chronicles Definitive Edition-P2P",
-      "url": "https://www.skidrowreloaded.com/xenoblade-chronicles-definitive-edition-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Xenoblade-Chronicles-Definitive-Edition.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-24T13:05:42+00:00"
-    },
-    {
-      "title": "Coven of Thorns-TENOKE",
-      "url": "https://www.skidrowreloaded.com/coven-of-thorns-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Coven-of-Thorns.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-24T04:20:49+00:00"
-    },
-    {
-      "title": "Gallows Tide-TENOKE",
-      "url": "https://www.skidrowreloaded.com/gallows-tide-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Gallows-Tide.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-24T04:20:49+00:00"
     }
   ]
 }
