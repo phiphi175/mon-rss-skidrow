@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-31T04:20:49+00:00",
-  "last_success_at": "2026-12-31T04:20:49+00:00",
+  "checked_at": "2026-12-31T04:25:40+00:00",
+  "last_success_at": "2026-12-31T04:25:40+00:00",
   "status": "ok",
   "source_type": "RSS : https://www.skidrowreloaded.com/feed/",
   "message": "10 articles trouvés ; 180 conservés.",
@@ -10,6 +10,14 @@
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée"
   ],
   "items": [
+    {
+      "title": "Car Flipper The Looks Early Access",
+      "url": "https://www.skidrowreloaded.com/car-flipper-the-looks-early-access/",
+      "published": "2026-12-31T04:25:06+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Car-Flipper.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-31T04:25:40+00:00"
+    },
     {
       "title": "Unbroken The Awakening v1.0.4-P2P",
       "url": "https://www.skidrowreloaded.com/unbroken-the-awakening-v1-0-4-p2p/",
@@ -1439,14 +1447,6 @@
       "url": "https://www.skidrowreloaded.com/a-building-full-of-cats-2-v20260513-tenoke/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/06/A-Building-Full-of-Cats-2-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-24T04:20:49+00:00"
-    },
-    {
-      "title": "Big Hops Together v23711-TENOKE",
-      "url": "https://www.skidrowreloaded.com/big-hops-together-v23711-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/08/Big-Hops-Together.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-24T04:20:49+00:00"
     }
