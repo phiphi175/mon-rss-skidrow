@@ -1,18 +1,55 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2026-12-31T22:21:09+00:00",
-  "last_success_at": "2026-12-31T22:15:49+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2026-12-31T22:25:48+00:00",
+  "last_success_at": "2026-12-31T22:25:48+00:00",
+  "status": "ok",
+  "source_type": "RSS : https://www.skidrowreloaded.com/feed/",
+  "message": "10 articles trouvés ; 180 conservés.",
   "errors": [
-    "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
-    "RSS https://www.skidrowreloaded.com/feed/: 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/?feed=rss2",
-    "HTML : 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/"
+    "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée"
   ],
   "items": [
+    {
+      "title": "Too Hot to Be True Build 27466564",
+      "url": "https://www.skidrowreloaded.com/too-hot-to-be-true-build-27466564/",
+      "published": "2026-12-31T22:21:35+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Too-Hot-to-Be-True.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-31T22:25:48+00:00"
+    },
+    {
+      "title": "Professor Layton and the New World of Steam Build 27758888",
+      "url": "https://www.skidrowreloaded.com/professor-layton-and-the-new-world-of-steam-build-27758888/",
+      "published": "2026-12-31T22:21:19+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Professor-Layton-and-the-New-World-of-Steam.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-31T22:25:48+00:00"
+    },
+    {
+      "title": "Age of Water v1.0.235.3925",
+      "url": "https://www.skidrowreloaded.com/age-of-water-v1-0-235-3925/",
+      "published": "2026-12-31T22:21:17+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Age-of-Water.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-31T22:25:48+00:00"
+    },
+    {
+      "title": "GTA San Andreas Classic Modded Edition v20261230",
+      "url": "https://www.skidrowreloaded.com/gta-san-andreas-classic-modded-edition-v20261230/",
+      "published": "2026-12-31T22:21:15+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/12/GTA-San-Andreas-pc-free-download.png",
+      "image_checked_at": "",
+      "first_seen": "2026-12-31T22:25:48+00:00"
+    },
+    {
+      "title": "Mechabellum Build 27755896",
+      "url": "https://www.skidrowreloaded.com/mechabellum-build-27755896/",
+      "published": "2026-12-31T22:21:13+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/05/Mechabellum-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-31T22:25:48+00:00"
+    },
     {
       "title": "Ultimate Hunting Early Access",
       "url": "https://www.skidrowreloaded.com/ultimate-hunting-early-access/",
@@ -1412,46 +1449,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/HYPNOS.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-25T03:01:14+00:00"
-    },
-    {
-      "title": "Millennium Dream v20261220-P2P",
-      "url": "https://www.skidrowreloaded.com/millennium-dream-v20261220-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/01/Millennium-Dream.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-25T03:01:14+00:00"
-    },
-    {
-      "title": "Age of Empires II Definitive Edition Build 188329-P2P",
-      "url": "https://www.skidrowreloaded.com/age-of-empires-ii-definitive-edition-build-188329-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/02/Age-of-Empires-II-The-Last-Chieftains.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-25T03:01:14+00:00"
-    },
-    {
-      "title": "The Binding of Isaac Rebirth v1.9.7.21-P2P",
-      "url": "https://www.skidrowreloaded.com/the-binding-of-isaac-rebirth-v1-9-7-21-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/11/The-Binding-of-Isaac-pc.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-25T03:01:14+00:00"
-    },
-    {
-      "title": "REKA v1.1.5-P2P",
-      "url": "https://www.skidrowreloaded.com/reka-v1-1-5-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/REKA.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-25T01:25:38+00:00"
-    },
-    {
-      "title": "ATOM RPG v1.2.4-P2P",
-      "url": "https://www.skidrowreloaded.com/atom-rpg-v1-2-4-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/ATOM-RPG.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-25T01:25:38+00:00"
     }
   ]
 }
