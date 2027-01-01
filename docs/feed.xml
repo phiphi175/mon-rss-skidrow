@@ -5,9 +5,17 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 01 Jan 2027 04:15:52 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 04:20:45 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ghost of Yotei v02.002.00 Recomp-P2P</title>
+      <link>https://www.skidrowreloaded.com/ghost-of-yotei-v02-002-00-recomp-p2p/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/ghost-of-yotei-v02-002-00-recomp-p2p/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2027/01/Ghost-of-Yotei.png" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2027/01/Ghost-of-Yotei.png" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+      <pubDate>Fri, 01 Jan 2027 04:15:06 +0000</pubDate>
+    </item>
     <item>
       <title>Lost Judgment-Natsue</title>
       <link>https://www.skidrowreloaded.com/lost-judgment-natsue/</link>
@@ -1366,13 +1374,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/gunfire-reborn-v20261225-p2p/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2024/12/Gunfire-Reborn-pc-free-download.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2024/12/Gunfire-Reborn-pc-free-download.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MISERY v20261224-P2P</title>
-      <link>https://www.skidrowreloaded.com/misery-v20261224-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/misery-v20261224-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2025/10/MISERY.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2025/10/MISERY.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
