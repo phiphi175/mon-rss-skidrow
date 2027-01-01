@@ -1,18 +1,47 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2027-01-01T02:25:55+00:00",
-  "last_success_at": "2027-01-01T02:15:48+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2027-01-01T02:31:05+00:00",
+  "last_success_at": "2027-01-01T02:31:05+00:00",
+  "status": "ok",
+  "source_type": "RSS : https://www.skidrowreloaded.com/feed/",
+  "message": "10 articles trouvés ; 180 conservés.",
   "errors": [
-    "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
-    "RSS https://www.skidrowreloaded.com/feed/: 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/?feed=rss2",
-    "HTML : 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/"
+    "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée"
   ],
   "items": [
+    {
+      "title": "Graveyard Keeper 2 v1.014.5-P2P",
+      "url": "https://www.skidrowreloaded.com/graveyard-keeper-2-v1-014-5-p2p/",
+      "published": "2027-01-01T02:24:41+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Graveyard-Keeper-2.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T02:31:05+00:00"
+    },
+    {
+      "title": "La Revolution Simulator-TENOKE",
+      "url": "https://www.skidrowreloaded.com/la-revolution-simulator-tenoke/",
+      "published": "2027-01-01T02:24:20+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/La-Revolution-Simulator.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T02:31:05+00:00"
+    },
+    {
+      "title": "DarkSwitch v1.2.6-P2P",
+      "url": "https://www.skidrowreloaded.com/darkswitch-v1-2-6-p2p/",
+      "published": "2027-01-01T02:24:09+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/04/DarkSwitch.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T02:31:05+00:00"
+    },
+    {
+      "title": "Abyssal Lapidary v1.0.8c-P2P",
+      "url": "https://www.skidrowreloaded.com/abyssal-lapidary-v1-0-8c-p2p/",
+      "published": "2027-01-01T02:23:43+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Abyssal-Lapidary.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T02:31:05+00:00"
+    },
     {
       "title": "ZEPHON v1.4.2-P2P",
       "url": "https://www.skidrowreloaded.com/zephon-v1-4-2-p2p/",
@@ -1418,38 +1447,6 @@
       "url": "https://www.skidrowreloaded.com/misery-v20261224-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/10/MISERY.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-26T01:01:18+00:00"
-    },
-    {
-      "title": "The Binding of Isaac Rebirth v1.9.7.22-P2P",
-      "url": "https://www.skidrowreloaded.com/the-binding-of-isaac-rebirth-v1-9-7-22-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/11/The-Binding-of-Isaac-pc.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-26T01:01:18+00:00"
-    },
-    {
-      "title": "Revenge of the Mage v20261225-P2P",
-      "url": "https://www.skidrowreloaded.com/revenge-of-the-mage-v20261225-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/02/Revenge-of-the-Mage-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-26T01:01:18+00:00"
-    },
-    {
-      "title": "Demons Souls Remake v1.007-P2P",
-      "url": "https://www.skidrowreloaded.com/demons-souls-remake-v1-007-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Demons-Souls.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-26T01:01:18+00:00"
-    },
-    {
-      "title": "KILLZONE 2 v1.1.0-P2P",
-      "url": "https://www.skidrowreloaded.com/killzone-2-v1-1-0-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/KILLZONE-2.png",
       "image_checked_at": "",
       "first_seen": "2026-12-26T01:01:18+00:00"
     }
