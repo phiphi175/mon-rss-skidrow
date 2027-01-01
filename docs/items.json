@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2027-01-01T19:20:47+00:00",
-  "last_success_at": "2027-01-01T19:20:47+00:00",
+  "checked_at": "2027-01-01T19:25:39+00:00",
+  "last_success_at": "2027-01-01T19:25:39+00:00",
   "status": "ok",
   "source_type": "RSS : https://www.skidrowreloaded.com/feed/",
   "message": "10 articles trouvés ; 180 conservés.",
@@ -10,6 +10,86 @@
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée"
   ],
   "items": [
+    {
+      "title": "No Questions Asked As If Build 27813451",
+      "url": "https://www.skidrowreloaded.com/no-questions-asked-as-if-build-27813451/",
+      "published": "2027-01-01T19:25:03+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2027/01/No-Questions-Asked-As-If.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T19:25:39+00:00"
+    },
+    {
+      "title": "Red Glare The Reckoning Build 26524722",
+      "url": "https://www.skidrowreloaded.com/red-glare-the-reckoning-build-26524722/",
+      "published": "2027-01-01T19:25:03+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2027/01/Red-Glare-The-Reckoning.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T19:25:39+00:00"
+    },
+    {
+      "title": "Dread Dawn v2026.12.29",
+      "url": "https://www.skidrowreloaded.com/dread-dawn-v2026-12-29/",
+      "published": "2027-01-01T19:22:59+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/10/Dread-Dawn-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T19:25:39+00:00"
+    },
+    {
+      "title": "Mandate Order Build 27809496",
+      "url": "https://www.skidrowreloaded.com/mandate-order-build-27809496/",
+      "published": "2027-01-01T19:22:59+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/08/Mandate-Order.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T19:25:39+00:00"
+    },
+    {
+      "title": "Pompeii The Legacy Build 27798130",
+      "url": "https://www.skidrowreloaded.com/pompeii-the-legacy-build-27798130/",
+      "published": "2027-01-01T19:22:59+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/09/Pompeii-The-Legacy-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T19:25:39+00:00"
+    },
+    {
+      "title": "Village in the Shade Build 27130486",
+      "url": "https://www.skidrowreloaded.com/village-in-the-shade-build-27130486/",
+      "published": "2027-01-01T19:22:59+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Village-in-the-Shade.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T19:25:39+00:00"
+    },
+    {
+      "title": "Prehistoric Kingdom v1.18.060",
+      "url": "https://www.skidrowreloaded.com/prehistoric-kingdom-v1-18-060/",
+      "published": "2027-01-01T19:22:57+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2022/04/Prehistoric-Kingdom-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T19:25:39+00:00"
+    },
+    {
+      "title": "CRYO Build 26764057",
+      "url": "https://www.skidrowreloaded.com/cryo-build-26764057/",
+      "published": "2027-01-01T19:22:55+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/11/CRYO-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T19:25:39+00:00"
+    },
+    {
+      "title": "Worm Harvest v0.8",
+      "url": "https://www.skidrowreloaded.com/worm-harvest-v0-8/",
+      "published": "2027-01-01T19:22:55+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Worm-Harvest.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T19:25:39+00:00"
+    },
+    {
+      "title": "Boxing Tycoon Build 27808937",
+      "url": "https://www.skidrowreloaded.com/boxing-tycoon-build-27808937/",
+      "published": "2027-01-01T19:22:53+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Boxing-Tycoon.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T19:25:39+00:00"
+    },
     {
       "title": "A Game About Digging For Worms Build 27787730",
       "url": "https://www.skidrowreloaded.com/a-game-about-digging-for-worms-build-27787730/",
@@ -1369,86 +1449,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/08/7-Days-to-Die.png",
       "image_checked_at": "",
       "first_seen": "2026-12-27T04:50:47+00:00"
-    },
-    {
-      "title": "Sker Ritual Inferno Edition-RUNE",
-      "url": "https://www.skidrowreloaded.com/sker-ritual-inferno-edition-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Sker-Ritual.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-27T02:31:01+00:00"
-    },
-    {
-      "title": "Dumpster Diving Simulator-TENOKE",
-      "url": "https://www.skidrowreloaded.com/dumpster-diving-simulator-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Dumpster-Diving-Simulator.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-27T02:31:01+00:00"
-    },
-    {
-      "title": "Tidy Up the Christmas Market-TENOKE",
-      "url": "https://www.skidrowreloaded.com/tidy-up-the-christmas-market-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Tidy-Up-the-Christmas-Market.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-27T02:31:01+00:00"
-    },
-    {
-      "title": "Trails in the Sky 2nd Chapter v1.06-P2P",
-      "url": "https://www.skidrowreloaded.com/trails-in-the-sky-2nd-chapter-v1-06-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Trails-in-the-Sky-2nd-Chapter.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-27T01:40:47+00:00"
-    },
-    {
-      "title": "Sword of the Sea v1.6-RUNE",
-      "url": "https://www.skidrowreloaded.com/sword-of-the-sea-v1-6-rune/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/08/Sword-of-the-Sea-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-27T01:40:47+00:00"
-    },
-    {
-      "title": "Unending Aqua-TENOKE",
-      "url": "https://www.skidrowreloaded.com/unending-aqua-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Unending-Aqua.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-27T01:35:38+00:00"
-    },
-    {
-      "title": "Duckload-TENOKE",
-      "url": "https://www.skidrowreloaded.com/duckload-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Duckload.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-27T01:35:38+00:00"
-    },
-    {
-      "title": "Little Fighter 2 Remastered v2.31-TENOKE",
-      "url": "https://www.skidrowreloaded.com/little-fighter-2-remastered-v2-31-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/07/Little-Fighter-2-Remastered-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-27T01:35:38+00:00"
-    },
-    {
-      "title": "Caribbean Legend Age of Pirates v1.2.5-P2P",
-      "url": "https://www.skidrowreloaded.com/caribbean-legend-age-of-pirates-v1-2-5-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Caribbean-Legend-Age-of-Pirates.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-27T01:35:38+00:00"
-    },
-    {
-      "title": "Mist Survival v0.7.0.28b Early Access",
-      "url": "https://www.skidrowreloaded.com/mist-survival-v0-7-0-28b-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Mist-Survival.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-27T01:35:38+00:00"
     }
   ]
 }
