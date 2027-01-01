@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2027-01-01T04:55:42+00:00",
-  "last_success_at": "2027-01-01T04:55:42+00:00",
+  "checked_at": "2027-01-01T05:01:17+00:00",
+  "last_success_at": "2027-01-01T05:01:17+00:00",
   "status": "ok",
   "source_type": "RSS : https://www.skidrowreloaded.com/feed/",
   "message": "10 articles trouvés ; 180 conservés.",
@@ -10,6 +10,14 @@
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée"
   ],
   "items": [
+    {
+      "title": "Age of Empires IV Anniversary Edition v17.1.12465-P2P",
+      "url": "https://www.skidrowreloaded.com/age-of-empires-iv-anniversary-edition-v17-1-12465-p2p/",
+      "published": "2027-01-01T04:57:28+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2027/01/Age-of-Empires-IV.png",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T05:01:17+00:00"
+    },
     {
       "title": "Ghost of Yotei v02.002.00 Recomp-P2P",
       "url": "https://www.skidrowreloaded.com/ghost-of-yotei-v02-002-00-recomp-p2p/",
@@ -1439,14 +1447,6 @@
       "url": "https://www.skidrowreloaded.com/rimworld-v1-7-5041-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/12/RimWorld-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-26T01:01:18+00:00"
-    },
-    {
-      "title": "Gunfire Reborn v20261225-P2P",
-      "url": "https://www.skidrowreloaded.com/gunfire-reborn-v20261225-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/12/Gunfire-Reborn-pc-free-download.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-26T01:01:18+00:00"
     }

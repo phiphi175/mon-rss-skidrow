@@ -5,9 +5,17 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 01 Jan 2027 04:55:42 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:01:17 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Age of Empires IV Anniversary Edition v17.1.12465-P2P</title>
+      <link>https://www.skidrowreloaded.com/age-of-empires-iv-anniversary-edition-v17-1-12465-p2p/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/age-of-empires-iv-anniversary-edition-v17-1-12465-p2p/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2027/01/Age-of-Empires-IV.png" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2027/01/Age-of-Empires-IV.png" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+      <pubDate>Fri, 01 Jan 2027 04:57:28 +0000</pubDate>
+    </item>
     <item>
       <title>Ghost of Yotei v02.002.00 Recomp-P2P</title>
       <link>https://www.skidrowreloaded.com/ghost-of-yotei-v02-002-00-recomp-p2p/</link>
@@ -1367,13 +1375,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/rimworld-v1-7-5041-p2p/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2024/12/RimWorld-pc-free-download.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2024/12/RimWorld-pc-free-download.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Gunfire Reborn v20261225-P2P</title>
-      <link>https://www.skidrowreloaded.com/gunfire-reborn-v20261225-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/gunfire-reborn-v20261225-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2024/12/Gunfire-Reborn-pc-free-download.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2024/12/Gunfire-Reborn-pc-free-download.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
