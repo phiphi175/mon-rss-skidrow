@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2027-01-01T01:55:41+00:00",
-  "last_success_at": "2027-01-01T01:55:41+00:00",
+  "checked_at": "2027-01-01T02:01:14+00:00",
+  "last_success_at": "2027-01-01T02:01:14+00:00",
   "status": "ok",
   "source_type": "RSS : https://www.skidrowreloaded.com/feed/",
   "message": "10 articles trouvés ; 180 conservés.",
@@ -10,6 +10,86 @@
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée"
   ],
   "items": [
+    {
+      "title": "Heroes of Might and Magic Olden Era v0.82.25 Early Access",
+      "url": "https://www.skidrowreloaded.com/heroes-of-might-and-magic-olden-era-v0-82-25-early-access/",
+      "published": "2027-01-01T02:01:04+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/04/Heroes-of-Might-and-Magic-Olden-Era.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T02:01:14+00:00"
+    },
+    {
+      "title": "Frozen Flame v20261227 Early Access",
+      "url": "https://www.skidrowreloaded.com/frozen-flame-v20261227-early-access/",
+      "published": "2027-01-01T02:00:52+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2022/11/Frozen-Flame-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T02:01:14+00:00"
+    },
+    {
+      "title": "Strategos v2180 Early Access",
+      "url": "https://www.skidrowreloaded.com/strategos-v2180-early-access/",
+      "published": "2027-01-01T02:00:25+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/01/Strategos-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T02:01:14+00:00"
+    },
+    {
+      "title": "Defilade v0.1.283 Early Access",
+      "url": "https://www.skidrowreloaded.com/defilade-v0-1-283-early-access/",
+      "published": "2027-01-01T01:59:58+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Defilade.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T02:01:14+00:00"
+    },
+    {
+      "title": "Total Conflict Resistance v1.52 Early Access",
+      "url": "https://www.skidrowreloaded.com/total-conflict-resistance-v1-52-early-access/",
+      "published": "2027-01-01T01:59:26+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/03/Total-Conflict-Resistance-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T02:01:14+00:00"
+    },
+    {
+      "title": "Elengard Ascension v3.0.2 Early Access",
+      "url": "https://www.skidrowreloaded.com/elengard-ascension-v3-0-2-early-access/",
+      "published": "2027-01-01T01:59:15+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/01/Elengard-Ascension-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T02:01:14+00:00"
+    },
+    {
+      "title": "Pax Autocratica v0.200.0.212210 Early Access",
+      "url": "https://www.skidrowreloaded.com/pax-autocratica-v0-200-0-212210-early-access/",
+      "published": "2027-01-01T01:59:08+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/08/Pax-Autocratica.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T02:01:14+00:00"
+    },
+    {
+      "title": "ARK Survival Ascended v104.12 Early Access",
+      "url": "https://www.skidrowreloaded.com/ark-survival-ascended-v104-12-early-access/",
+      "published": "2027-01-01T01:57:44+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/10/ARK-Survival-Ascended-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T02:01:14+00:00"
+    },
+    {
+      "title": "Train Sim World 7 v20261217-P2P",
+      "url": "https://www.skidrowreloaded.com/train-sim-world-7-v20261217-p2p/",
+      "published": "2027-01-01T01:57:38+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Train-Sim-World-7.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T02:01:14+00:00"
+    },
+    {
+      "title": "SimRail The Railway Simulator v20261222-P2P",
+      "url": "https://www.skidrowreloaded.com/simrail-the-railway-simulator-v20261222-p2p/",
+      "published": "2027-01-01T01:57:29+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/01/SimRail-The-Railway-Simulator-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T02:01:14+00:00"
+    },
     {
       "title": "Lost Judgment-Natsue",
       "url": "https://www.skidrowreloaded.com/lost-judgment-natsue/",
@@ -1369,86 +1449,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/98.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-25T15:01:16+00:00"
-    },
-    {
-      "title": "Feral Prince-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/feral-prince-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Feral-Prince.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-25T15:01:16+00:00"
-    },
-    {
-      "title": "NOBET-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/nobet-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/NOBET.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-25T14:20:47+00:00"
-    },
-    {
-      "title": "La Revolution Simulator-GoldBerg",
-      "url": "https://www.skidrowreloaded.com/la-revolution-simulator-goldberg/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/La-Revolution-Simulator.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-25T14:20:47+00:00"
-    },
-    {
-      "title": "ICARUS v3.1.2.161811-P2P",
-      "url": "https://www.skidrowreloaded.com/icarus-v3-1-2-161811-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/ICARUS.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-25T10:25:39+00:00"
-    },
-    {
-      "title": "Dragon Ball Xenoverse 2 v1.27.00-P2P",
-      "url": "https://www.skidrowreloaded.com/dragon-ball-xenoverse-2-v1-27-00-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/08/Dragon-Ball-Xenoverse-2.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-25T04:55:38+00:00"
-    },
-    {
-      "title": "Starlit Archive Idle Collector-TENOKE",
-      "url": "https://www.skidrowreloaded.com/starlit-archive-idle-collector-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Starlit-Archive-Idle-Collector.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-25T04:25:39+00:00"
-    },
-    {
-      "title": "Grape Stomper-TENOKE",
-      "url": "https://www.skidrowreloaded.com/grape-stomper-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/04/Grind-Stormer-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-25T04:25:39+00:00"
-    },
-    {
-      "title": "Slimetopia-TENOKE",
-      "url": "https://www.skidrowreloaded.com/slimetopia-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Slimetopia.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-25T04:25:39+00:00"
-    },
-    {
-      "title": "Virtual Cottage 2 v1.2.12-TENOKE",
-      "url": "https://www.skidrowreloaded.com/virtual-cottage-2-v1-2-12-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Virtual-Cottage-2.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-25T04:25:39+00:00"
-    },
-    {
-      "title": "Piece and Quiet A Stained Glass Restoration-TENOKE",
-      "url": "https://www.skidrowreloaded.com/piece-and-quiet-a-stained-glass-restoration-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Piece-and-Quiet-A-Stained-Glass-Restoration.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-25T04:25:39+00:00"
     }
   ]
 }
