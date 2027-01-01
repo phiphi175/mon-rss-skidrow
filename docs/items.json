@@ -1,18 +1,39 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2027-01-01T09:11:01+00:00",
-  "last_success_at": "2027-01-01T09:05:36+00:00",
-  "status": "erreur",
-  "source_type": "",
-  "message": "La source n'a pas pu être lue ; les publications précédentes sont conservées.",
+  "checked_at": "2027-01-01T09:15:45+00:00",
+  "last_success_at": "2027-01-01T09:15:45+00:00",
+  "status": "ok",
+  "source_type": "RSS : https://www.skidrowreloaded.com/feed/",
+  "message": "10 articles trouvés ; 180 conservés.",
   "errors": [
-    "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
-    "RSS https://www.skidrowreloaded.com/feed/: 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/feed/",
-    "RSS https://www.skidrowreloaded.com/?feed=rss2: 415 Client Error: Unsupported Media Type for url: https://www.skidrowreloaded.com/?feed=rss2",
-    "HTML non interrogé (robots.txt : HTTP 415)"
+    "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée"
   ],
   "items": [
+    {
+      "title": "Shin Megami Tensei V Vengeance v1.0.3a-Repack",
+      "url": "https://www.skidrowreloaded.com/shin-megami-tensei-v-vengeance-v1-0-3a-repack/",
+      "published": "2027-01-01T09:07:53+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/07/Shin-Megami-Tensei-V-Vengeance-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T09:15:45+00:00"
+    },
+    {
+      "title": "Ghost of Tsushima DIRECTORS CUT v1053.9.1110.1020-Repack",
+      "url": "https://www.skidrowreloaded.com/ghost-of-tsushima-directors-cut-v1053-9-1110-1020-repack/",
+      "published": "2027-01-01T09:07:52+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/05/Ghost-of-Tsushima-Directors-Cut-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T09:15:45+00:00"
+    },
+    {
+      "title": "Demonologist v2.4.3-Repack",
+      "url": "https://www.skidrowreloaded.com/demonologist-v2-4-3-repack/",
+      "published": "2027-01-01T09:07:51+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/09/Demonologist-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T09:15:45+00:00"
+    },
     {
       "title": "Age of Empires IV Anniversary Edition v17.1.12465-P2P",
       "url": "https://www.skidrowreloaded.com/age-of-empires-iv-anniversary-edition-v17-1-12465-p2p/",
@@ -1428,30 +1449,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/02/Touhou-Danmaku-Kagura-Phantasia-Lost-pc-free-download.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-26T05:25:41+00:00"
-    },
-    {
-      "title": "Lay of the Land v1.3.14-TENOKE",
-      "url": "https://www.skidrowreloaded.com/lay-of-the-land-v1-3-14-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/04/Lay-of-the-Land.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-26T05:25:41+00:00"
-    },
-    {
-      "title": "Viractal Will You Trust Your Party v1.5.5-TENOKE",
-      "url": "https://www.skidrowreloaded.com/viractal-will-you-trust-your-party-v1-5-5-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/01/Viractal-Will-You-Trust-Your-Party.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-26T05:25:41+00:00"
-    },
-    {
-      "title": "RimWorld v1.7.5041-P2P",
-      "url": "https://www.skidrowreloaded.com/rimworld-v1-7-5041-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/12/RimWorld-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-26T01:01:18+00:00"
     }
   ]
 }
