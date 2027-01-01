@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2027-01-01T13:50:42+00:00",
-  "last_success_at": "2027-01-01T13:50:42+00:00",
+  "checked_at": "2027-01-01T13:55:38+00:00",
+  "last_success_at": "2027-01-01T13:55:38+00:00",
   "status": "ok",
   "source_type": "RSS : https://www.skidrowreloaded.com/feed/",
   "message": "10 articles trouvés ; 180 conservés.",
@@ -10,6 +10,86 @@
     "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée"
   ],
   "items": [
+    {
+      "title": "A Game About Digging For Worms Build 27787730",
+      "url": "https://www.skidrowreloaded.com/a-game-about-digging-for-worms-build-27787730/",
+      "published": "2027-01-01T13:52:21+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2027/01/A-Game-About-Digging-For-Worms.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T13:55:38+00:00"
+    },
+    {
+      "title": "Void Demolition Co Build 27496389",
+      "url": "https://www.skidrowreloaded.com/void-demolition-co-build-27496389/",
+      "published": "2027-01-01T13:52:19+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2027/01/Void-Demolition-Co.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T13:55:38+00:00"
+    },
+    {
+      "title": "Hay in a Needlestack Build 27634438",
+      "url": "https://www.skidrowreloaded.com/hay-in-a-needlestack-build-27634438/",
+      "published": "2027-01-01T13:52:18+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2027/01/Hay-in-a-Needlestack.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T13:55:38+00:00"
+    },
+    {
+      "title": "Kisen Seeker of Aenjan City Build 24365369",
+      "url": "https://www.skidrowreloaded.com/kisen-seeker-of-aenjan-city-build-24365369/",
+      "published": "2027-01-01T13:52:17+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2027/01/Kisen-Seeker-of-Aenjan-City.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T13:55:38+00:00"
+    },
+    {
+      "title": "My Beautiful Faraway Please Dont Be Cruel To Me Build 26374693",
+      "url": "https://www.skidrowreloaded.com/my-beautiful-faraway-please-dont-be-cruel-to-me-build-26374693/",
+      "published": "2027-01-01T13:52:16+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2027/01/My-Beautiful-Faraway-Please-Dont-Be-Cruel-To-Me.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T13:55:38+00:00"
+    },
+    {
+      "title": "Relocate Motorhomes Simulator Build 27735424",
+      "url": "https://www.skidrowreloaded.com/relocate-motorhomes-simulator-build-27735424/",
+      "published": "2027-01-01T13:52:15+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2027/01/Relocate-Motorhomes-Simulator.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T13:55:38+00:00"
+    },
+    {
+      "title": "Act Normal Build 27721170",
+      "url": "https://www.skidrowreloaded.com/act-normal-build-27721170/",
+      "published": "2027-01-01T13:52:13+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2027/01/Act-Normal.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T13:55:38+00:00"
+    },
+    {
+      "title": "TRACK RECORD Music Career Tycoon Build 27517923",
+      "url": "https://www.skidrowreloaded.com/track-record-music-career-tycoon-build-27517923/",
+      "published": "2027-01-01T13:52:12+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2027/01/TRACK-RECORD-Music-Career-Tycoon.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T13:55:38+00:00"
+    },
+    {
+      "title": "Zotenhold Build 27716921",
+      "url": "https://www.skidrowreloaded.com/zotenhold-build-27716921/",
+      "published": "2027-01-01T13:52:12+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2027/01/Zotenhold.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T13:55:38+00:00"
+    },
+    {
+      "title": "Arctic Drive Build 27801783",
+      "url": "https://www.skidrowreloaded.com/arctic-drive-build-27801783/",
+      "published": "2027-01-01T13:52:10+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Arctic-Drive.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T13:55:38+00:00"
+    },
     {
       "title": "Shin Megami Tensei V Vengeance v1.0.3a-Repack",
       "url": "https://www.skidrowreloaded.com/shin-megami-tensei-v-vengeance-v1-0-3a-repack/",
@@ -1369,86 +1449,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Mist-Survival.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-27T01:35:38+00:00"
-    },
-    {
-      "title": "Legend of Defenders v1.1.8-P2P",
-      "url": "https://www.skidrowreloaded.com/legend-of-defenders-v1-1-8-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Legend-of-Defenders.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-27T01:35:38+00:00"
-    },
-    {
-      "title": "Meat Engine v1.061-P2P",
-      "url": "https://www.skidrowreloaded.com/meat-engine-v1-061-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Meat-Engine.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-27T01:35:38+00:00"
-    },
-    {
-      "title": "Turbo Dismount 2 v2.0.3319.17325-P2P",
-      "url": "https://www.skidrowreloaded.com/turbo-dismount-2-v2-0-3319-17325-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/03/Turbo-Dismount-2.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-27T01:35:38+00:00"
-    },
-    {
-      "title": "The Wandering Village v1.1.6-P2P",
-      "url": "https://www.skidrowreloaded.com/the-wandering-village-v1-1-6-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/07/The-Wandering-Village-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-27T01:35:38+00:00"
-    },
-    {
-      "title": "Crimson Desert Charting the Unknown-VOICES38",
-      "url": "https://www.skidrowreloaded.com/crimson-desert-enhanced-charting-the-unknown-voices38/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Crimson-Desert-Enhanced.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-26T01:14:28+00:00"
-    },
-    {
-      "title": "Grand Theft Auto VI Recomp Americas Launcher v3.6.0-P2P",
-      "url": "https://www.skidrowreloaded.com/grand-theft-auto-vi-recomp-americas-launcher-v3-6-0-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Grand-Theft-Auto-VI.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-26T05:25:41+00:00"
-    },
-    {
-      "title": "Nioh 3 v3.01.01-P2P",
-      "url": "https://www.skidrowreloaded.com/nioh-3-v3-01-01-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/02/Nioh-3-pc-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-26T05:25:41+00:00"
-    },
-    {
-      "title": "Snap And Print-TENOKE",
-      "url": "https://www.skidrowreloaded.com/snap-and-print-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Snap-and-Print.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-26T05:25:41+00:00"
-    },
-    {
-      "title": "JUST SHOVEL IT-TENOKE",
-      "url": "https://www.skidrowreloaded.com/just-shovel-it-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/JUST-SHOVEL-IT.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-26T05:25:41+00:00"
-    },
-    {
-      "title": "Touhou Danmaku Kagura Phantasia Lost v1.18.1-TENOKE",
-      "url": "https://www.skidrowreloaded.com/touhou-danmaku-kagura-phantasia-lost-v1-18-1-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/02/Touhou-Danmaku-Kagura-Phantasia-Lost-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-26T05:25:41+00:00"
     }
   ]
 }
