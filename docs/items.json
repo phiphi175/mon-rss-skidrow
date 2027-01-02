@@ -1,15 +1,89 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2027-01-02T03:01:11+00:00",
-  "last_success_at": "2027-01-02T03:01:11+00:00",
+  "checked_at": "2027-01-02T03:05:36+00:00",
+  "last_success_at": "2027-01-02T03:05:36+00:00",
   "status": "ok",
-  "source_type": "RSS : https://www.skidrowreloaded.com/feed/",
-  "message": "10 articles trouvés ; 180 conservés.",
+  "source_type": "Page d'accueil HTML",
+  "message": "9 articles trouvés ; 180 conservés.",
   "errors": [
-    "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée"
+    "RSS https://feeds.feedburner.com/SkidrowReloadedGames: dernières dates de publication trop anciennes, autre méthode tentée",
+    "RSS https://www.skidrowreloaded.com/feed/: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/feed/",
+    "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/?feed=rss2"
   ],
   "items": [
+    {
+      "title": "Alpenwelt Ski Resort Tycoon Early Access",
+      "url": "https://www.skidrowreloaded.com/alpenwelt-ski-resort-tycoon-early-access/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2027/01/Alpenwelt-Ski-Resort-Tycoon.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-02T03:05:36+00:00"
+    },
+    {
+      "title": "Little Shit Farm-GoldBerg",
+      "url": "https://www.skidrowreloaded.com/little-shit-farm-goldberg/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2027/01/Little-Shit-Farm.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-02T03:05:36+00:00"
+    },
+    {
+      "title": "Age of Empires IV Anniversary Edition v17.1.12465-P2P",
+      "url": "https://www.skidrowreloaded.com/age-of-empires-iv-anniversary-edition-v17-1-12465-p2p/",
+      "published": "2027-01-01T04:57:28+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2027/01/Age-of-Empires-IV.png",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T05:01:17+00:00"
+    },
+    {
+      "title": "Ghost of Yotei v02.002.00 Recomp-P2P",
+      "url": "https://www.skidrowreloaded.com/ghost-of-yotei-v02-002-00-recomp-p2p/",
+      "published": "2027-01-01T04:15:06+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2027/01/Ghost-of-Yotei.png",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T04:20:45+00:00"
+    },
+    {
+      "title": "Lost Judgment-Natsue",
+      "url": "https://www.skidrowreloaded.com/lost-judgment-natsue/",
+      "published": "2027-01-01T02:25:09+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2022/09/Lost-Judgment-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2026-12-31T23:35:44+00:00"
+    },
+    {
+      "title": "Graveyard Keeper 2 v1.014.5-P2P",
+      "url": "https://www.skidrowreloaded.com/graveyard-keeper-2-v1-014-5-p2p/",
+      "published": "2027-01-01T02:24:41+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Graveyard-Keeper-2.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T02:31:05+00:00"
+    },
+    {
+      "title": "La Revolution Simulator-TENOKE",
+      "url": "https://www.skidrowreloaded.com/la-revolution-simulator-tenoke/",
+      "published": "2027-01-01T02:24:20+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/La-Revolution-Simulator.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T02:31:05+00:00"
+    },
+    {
+      "title": "DarkSwitch v1.2.6-P2P",
+      "url": "https://www.skidrowreloaded.com/darkswitch-v1-2-6-p2p/",
+      "published": "2027-01-01T02:24:09+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/04/DarkSwitch.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T02:31:05+00:00"
+    },
+    {
+      "title": "Abyssal Lapidary v1.0.8c-P2P",
+      "url": "https://www.skidrowreloaded.com/abyssal-lapidary-v1-0-8c-p2p/",
+      "published": "2027-01-01T02:23:43+00:00",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Abyssal-Lapidary.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-01T02:31:05+00:00"
+    },
     {
       "title": "Silent Authority Blood and Bourbon Build 27812673",
       "url": "https://www.skidrowreloaded.com/silent-authority-blood-and-bourbon-build-27812673/",
@@ -217,62 +291,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/09/Demonologist-pc-free-download.jpg",
       "image_checked_at": "",
       "first_seen": "2027-01-01T09:15:45+00:00"
-    },
-    {
-      "title": "Age of Empires IV Anniversary Edition v17.1.12465-P2P",
-      "url": "https://www.skidrowreloaded.com/age-of-empires-iv-anniversary-edition-v17-1-12465-p2p/",
-      "published": "2027-01-01T04:57:28+00:00",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2027/01/Age-of-Empires-IV.png",
-      "image_checked_at": "",
-      "first_seen": "2027-01-01T05:01:17+00:00"
-    },
-    {
-      "title": "Ghost of Yotei v02.002.00 Recomp-P2P",
-      "url": "https://www.skidrowreloaded.com/ghost-of-yotei-v02-002-00-recomp-p2p/",
-      "published": "2027-01-01T04:15:06+00:00",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2027/01/Ghost-of-Yotei.png",
-      "image_checked_at": "",
-      "first_seen": "2027-01-01T04:20:45+00:00"
-    },
-    {
-      "title": "Lost Judgment-Natsue",
-      "url": "https://www.skidrowreloaded.com/lost-judgment-natsue/",
-      "published": "2027-01-01T02:25:09+00:00",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2022/09/Lost-Judgment-pc-free-download.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-31T23:35:44+00:00"
-    },
-    {
-      "title": "Graveyard Keeper 2 v1.014.5-P2P",
-      "url": "https://www.skidrowreloaded.com/graveyard-keeper-2-v1-014-5-p2p/",
-      "published": "2027-01-01T02:24:41+00:00",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Graveyard-Keeper-2.jpg",
-      "image_checked_at": "",
-      "first_seen": "2027-01-01T02:31:05+00:00"
-    },
-    {
-      "title": "La Revolution Simulator-TENOKE",
-      "url": "https://www.skidrowreloaded.com/la-revolution-simulator-tenoke/",
-      "published": "2027-01-01T02:24:20+00:00",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/La-Revolution-Simulator.jpg",
-      "image_checked_at": "",
-      "first_seen": "2027-01-01T02:31:05+00:00"
-    },
-    {
-      "title": "DarkSwitch v1.2.6-P2P",
-      "url": "https://www.skidrowreloaded.com/darkswitch-v1-2-6-p2p/",
-      "published": "2027-01-01T02:24:09+00:00",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/04/DarkSwitch.jpg",
-      "image_checked_at": "",
-      "first_seen": "2027-01-01T02:31:05+00:00"
-    },
-    {
-      "title": "Abyssal Lapidary v1.0.8c-P2P",
-      "url": "https://www.skidrowreloaded.com/abyssal-lapidary-v1-0-8c-p2p/",
-      "published": "2027-01-01T02:23:43+00:00",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Abyssal-Lapidary.jpg",
-      "image_checked_at": "",
-      "first_seen": "2027-01-01T02:31:05+00:00"
     },
     {
       "title": "ZEPHON v1.4.2-P2P",
@@ -1431,22 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/cozy-game-restoration-v1-07-2-p2p/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Cozy-Game-Restoration.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-28T02:15:52+00:00"
-    },
-    {
-      "title": "Fatal Claw v1.0.99-P2P",
-      "url": "https://www.skidrowreloaded.com/fatal-claw-v1-0-99-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/08/Fatal-Claw.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-28T02:15:52+00:00"
-    },
-    {
-      "title": "Cinema Simulator 2027 v1.5-P2P",
-      "url": "https://www.skidrowreloaded.com/cinema-simulator-2027-v1-5-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Cinema-Simulator-2027.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-28T02:15:52+00:00"
     }
