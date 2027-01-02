@@ -5,9 +5,16 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Sat, 02 Jan 2027 04:50:46 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:55:37 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Executive Assault 2 v1.0.9.273a-TENOKE</title>
+      <link>https://www.skidrowreloaded.com/executive-assault-2-v1-0-9-273a-tenoke/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/executive-assault-2-v1-0-9-273a-tenoke/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2023/05/Executive-Assault-2-pc-free-download.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2023/05/Executive-Assault-2-pc-free-download.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>YGGDRA Path of Relics-TENOKE</title>
       <link>https://www.skidrowreloaded.com/yggdra-path-of-relics-tenoke/</link>
@@ -1394,13 +1401,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/meat-engine-tenoke/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Meat-Engine.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Meat-Engine.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The Last Starship v28a-TENOKE</title>
-      <link>https://www.skidrowreloaded.com/the-last-starship-v28a-tenoke/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/the-last-starship-v28a-tenoke/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/02/The-Last-Starship-pc-free-download.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/02/The-Last-Starship-pc-free-download.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

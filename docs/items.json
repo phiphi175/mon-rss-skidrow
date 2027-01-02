@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2027-01-02T04:50:46+00:00",
-  "last_success_at": "2027-01-02T04:50:46+00:00",
+  "checked_at": "2027-01-02T04:55:37+00:00",
+  "last_success_at": "2027-01-02T04:55:37+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,14 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/?feed=rss2"
   ],
   "items": [
+    {
+      "title": "Executive Assault 2 v1.0.9.273a-TENOKE",
+      "url": "https://www.skidrowreloaded.com/executive-assault-2-v1-0-9-273a-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2023/05/Executive-Assault-2-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-02T04:55:37+00:00"
+    },
     {
       "title": "YGGDRA Path of Relics-TENOKE",
       "url": "https://www.skidrowreloaded.com/yggdra-path-of-relics-tenoke/",
@@ -1441,14 +1449,6 @@
       "url": "https://www.skidrowreloaded.com/meat-engine-tenoke/",
       "published": "",
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Meat-Engine.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-28T04:55:39+00:00"
-    },
-    {
-      "title": "The Last Starship v28a-TENOKE",
-      "url": "https://www.skidrowreloaded.com/the-last-starship-v28a-tenoke/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/02/The-Last-Starship-pc-free-download.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-28T04:55:39+00:00"
     }
