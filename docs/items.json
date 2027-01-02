@@ -1,8 +1,8 @@
 {
   "title": "Mon fil de publications",
   "source_url": "https://www.skidrowreloaded.com/",
-  "checked_at": "2027-01-02T03:50:45+00:00",
-  "last_success_at": "2027-01-02T03:50:45+00:00",
+  "checked_at": "2027-01-02T03:55:38+00:00",
+  "last_success_at": "2027-01-02T03:55:38+00:00",
   "status": "ok",
   "source_type": "Page d'accueil HTML",
   "message": "9 articles trouvés ; 180 conservés.",
@@ -12,6 +12,78 @@
     "RSS https://www.skidrowreloaded.com/?feed=rss2: 403 Client Error: Forbidden for url: https://www.skidrowreloaded.com/?feed=rss2"
   ],
   "items": [
+    {
+      "title": "YGGDRA Path of Relics-TENOKE",
+      "url": "https://www.skidrowreloaded.com/yggdra-path-of-relics-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2027/01/YGGDRA-Path-of-Relics.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-02T03:55:38+00:00"
+    },
+    {
+      "title": "LATENT Fragment 01-TENOKE",
+      "url": "https://www.skidrowreloaded.com/latent-fragment-01-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2027/01/LATENT-Fragment-01.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-02T03:55:38+00:00"
+    },
+    {
+      "title": "Terminator Dark Fate Defiance v1.09.1231-P2P",
+      "url": "https://www.skidrowreloaded.com/terminator-dark-fate-defiance-v1-09-1231-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/02/Terminator-Dark-Fate-Defiance-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-02T03:55:38+00:00"
+    },
+    {
+      "title": "Low Budget Repairs v1.8.31-P2P",
+      "url": "https://www.skidrowreloaded.com/low-budget-repairs-v1-8-31-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/08/Low-Budget-Repairs.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-02T03:55:38+00:00"
+    },
+    {
+      "title": "You Are Empty Absolute Edition v20261222-P2P",
+      "url": "https://www.skidrowreloaded.com/you-are-empty-absolute-edition-v20261222-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/You-Are-Empty-Absolute-Edition.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-02T03:55:38+00:00"
+    },
+    {
+      "title": "Multiverse Loot Hunter v1.4.0.0-P2P",
+      "url": "https://www.skidrowreloaded.com/multiverse-loot-hunter-v1-4-0-0-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2025/01/Multiverse-Loot-Hunter-pc-free-download.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-02T03:55:38+00:00"
+    },
+    {
+      "title": "Mirthwood v1.2.15-TENOKE",
+      "url": "https://www.skidrowreloaded.com/mirthwood-v1-2-15-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Mirthwood.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-02T03:55:38+00:00"
+    },
+    {
+      "title": "Super Battle Golf v1.5.1.868-TENOKE",
+      "url": "https://www.skidrowreloaded.com/super-battle-golf-v1-5-1-868-tenoke/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/02/Super-Battle-Golf.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-02T03:55:38+00:00"
+    },
+    {
+      "title": "Lady Death Demonicron v0.244-P2P",
+      "url": "https://www.skidrowreloaded.com/lady-death-demonicron-v0-244-p2p/",
+      "published": "",
+      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/08/Lady-Death-Demonicron.jpg",
+      "image_checked_at": "",
+      "first_seen": "2027-01-02T03:55:38+00:00"
+    },
     {
       "title": "Supermarket Chaos v1.2.5-P2P",
       "url": "https://www.skidrowreloaded.com/supermarket-chaos-v1-2-5-p2p/",
@@ -1379,78 +1451,6 @@
       "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/02/The-Last-Starship-pc-free-download.jpg",
       "image_checked_at": "",
       "first_seen": "2026-12-28T04:55:39+00:00"
-    },
-    {
-      "title": "Stupid Never Dies v20261214-P2P",
-      "url": "https://www.skidrowreloaded.com/stupid-never-dies-v20261214-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Stupid-Never-Dies.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-28T04:55:39+00:00"
-    },
-    {
-      "title": "Liv Nordic Survival Early Access",
-      "url": "https://www.skidrowreloaded.com/liv-nordic-survival-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Liv-Nordic-Survival.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-28T04:55:39+00:00"
-    },
-    {
-      "title": "The Chronicles Of Myrtana Archolos v2.0.2-P2P",
-      "url": "https://www.skidrowreloaded.com/the-chronicles-of-myrtana-archolos-v2-0-2-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/The-Chronicles-of-Myrtana-Archolos.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-28T03:05:41+00:00"
-    },
-    {
-      "title": "Silent Authority Blood and Bourbon Early Access",
-      "url": "https://www.skidrowreloaded.com/silent-authority-blood-and-bourbon-early-access/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/12/Silent-Authority-Blood-and-Bourbon-1.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-28T03:05:41+00:00"
-    },
-    {
-      "title": "Mixtape v1.2-P2P",
-      "url": "https://www.skidrowreloaded.com/mixtape-v1-2-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/05/Mixtape.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-28T02:15:52+00:00"
-    },
-    {
-      "title": "Among the Trolls v20261203-P2P",
-      "url": "https://www.skidrowreloaded.com/among-the-trolls-v20261203-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Among-the-Trolls.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-28T02:15:52+00:00"
-    },
-    {
-      "title": "Police Chief Simulator v5027-P2P",
-      "url": "https://www.skidrowreloaded.com/police-chief-simulator-v5027-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Police-Chief-Simulator.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-28T02:15:52+00:00"
-    },
-    {
-      "title": "Valheim v1.0.32-P2P",
-      "url": "https://www.skidrowreloaded.com/valheim-v1-0-32-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2024/09/Valheim-pc-free-download.png",
-      "image_checked_at": "",
-      "first_seen": "2026-12-28T02:15:52+00:00"
-    },
-    {
-      "title": "Virtue and a Sledgehammer v1.0.1-P2P",
-      "url": "https://www.skidrowreloaded.com/virtue-and-a-sledgehammer-v1-0-1-p2p/",
-      "published": "",
-      "image": "https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Virtue-and-a-Sledgehammer.jpg",
-      "image_checked_at": "",
-      "first_seen": "2026-12-28T02:15:52+00:00"
     }
   ]
 }
