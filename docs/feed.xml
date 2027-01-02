@@ -5,9 +5,23 @@
     <link>https://phiphi175.github.io/mon-rss-skidrow/</link>
     <description>Titres des publications publiques (agrégateur non officiel ; aucun fichier hébergé).</description>
     <language>fr</language>
-    <lastBuildDate>Sat, 02 Jan 2027 03:46:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 03:50:45 +0000</lastBuildDate>
     <generator>Mon RSS Publications 1.1</generator>
     <atom:link href="https://phiphi175.github.io/mon-rss-skidrow/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Supermarket Chaos v1.2.5-P2P</title>
+      <link>https://www.skidrowreloaded.com/supermarket-chaos-v1-2-5-p2p/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/supermarket-chaos-v1-2-5-p2p/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Supermarket-Chaos.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/07/Supermarket-Chaos.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Deskrawl Idle ARPG v1.3.0-P2P</title>
+      <link>https://www.skidrowreloaded.com/deskrawl-idle-arpg-v1-3-0-p2p/</link>
+      <guid isPermaLink="true">https://www.skidrowreloaded.com/deskrawl-idle-arpg-v1-3-0-p2p/</guid>
+      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Deskrawl-Idle-ARPG.jpg" />
+      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/09/Deskrawl-Idle-ARPG.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Alpenwelt Ski Resort Tycoon Early Access</title>
       <link>https://www.skidrowreloaded.com/alpenwelt-ski-resort-tycoon-early-access/</link>
@@ -1387,20 +1401,6 @@
       <guid isPermaLink="true">https://www.skidrowreloaded.com/virtue-and-a-sledgehammer-v1-0-1-p2p/</guid>
       <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Virtue-and-a-Sledgehammer.jpg" />
       <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Virtue-and-a-Sledgehammer.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Blueys Happy Snaps v1.0.6.0-P2P</title>
-      <link>https://www.skidrowreloaded.com/blueys-happy-snaps-v1-0-6-0-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/blueys-happy-snaps-v1-0-6-0-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Blueys-Happy-Snaps.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/10/Blueys-Happy-Snaps.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cozy Game Restoration v1.07.2-P2P</title>
-      <link>https://www.skidrowreloaded.com/cozy-game-restoration-v1-07-2-p2p/</link>
-      <guid isPermaLink="true">https://www.skidrowreloaded.com/cozy-game-restoration-v1-07-2-p2p/</guid>
-      <media:thumbnail url="https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Cozy-Game-Restoration.jpg" />
-      <description>&lt;p&gt;&lt;img src="https://www.skidrowreloaded.com/wp-content/uploads/2026/11/Cozy-Game-Restoration.jpg" alt="Miniature de la publication" /&gt;&lt;/p&gt;&lt;p&gt;Nouvelle publication sur le site source.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
